@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "report_title": "工业与特种物理AI闭环：高附加值产业格局、全栈架构与南科大自动化实战战略白皮书",
+    "version": "2026.11",
+    "horizon": "2026-2035",
+    "baseline_date": "2026-11-28",
+    "target_audience": "南方科技大学 自动化与智能制造学院 (AIM) 本科生及前沿具身系统工程研究者",
+    "exchange_rate_assumption": {
+      "USD_to_CNY": 7.2,
+      "USD_to_KRW": 1400.0
+    },
+    "aesthetic_theme": {
+      "name": "Obsidian Titanium & Forge Amber",
+      "primary_navy": "#0B132B",
+      "us_cobalt_blue": "#1D4ED8",
+      "cn_forge_amber": "#D95D24",
+      "kr_emerald_teal": "#0F766E"
+    }
+  },
+  "key_metrics_2026": {
+    "blue_ocean_tam_2035_usd_b": 600,
+    "moat_score": 90.8,
+    "dexterous_hand_bom_share_pct": [20, 30],
+    "tactile_dexterous_hand_tam_2026_usd_b": 1.1,
+    "tactile_dexterous_hand_tam_2035_usd_b": 4.2,
+    "vla_software_tam_2026_usd_b": 2.4,
+    "vla_software_tam_2035_usd_b": 28.0,
+    "semi_amhs_tam_2026_usd_b": 3.6,
+    "semi_amhs_tam_2030s_usd_b": 6.0,
+    "china_embodied_hiring_growth_x": 15,
+    "shenzhen_robot_industry_output_rmb_b": 240
+  },
+  "vertical_segments_matrix": [
+    {"id": 1, "name": "汽车总装与线边分拣", "maturity_year": 2027.2, "moat": 84.0, "tam_2035_b": 165, "roi_months": "18-24", "anchor": "Figure 03@BMW / 现代Atlas / 众擎T800@立讯"},
+    {"id": 2, "name": "3C电子柔性精密装配", "maturity_year": 2028.1, "moat": 88.5, "tam_2035_b": 135, "roi_months": "12-20", "anchor": "越疆 / 智元 / 银河通用 / 视触觉力控"},
+    {"id": 3, "name": "半导体先进封装AMHS", "maturity_year": 2028.8, "moat": 95.0, "tam_2035_b": 95, "roi_months": "14-24", "anchor": "CoWoS/HBM洁净室移动操作器CMM"},
+    {"id": 4, "name": "矿山石化防爆巡检", "maturity_year": 2027.0, "moat": 91.5, "tam_2035_b": 85, "roi_months": "10-18", "anchor": "ANYmal X(Ex防爆) / 云深处X30 & M20S"},
+    {"id": 5, "name": "核电退役与高温消防", "maturity_year": 2030.2, "moat": 96.2, "tam_2035_b": 62, "roi_months": "高危不可替代", "anchor": "耐辐射机械臂 / 浓烟穿透热成像协同"},
+    {"id": 6, "name": "深海ROV与海工运维", "maturity_year": 2031.0, "moat": 94.0, "tam_2035_b": 58, "roi_months": "高危不可替代", "anchor": "抗GNSS拒止光视觉 / 海缆与海底矿产"}
+  ],
+  "bom_breakdown_pct": [
+    {"component": "多指触觉灵巧手 (末端执行)", "share_pct": 25},
+    {"component": "高爆发关节模组与行星滚柱丝杠", "share_pct": 33},
+    {"component": "端侧AI算力底座 (Thor/Orin)", "share_pct": 14},
+    {"component": "多模态传感 (6维力/触觉/LiDAR/双目)", "share_pct": 13},
+    {"component": "能源电池、结构件与线束", "share_pct": 15}
+  ],
+  "compensation_physical_ai_usd_10k": {
+    "WAM_VLA_Algorithm": {"US": [18.0, 30.0, 52.0], "CN": [6.4, 12.5, 25.0], "KR": [6.0, 9.8, 17.5]},
+    "Sim2Real_RL_Control": {"US": [17.0, 28.0, 48.0], "CN": [6.0, 11.5, 24.0], "KR": [5.8, 9.2, 16.5]},
+    "Tactile_Mechatronics_Edge": {"US": [16.0, 26.0, 43.0], "CN": [5.2, 10.0, 20.0], "KR": [6.2, 9.6, 16.0]}
+  },
+  "global_top_labs_heatmap": {
+    "columns": ["足式与特种运控", "灵巧手与触觉", "WAM/VLA大脑", "Sim2Real仿真", "产业转化/资助"],
+    "labs": [
+      {"region": "US", "name": "CMU RI (机器人研究所)", "scores": [9.6, 9.8, 9.7, 9.8, 9.4]},
+      {"region": "US", "name": "Stanford SAIL (空间/具身)", "scores": [8.9, 9.9, 9.9, 9.5, 9.6]},
+      {"region": "US", "name": "MIT CSAIL (欠驱动/控制)", "scores": [9.9, 9.5, 9.4, 9.6, 9.4]},
+      {"region": "US", "name": "UC Berkeley BAIR (RL/操作)", "scores": [9.0, 9.7, 9.9, 9.5, 9.5]},
+      {"region": "CH", "name": "ETH Zürich RSL/ASL (ANYmal)", "scores": [10.0, 8.8, 8.7, 9.7, 9.8]},
+      {"region": "US", "name": "UCSD Contextual Robotics", "scores": [9.2, 9.4, 9.3, 9.6, 9.0]},
+      {"region": "US", "name": "Georgia Tech IRIM (控制)", "scores": [9.4, 9.0, 8.8, 9.1, 9.2]},
+      {"region": "KR", "name": "KAIST HUBO & KIST联合", "scores": [9.6, 9.1, 8.9, 9.2, 9.8]},
+      {"region": "KR", "name": "SNU 首尔大机器人与触觉", "scores": [9.1, 9.3, 8.8, 8.9, 9.4]},
+      {"region": "CN", "name": "南科大 AIM (ACT/全驱控制)", "scores": [9.0, 8.9, 8.7, 9.0, 9.7]}
+    ]
+  }
+}
