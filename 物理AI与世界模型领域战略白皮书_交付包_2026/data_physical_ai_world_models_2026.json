@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "report_title": "物理AI与世界模型领域全景战略白皮书：产业格局、薪酬透视、全球名校实验室与硬核自学指南",
+    "version": "2026.11",
+    "horizon": "2026-2035",
+    "baseline_date": "2026-11-28",
+    "target_audience": "南方科技大学 自动化与智能制造学院 (AIM) 本科生及具身智能/世界模型研究者",
+    "exchange_rate_assumption": {
+      "USD_to_CNY": 7.2,
+      "USD_to_KRW": 1400.0,
+      "USD_to_CHF": 0.88
+    },
+    "aesthetic_theme": {
+      "name": "Obsidian Titanium & Forge Amber",
+      "primary_navy": "#0B132B",
+      "us_cobalt_blue": "#1D4ED8",
+      "cn_forge_amber": "#D95D24",
+      "kr_emerald_teal": "#0F766E",
+      "eu_violet": "#6D28D9"
+    }
+  },
+  "key_metrics_2026": {
+    "figure_ai_valuation_usd_b": 39.0,
+    "physical_intelligence_talks_valuation_usd_b": 20.0,
+    "skild_ai_valuation_usd_b": 14.0,
+    "wayve_valuation_usd_b": 8.6,
+    "world_labs_amd_acquisition_usd_b": 8.2,
+    "ami_labs_seed_post_valuation_usd_b": 4.53,
+    "nvidia_physical_ai_run_rate_usd_b": 25.0,
+    "cn_agibot_valuation_rmb_b": 50.0,
+    "cn_galbot_valuation_rmb_b": 20.0,
+    "cn_embodied_campus_algo_rmb_w": [25, 45],
+    "cn_embodied_top_phd_rmb_w": [50, 100],
+    "us_robotics_ai_premium_pct": [25, 45]
+  },
+  "industry_segments_tam_2035": [
+    {"segment": "人形与通用具身整机及供应链", "tam_2026_b": 12.5, "tam_2035_b": 195, "cagr_pct": 36, "leaders": "Tesla Optimus / Figure / 宇树 / 智元 / 现代Boston Dynamics"},
+    {"segment": "物理AI端侧算力与高能效芯片", "tam_2026_b": 25.0, "tam_2035_b": 135, "cagr_pct": 21, "leaders": "NVIDIA Jetson Thor / 地平线 / AMD / 高通"},
+    {"segment": "世界模型与空间智能底座平台", "tam_2026_b": 4.8, "tam_2035_b": 88, "cagr_pct": 38, "leaders": "NVIDIA Cosmos / DeepMind Genie / World Labs / AMI Labs / Wayve"},
+    {"segment": "通用具身大模型 (VLA/WAM)", "tam_2026_b": 3.2, "tam_2035_b": 68, "cagr_pct": 40, "leaders": "Physical Intelligence / Skild AI / 银河通用 / 千寻智能"},
+    {"segment": "GPU多物理仿真与合成数据工具链", "tam_2026_b": 2.1, "tam_2035_b": 36, "cagr_pct": 37, "leaders": "Isaac Lab / Genesis / MuJoCo MJX / Drake"}
+  ],
+  "compensation_usd_10k": {
+    "World_Model_WAM_VLA_Research": {
+      "US": [19.5, 34.0, 56.0],
+      "CN": [6.5, 13.5, 27.0],
+      "KR": [6.0, 10.5, 18.5]
+    },
+    "Physics_Sim_Sim2Real_RL": {
+      "US": [17.5, 29.5, 48.0],
+      "CN": [5.8, 12.0, 24.0],
+      "KR": [5.6, 9.5, 17.0]
+    },
+    "Whole_Body_Control_Dexterous_Edge": {
+      "US": [16.5, 27.0, 44.0],
+      "CN": [5.2, 10.5, 21.0],
+      "KR": [6.2, 10.0, 17.5]
+    }
+  },
+  "company_comp_anchors_2026": [
+    {"company": "Figure AI (US)", "role": "Helix VLA / Robotics AI Engineer", "comp_range": "$255K median · $350K–$450K+ (含高upside股权)"},
+    {"company": "Physical Intelligence / Skild AI (US)", "role": "Robot Foundation Model / WAM Researcher", "comp_range": "$260K–$600K+ (强股权激励)"},
+    {"company": "NVIDIA / Tesla Optimus (US)", "role": "Cosmos World Model / Optimus Control & AI", "comp_range": "$250K–$480K+ (Base+RSU)"},
+    {"company": "Boston Dynamics (US/Hyundai)", "role": "Electric Atlas Perception / Whole-Body RL", "comp_range": "$160K–$250K+ ($220K median)"},
+    {"company": "宇树 / 智元 / 银河通用 (CN)", "role": "具身大模型/世界模型/Sim2Real算法 (应届硕博)", "comp_range": "25–45万 RMB (常规) · 50–100万+ (顶博/领航计划)"},
+    {"company": "宇树 / 智元 / 大厂具身组 (CN)", "role": "资深运控/系统架构/3–5年骨干", "comp_range": "50–90万+ RMB (含项目奖金与期权)"},
+    {"company": "Hyundai / Samsung / Rainbow (KR)", "role": "Robotics / Physical AI R&D (韩国本土)", "comp_range": "0.5–1.8亿 KRW (~$36K–$130K+，含绩效分红)"}
+  ],
+  "global_pai_wm_labs_heatmap": {
+    "columns": ["世界模型/空间生成", "VLA与操作学习", "RL与Sim2Real仿真", "动力学与整机控制", "产业直通与资助ROI"],
+    "labs": [
+      {"region": "US", "name": "Stanford (SAIL / SVLL / Finn)", "scores": [9.9, 10.0, 9.6, 9.2, 9.8]},
+      {"region": "US", "name": "UC Berkeley (BAIR / Levine)", "scores": [9.4, 9.9, 10.0, 9.3, 9.7]},
+      {"region": "US", "name": "CMU RI (Pathak / Gupta / Shi)", "scores": [9.5, 9.7, 9.8, 9.9, 9.6]},
+      {"region": "US", "name": "MIT CSAIL (Tedrake / Agrawal)", "scores": [9.2, 9.4, 9.7, 10.0, 9.5]},
+      {"region": "US", "name": "NYU CDS (LeCun / Pinto / Xie)", "scores": [10.0, 9.3, 9.4, 8.6, 9.5]},
+      {"region": "US", "name": "UCSD / Gatech / UT Austin", "scores": [9.1, 9.5, 9.6, 9.3, 9.3]},
+      {"region": "EU", "name": "ETH Zürich (RSL / ASL / CVG)", "scores": [9.4, 9.0, 9.8, 10.0, 9.8]},
+      {"region": "EU", "name": "MPI-IS Tübingen / UK Wayve系", "scores": [9.6, 9.1, 9.5, 9.4, 9.3]},
+      {"region": "KR", "name": "KAIST (RIT / HUBO / Shin)", "scores": [9.0, 9.1, 9.3, 9.8, 9.8]},
+      {"region": "KR", "name": "SNU 首尔大 (机械/AI具身)", "scores": [8.8, 9.0, 9.1, 9.4, 9.4]},
+      {"region": "CN", "name": "清华 / 北大 (陈建宇/王鹤等)", "scores": [9.5, 9.7, 9.6, 9.5, 9.7]},
+      {"region": "CN", "name": "上交 / 南科大 AIM 协同", "scores": [9.0, 9.3, 9.4, 9.4, 9.6]}
+    ]
+  }
+}

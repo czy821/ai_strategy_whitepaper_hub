@@ -1,0 +1,2380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>物理AI与世界模型领域产业、薪资、名校与自学全景白皮书（2026–2035）</title>
+<style>
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+  font-family: 'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif;
+  color: #1E293B;
+  font-size: 8.95pt;
+  line-height: 1.52;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+  background: #FFFFFF;
+  padding: 11.5mm 13mm 10.5mm 13mm;
+  display: flex;
+  flex-direction: column;
+}
+
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+/* ==================== COVER PAGE ==================== */
+.cover-page {
+  padding: 0;
+  background: #0B132B;
+  color: #FFFFFF;
+}
+
+.cover-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 14mm 14mm;
+  pointer-events: none;
+}
+
+.cover-accent-stripe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6mm;
+  background: linear-gradient(180deg, #1D4ED8 0%, #0EA5E9 52%, #D95D24 100%);
+}
+
+.cover-glow {
+  position: absolute;
+  right: -35mm;
+  top: -25mm;
+  width: 145mm;
+  height: 145mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(29, 78, 216, 0.34) 0%, rgba(11, 19, 43, 0) 70%);
+}
+
+.cover-glow-2 {
+  position: absolute;
+  left: 20mm;
+  bottom: 35mm;
+  width: 110mm;
+  height: 110mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 93, 36, 0.22) 0%, rgba(11, 19, 43, 0) 70%);
+}
+
+.cover-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 22mm 18mm 18mm 22mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cover-top-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  padding-bottom: 5mm;
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 8.5pt;
+  letter-spacing: 0.08em;
+  color: #94A3B8;
+}
+
+.cover-pill {
+  display: inline-block;
+  background: rgba(217, 93, 36, 0.18);
+  border: 1px solid #D95D24;
+  color: #FDBA74;
+  padding: 2px 10px;
+  border-radius: 3px;
+  font-weight: 700;
+  font-size: 7.8pt;
+  white-space: nowrap;
+}
+
+.cover-hero {
+  margin-top: 10mm;
+}
+
+.cover-kicker {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #38BDF8;
+  text-transform: uppercase;
+  margin-bottom: 5mm;
+}
+
+.cover-title {
+  font-size: 26pt;
+  font-weight: 900;
+  line-height: 1.24;
+  color: #FFFFFF;
+  margin: 0 0 6mm 0;
+  letter-spacing: -0.01em;
+}
+
+.cover-title .hl {
+  color: #F59E0B;
+}
+
+.cover-subtitle {
+  font-size: 11.2pt;
+  line-height: 1.62;
+  color: #CBD5E1;
+  font-weight: 400;
+  max-width: 162mm;
+  margin: 0 0 9mm 0;
+  border-left: 3px solid #D95D24;
+  padding-left: 5mm;
+  text-align: left;
+}
+
+.cover-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4mm;
+  margin-top: 6mm;
+}
+
+.cover-pillar {
+  background: rgba(30, 41, 59, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-top: 2.5px solid #1D4ED8;
+  border-radius: 4px;
+  padding: 4mm;
+}
+
+.cover-pillar.amber { border-top-color: #D95D24; }
+.cover-pillar.teal { border-top-color: #14B8A6; }
+
+.cover-pillar .num {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.5pt;
+  color: #94A3B8;
+  margin-bottom: 2mm;
+}
+
+.cover-pillar .ttl {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 1.5mm;
+}
+
+.cover-pillar .desc {
+  font-size: 8pt;
+  color: #CBD5E1;
+  line-height: 1.45;
+}
+
+.cover-bottom {
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  padding-top: 5mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.cover-stats {
+  display: flex;
+  gap: 8mm;
+}
+
+.cover-stat .v {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 15pt;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.cover-stat .l {
+  font-size: 7.5pt;
+  color: #94A3B8;
+}
+
+.cover-sign {
+  text-align: right;
+  font-size: 8pt;
+  color: #94A3B8;
+  line-height: 1.5;
+}
+
+/* ==================== RUNNING HEADER & FOOTER ==================== */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5px solid #0B132B;
+  padding-bottom: 1.8mm;
+  margin-bottom: 3.2mm;
+  flex-shrink: 0;
+}
+
+.ph-left {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.4pt;
+  font-weight: 700;
+  color: #0B132B;
+  letter-spacing: 0.06em;
+}
+
+.ph-right {
+  font-size: 7.4pt;
+  color: #64748B;
+  font-weight: 600;
+}
+
+.page-footer {
+  margin-top: auto;
+  padding-top: 2mm;
+  border-top: 0.8px solid #CBD5E1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 7.3pt;
+  color: #64748B;
+  flex-shrink: 0;
+}
+
+.pf-num {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-weight: 700;
+  color: #0B132B;
+  background: #F1F5F9;
+  padding: 1px 7px;
+  border-radius: 3px;
+}
+
+/* ==================== HEADINGS & CHAPTER BANNERS ==================== */
+.sec-banner {
+  background: linear-gradient(90deg, #0B132B 0%, #162238 78%, #1D4ED8 100%);
+  color: #FFFFFF;
+  padding: 2.6mm 4.5mm;
+  border-radius: 4px;
+  margin-bottom: 2.8mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sec-banner .kicker {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.1pt;
+  color: #38BDF8;
+  letter-spacing: 0.09em;
+  display: block;
+}
+
+.sec-banner h1 {
+  font-size: 12pt;
+  font-weight: 900;
+  margin: 1px 0 0 0;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+.sec-banner .tag {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.6pt;
+  background: rgba(217, 93, 36, 0.92);
+  color: #FFFFFF;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-weight: 700;
+  white-space: nowrap;
+  margin-left: 3mm;
+}
+
+h2 {
+  font-size: 10.1pt;
+  font-weight: 800;
+  color: #0B132B;
+  margin: 2.8mm 0 1.8mm 0;
+  padding-left: 2.5mm;
+  border-left: 3.5px solid #D95D24;
+  line-height: 1.28;
+}
+
+h2.blue { border-left-color: #1D4ED8; }
+h2.teal { border-left-color: #0F766E; }
+h2.purple { border-left-color: #6D28D9; }
+
+h3 {
+  font-size: 9pt;
+  font-weight: 700;
+  color: #162238;
+  margin: 1mm 0 1.1mm 0;
+}
+
+p {
+  margin: 0 0 2.2mm 0;
+  text-align: justify;
+}
+
+/* ==================== LAYOUTS & CARDS ==================== */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.2mm;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.8mm;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.6mm;
+}
+
+.card {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 4px;
+  padding: 2.8mm 3.2mm;
+}
+
+.card-dark {
+  background: #0B132B;
+  color: #FFFFFF;
+  border-radius: 4px;
+  padding: 3mm 3.8mm;
+}
+
+.card-dark p { color: #CBD5E1; }
+
+.card-accent-us { border-top: 2.8px solid #1D4ED8; }
+.card-accent-cn { border-top: 2.8px solid #D95D24; }
+.card-accent-kr { border-top: 2.8px solid #0F766E; }
+.card-accent-eu { border-top: 2.8px solid #6D28D9; }
+.card-accent-navy { border-top: 2.8px solid #0B132B; }
+
+.kpi-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-left: 3.5px solid #1D4ED8;
+  border-radius: 4px;
+  padding: 2.3mm 2.8mm;
+}
+
+.kpi-box.amber { border-left-color: #D95D24; }
+.kpi-box.teal { border-left-color: #0F766E; }
+.kpi-box.navy { border-left-color: #0B132B; }
+
+.kpi-val {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 12.2pt;
+  font-weight: 800;
+  color: #0B132B;
+  line-height: 1.2;
+}
+
+.kpi-lbl {
+  font-size: 7.7pt;
+  font-weight: 700;
+  color: #475569;
+  margin-top: 0.8mm;
+}
+
+.kpi-sub {
+  font-size: 7.1pt;
+  color: #64748B;
+  margin-top: 0.6mm;
+  line-height: 1.35;
+}
+
+.thesis-box {
+  background: linear-gradient(90deg, #F8FAFC 0%, #EFF6FF 100%);
+  border: 1px solid #BFDBFE;
+  border-left: 4px solid #1D4ED8;
+  border-radius: 4px;
+  padding: 2.2mm 3.4mm;
+  margin: 1.8mm 0;
+  font-family: 'Noto Serif CJK SC', 'Songti SC', 'SimSun', serif;
+  font-size: 8.4pt;
+  color: #0F172A;
+  line-height: 1.46;
+}
+
+.thesis-box.amber {
+  background: linear-gradient(90deg, #FFFBEB 0%, #FFF7ED 100%);
+  border-color: #FED7AA;
+  border-left-color: #D95D24;
+}
+
+.chart-wrap {
+  margin: 2.2mm 0 2.6mm 0;
+}
+
+/* ==================== TABLES ==================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 7.8pt;
+  line-height: 1.38;
+  margin: 1.5mm 0 2.2mm 0;
+}
+
+thead th {
+  background: #0B132B;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-align: left;
+  padding: 1.7mm 2.1mm;
+  border: 0.5px solid #1E293B;
+}
+
+tbody td {
+  padding: 1.5mm 2mm;
+  border-bottom: 0.6px solid #E2E8F0;
+  border-left: 0.5px solid #F1F5F9;
+  border-right: 0.5px solid #F1F5F9;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #F8FAFC;
+}
+
+table.compact {
+  font-size: 7.45pt;
+  line-height: 1.34;
+  margin: 1.3mm 0 1.8mm 0;
+}
+
+table.compact thead th {
+  padding: 1.45mm 1.8mm;
+}
+
+table.compact tbody td {
+  padding: 1.3mm 1.75mm;
+}
+
+.badge {
+  display: inline-block;
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 6.6pt;
+  font-weight: 700;
+  padding: 0.8px 4.5px;
+  border-radius: 2.5px;
+  color: #FFFFFF;
+  vertical-align: middle;
+}
+
+.b-us { background: #1D4ED8; }
+.b-cn { background: #D95D24; }
+.b-kr { background: #0F766E; }
+.b-eu { background: #6D28D9; }
+.b-navy { background: #0B132B; }
+.b-slate { background: #475569; }
+
+ul.clean {
+  margin: 0.7mm 0 1.2mm 0;
+  padding-left: 3.8mm;
+}
+
+ul.clean li {
+  margin-bottom: 0.8mm;
+}
+
+.toc-item {
+  display: flex;
+  align-items: baseline;
+  padding: 2.6mm 0;
+  border-bottom: 1px dashed #CBD5E1;
+}
+
+.toc-num {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-weight: 800;
+  color: #D95D24;
+  width: 12mm;
+  flex-shrink: 0;
+  font-size: 9.5pt;
+}
+
+.toc-title {
+  font-weight: 700;
+  color: #0B132B;
+  font-size: 9.2pt;
+}
+
+.toc-sub {
+  font-size: 7.6pt;
+  color: #64748B;
+  margin-top: 0.5mm;
+}
+
+.toc-pg {
+  margin-left: auto;
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-weight: 700;
+  color: #1D4ED8;
+  font-size: 8.6pt;
+  padding-left: 4mm;
+  white-space: nowrap;
+}
+
+.mono {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+}
+
+.small {
+  font-size: 7.7pt;
+  color: #334155;
+  line-height: 1.42;
+}
+
+.bold { font-weight: 700; }
+.text-us { color: #1D4ED8; font-weight: 700; }
+.text-cn { color: #D95D24; font-weight: 700; }
+.text-kr { color: #0F766E; font-weight: 700; }
+.text-eu { color: #6D28D9; font-weight: 700; }
+
+</style>
+</head>
+<body>
+
+    <section class="page cover-page">
+      <div class="cover-grid-bg"></div>
+      <div class="cover-accent-stripe"></div>
+      <div class="cover-glow"></div>
+      <div class="cover-glow-2"></div>
+      <div class="cover-inner">
+        <div class="cover-top-meta">
+          <span>STRATEGIC WHITEPAPER // PHYSICAL AI &amp; WORLD MODELS</span>
+          <span class="cover-pill">2026.11 BASELINE · 2035 HORIZON</span>
+        </div>
+
+        <div class="cover-hero">
+          <div class="cover-kicker">INDUSTRY LANDSCAPE · COMPENSATION · GLOBAL LABS · SELF-STUDY ROADMAP</div>
+          <h1 class="cover-title">
+            物理AI与世界模型领域<br/>
+            <span class="hl">产业、薪资、名校与自学</span><br/>
+            全景战略白皮书
+          </h1>
+          <p class="cover-subtitle">
+            系统剖析 NVIDIA Cosmos、DeepMind Genie、Yann LeCun JEPA/AMI Labs、World Labs 与 Physical Intelligence (π<sub>0</sub>) 构筑的世界模型与具身大脑产业版图，穿透中美韩欧真实薪酬分布、全球 12 大顶尖实验室选校指南与南科大自动化 30 个月硬核自学实战路线（2026–2035）。
+          </p>
+
+          <div class="cover-pillars">
+            <div class="cover-pillar">
+              <div class="num">PILLAR 01 // 产业与技术范式</div>
+              <div class="ttl">世界模型 × 物理仿真 × VLA</div>
+              <div class="desc">拆解隐空间预测(JEPA/TD-MPC2)与交互生成(Cosmos/Genie)双流派、$20B+大脑估值逻辑及中美韩量产分工。</div>
+            </div>
+            <div class="cover-pillar amber">
+              <div class="num">PILLAR 02 // 薪酬实证穿透</div>
+              <div class="ttl">中美韩三大岗位族总包对标</div>
+              <div class="desc">基于Levels.fyi与2026校社招实证，穿透Figure/PI/NVIDIA/Tesla/Boston Dynamics与宇树/智元/银河通用真实回报。</div>
+            </div>
+            <div class="cover-pillar teal">
+              <div class="num">PILLAR 03 // 名校与自学圣经</div>
+              <div class="ttl">全球12大实验室 × 开源靶场</div>
+              <div class="desc">深度评测Stanford/Berkeley/CMU/MIT/NYU/ETH/KAIST/清北实验室，配套CS285/Isaac Lab/Genesis/LeRobot实战树。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cover-bottom">
+          <div class="cover-stats">
+            <div class="cover-stat"><div class="v">04</div><div class="l">物理AI核心层级</div></div>
+            <div class="cover-stat"><div class="v">09</div><div class="l">全矢量工程图表</div></div>
+            <div class="cover-stat"><div class="v">12+</div><div class="l">美欧韩中顶尖实验室</div></div>
+            <div class="cover-stat"><div class="v">2035</div><div class="l">十年技术与职业视窗</div></div>
+          </div>
+          <div class="cover-sign">
+            <div><strong style="color:#FFFFFF;">面向读者：</strong>南方科技大学 自动化与智能制造学院 (AIM) 本科生及具身智能研究者</div>
+            <div>发布日期：2026年11月 · 理性、实证、硬核可执行</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">OVERVIEW // 执行摘要与全书导航</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">EXECUTIVE SUMMARY // FROM TEXT TOKENS TO PHYSICAL INTELLIGENCE</span>
+          <h1>执行摘要：当AI从屏幕走向三维物理世界，人才如何精准卡位？</h1>
+        </div>
+        <div class="tag">核心战略总览</div>
+      </div>
+
+      <div class="thesis-box">
+        <strong>核心战略判断：</strong>2026年全球AI资本与学术前沿正完成从“纯文本大模型”向<strong>“物理AI（Physical AI）与世界模型（World Models）”</strong>的历史性跃迁。大语言模型擅长符号推理，却缺乏对重力、三维几何、碰撞接触与物理因果的内生直觉；世界模型通过隐空间预测（JEPA/Dreamer）与高保真交互仿真（Cosmos/Genie/Genesis），将昂贵的真机试错压缩进GPU算力内部，催生出估值直逼$20B–$39B的通用“机器人大脑”与具身整机巨头，也让兼具<strong>控制论、仿真强化学习与VLA/世界模型</strong>的复合人才成为未来十年最稀缺标的。
+      </div>
+
+      <div class="grid-4" style="margin: 2mm 0 2.8mm 0;">
+        <div class="kpi-box">
+          <div class="kpi-val">$14B–$39B</div>
+          <div class="kpi-lbl">美系头部独角兽估值跃迁</div>
+          <div class="kpi-sub">Figure($39B)、Physical Intelligence(冲刺$20B)、Skild($14B)、AMD拟$8.2B收购World Labs。</div>
+        </div>
+        <div class="kpi-box teal">
+          <div class="kpi-val">$28–56万</div>
+          <div class="kpi-lbl">美系资深WAM/VLA总包</div>
+          <div class="kpi-sub">机器人学习/世界模型岗位较普通SWE溢价25%–45%，头部叠加高额股权。</div>
+        </div>
+        <div class="kpi-box amber">
+          <div class="kpi-val">25–100万+</div>
+          <div class="kpi-lbl">国内具身算法校招爆发</div>
+          <div class="kpi-sub">2026量产元年下，宇树/智元/银河通用应届硕博常规25–45万，顶博破百万。</div>
+        </div>
+        <div class="kpi-box navy">
+          <div class="kpi-val">12大实验室</div>
+          <div class="kpi-lbl">美欧韩中顶尖学术坐标</div>
+          <div class="kpi-sub">Stanford SAIL、Berkeley BAIR、CMU RI、MIT、NYU、ETH RSL、KAIST与清北全景拆解。</div>
+        </div>
+      </div>
+
+      <h2 class="blue">白皮书结构导航（TABLE OF CONTENTS — 聚焦产业、薪资、名校、自学）</h2>
+      <div class="card" style="padding: 1.8mm 4mm;">
+        <div class="toc-item">
+          <div class="toc-num">CH.01</div>
+          <div>
+            <div class="toc-title">产业全景：物理AI与世界模型技术谱系、百亿美元资本格局与2035演进路径</div>
+            <div class="toc-sub">JEPA隐空间 vs 生成式世界模型 · World Labs/AMI Labs/PI/Skild/智元/银河通用锚点 · Sim2Real数据飞轮 · 中美韩三角竞合</div>
+          </div>
+          <div class="toc-pg">P.03 – P.06</div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">CH.02</div>
+          <div>
+            <div class="toc-title">薪酬透视：2026中美韩物理AI三大岗位族总包、股权机制与PPP购买力实证</div>
+            <div class="toc-sub">Levels.fyi与中美韩头部企业锚点（Figure/PI/NVIDIA/Tesla/Boston Dynamics/宇树/智元/银河/现代三星）· 税后PPP真实差距</div>
+          </div>
+          <div class="toc-pg">P.07 – P.08</div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">CH.03</div>
+          <div>
+            <div class="toc-title">名校矩阵：美、欧(ETH/MPI)、韩(KAIST/SNU)与中国顶尖具身与世界模型实验室调研</div>
+            <div class="toc-sub">Stanford/Berkeley/CMU/MIT/NYU导师组全览 · 全球12大实验室五维热力图 · 四大升学路径ROI决策树与PI套磁模板</div>
+          </div>
+          <div class="toc-pg">P.09 – P.11</div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">CH.04</div>
+          <div>
+            <div class="toc-title">自学圣经：全球神课、经典教材、顶会论文、开源仿真/VLA工具树与南科大AIM路线</div>
+            <div class="toc-sub">CS285/CS224R/MIT 6.8200/NYU DL精选 · MuJoCo MJX/Genesis/Isaac Lab/DreamerV3/TD-MPC2/LeRobot/SO-ARM100 · 30个月甘特图</div>
+          </div>
+          <div class="toc-pg">P.12 – P.14</div>
+        </div>
+        <div class="toc-item" style="border-bottom:none;">
+          <div class="toc-num">CH.05</div>
+          <div>
+            <div class="toc-title">黄金实战项目蓝图与2026–2035战略风险对冲</div>
+            <div class="toc-sub">四大零真机至低成本实体机械臂项目Blueprint · 新手低ROI避坑清单 · 未来十年五大结构性跃迁与行动指令</div>
+          </div>
+          <div class="toc-pg">P.15 – P.16</div>
+        </div>
+      </div>
+
+      <div class="thesis-box amber" style="margin-top:2.5mm;">
+        <strong>阅读与使用建议：</strong>若你正在评估具身智能/世界模型长期行业回报与细分赛道，请精读 <strong>CH.01–CH.02（P.03–P.08）</strong>；若你计划申请美欧韩硕博或国内直博，重点对照 <strong>CH.03（P.09–P.11）</strong> 锁定靶向课题组；若你今晚就要搭环境写代码，请直接翻到 <strong>CH.04–CH.05（P.12–P.15）</strong> 按开源工具树打卡。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.02 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 01 // 产业篇 (1/4)：物理AI与世界模型第一性原理与技术谱系</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 01 // FIRST PRINCIPLES &amp; TAXONOMY OF WORLD MODELS</span>
+          <h1>物理AI与世界模型第一性原理：从“预测下一个词”到“推演物理因果”</h1>
+        </div>
+        <div class="tag">技术谱系拆解</div>
+      </div>
+
+      <p>大语言模型在互联网文本上证明了“规模定律”，但在工厂装配、柔性物体操作与复杂道路驾驶中却频频失效——根本原因在于二维文本与静态图像无法编码<strong>重力、刚柔接触碰撞、遮挡持久性及反事实动作因果</strong>。<strong>世界模型（World Models）</strong>通过学习状态转移规律 <span class="mono">s<sub>t+1</sub> = f(s<sub>t</sub>, a<sub>t</sub>)</span>，让物理AI在执行真实动作前先在“脑内仿真推演”，彻底打破机器人真实交互数据的采集瓶颈。</p>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 248" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="248" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">物理AI与世界模型四层技术堆栈与“具身智能第一性原理”（2026–2035基线）</text>
+<rect x="16" y="36" width="450" height="38" rx="4" fill="#F8FAFC" stroke="#475569" stroke-width="1.3"/>
+<text x="25" y="51" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#475569">L3 端侧算力与实时运控</text>
+<text x="456" y="51" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#0B132B">100–1000Hz · Thor/Orin</text>
+<text x="25" y="66" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">全身MPC/WBC控制、力位混合闭环、行星滚柱丝杠与触觉灵巧手执行</text>
+<rect x="16" y="81" width="450" height="38" rx="4" fill="#FFF7ED" stroke="#D95D24" stroke-width="1.3"/>
+<text x="25" y="96" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#D95D24">L2 通用具身大脑 (VLA / WAM)</text>
+<text x="456" y="96" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#0B132B">10–50Hz · 动作块/流匹配</text>
+<text x="25" y="111" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">Pi-0 / Helix / OpenVLA / GR00T，融合多模态感知与灵巧动作Token输出</text>
+<rect x="16" y="126" width="450" height="38" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.3"/>
+<text x="25" y="141" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#1D4ED8">L1 世界模型引擎 (Latent & Gen)</text>
+<text x="456" y="141" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#0B132B">想象推演 · 因果物理预测</text>
+<text x="25" y="156" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">隐空间预测(JEPA/TD-MPC2/Dreamer) + 交互式3D/视频世界(Cosmos/Genie/Marble)</text>
+<rect x="16" y="171" width="450" height="38" rx="4" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.3"/>
+<text x="25" y="186" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#0F766E">L0 GPU多物理仿真与合成数据</text>
+<text x="456" y="186" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#0B132B">10万+ FPS · 虚实迁移底座</text>
+<text x="25" y="201" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">NVIDIA Isaac Lab / Genesis / MuJoCo MJX / Drake 支撑低成本大规模试错</text>
+<rect x="480" y="36" width="244" height="173" rx="5" fill="#0B132B"/>
+<text x="493" y="54" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="9.0" font-weight="700" fill="#38BDF8">为什么世界模型改写物理AI胜负手？</text>
+<rect x="493" y="68" width="58" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#D95D24" stroke-width="1"/>
+<text x="522" y="85" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8.0" font-weight="700" fill="#D95D24">1000×</text>
+<text x="559" y="79" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" font-weight="700" fill="#F8FAFC">真机遥操数据采集成本壁垒</text>
+<text x="559" y="91" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" fill="#94A3B8">世界模型“脑内推演”大幅压缩试错</text>
+<rect x="493" y="102" width="58" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#F59E0B" stroke-width="1"/>
+<text x="522" y="119" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8.0" font-weight="700" fill="#F59E0B">3D+因果</text>
+<text x="559" y="113" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" font-weight="700" fill="#F8FAFC">纯LLM盲区：重力/碰撞/持久性</text>
+<text x="559" y="125" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" fill="#94A3B8">从文本Token概率跃迁至物理动力学</text>
+<rect x="493" y="136" width="58" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#34D399" stroke-width="1"/>
+<text x="522" y="153" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8.0" font-weight="700" fill="#34D399">0-Shot</text>
+<text x="559" y="147" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" font-weight="700" fill="#F8FAFC">V-JEPA/WAM未知场景泛化力</text>
+<text x="559" y="159" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" fill="#94A3B8">未见过的厨房/产线直接规划轨迹</text>
+<rect x="493" y="170" width="58" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#60A5FA" stroke-width="1"/>
+<text x="522" y="187" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8.0" font-weight="700" fill="#60A5FA">20–30%</text>
+<text x="559" y="181" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" font-weight="700" fill="#F8FAFC">智能软件栈主导跨本体估值溢价</text>
+<text x="559" y="193" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" fill="#94A3B8">通用“大脑”可复用到万种硬件形态</text>
+<text x="16" y="240" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">范式迁移：大模型解决“语言与符号推理”，世界模型解决“物理因果与空间推演”，二者耦合形成可落地的具身动作闭环。</text>
+</svg>
+      </div>
+
+      <h2 class="blue">2026年世界模型与具身决策四大核心技术流派横向对标</h2>
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:19%;">技术流派</th>
+            <th style="width:27%;">代表模型与机构</th>
+            <th style="width:28%;">核心数学与工程机制</th>
+            <th style="width:26%;">产业优势与当前瓶颈</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. 隐空间预测模型<br/>(JEPA / MBRL派)</strong></td>
+            <td><strong>AMI Labs</strong> (LeCun)<br/>Meta <strong>V-JEPA 2</strong><br/><strong>DreamerV3 / TD-MPC2</strong></td>
+            <td>丢弃无关背景像素重建，在连续抽象隐空间预测未来状态表征，结合MPC轨迹优化或想象Rollout训练策略</td>
+            <td>算力效率极高、Zero-Shot物理规划强；挑战在于隐空间长程不坍缩与多模态语义对齐</td>
+          </tr>
+          <tr>
+            <td><strong>2. 交互式视频/3D世界模型</strong></td>
+            <td><strong>NVIDIA Cosmos</strong><br/>DeepMind <strong>Genie 3/4</strong><br/><strong>World Labs (Marble)</strong> / Wayve GAIA</td>
+            <td>以动作/相机轨迹为条件生成高帧率、物理几何一致的3D场景与视频流，充当可交互虚拟沙盒与合成数据引擎</td>
+            <td>可直接输出长尾边缘Corner Case视频数据；瓶颈在于高频闭环实时延迟与物理守恒幻觉控制</td>
+          </tr>
+          <tr>
+            <td><strong>3. 视觉-语言-动作大模型 (VLA)</strong></td>
+            <td>Physical Intelligence <strong>π<sub>0</sub> / π<sub>0.5</sub></strong><br/>Figure <strong>Helix</strong> · <strong>OpenVLA</strong><br/>NVIDIA <strong>GR00T</strong></td>
+            <td>以预训练VLM为语义骨干，接入流匹配（Flow Matching）或扩散动作头输出高维连续控制动作块</td>
+            <td>跨任务指令泛化强，是当前整机厂商业化主力；短板在于缺乏显式长程物理后果预测</td>
+          </tr>
+          <tr>
+            <td><strong>4. 融合态：世界动作模型 (WAM)</strong></td>
+            <td>2026前沿收敛方向<br/>(Cosmos+GR00T / 银河星脑 / Skild Brain)</td>
+            <td>将“未来状态预测（World Modeling）”与“动作生成（Action Decoding）”统一在同一扩散或自回归骨干内联合训练</td>
+            <td><strong>公认终局形态</strong>：既能“看懂指令并动手”，又能“预判动作后的物理反馈”</td>
+          </tr>
+        </tbody>
+      </table>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.03 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 01 // 产业篇 (2/4)：全球资本格局、百亿美元估值锚点与2035赛道规模</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 01 // CAPITAL LANDSCAPE, VALUATIONS &amp; 2035 MARKET TAM</span>
+          <h1>百亿美元估值竞赛：为什么纯软件“通用大脑”与“空间世界模型”估值暴涨？</h1>
+        </div>
+        <div class="tag">资本与赛道规模</div>
+      </div>
+
+      <p>2026年是物理AI资本格局分化的关键一年：一级市场不再为单纯能走两步的Demo硬件买单，而是将天量资金砸向两类具备平台级垄断潜力的资产——<strong>跨本体通用具身大脑（VLA/WAM）</strong>与<strong>空间/物理世界模型基础设施</strong>，同时在国内形成跨越“200亿人民币估值俱乐部”的头部整机集中效应。</p>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 244" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="244" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">2026全球物理AI与世界模型标杆估值（$B）与五大细分赛道 2035 市场规模 ($B)</text>
+<rect x="16" y="34" width="328" height="184" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="28" y="51" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#0B132B">2026年代表性企业估值/并购锚点（十亿美元）</text>
+<text x="26" y="72" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">Figure AI (人形全栈)</text>
+<rect x="180" y="64" width="122" height="10" rx="2" fill="#E2E8F0"/>
+<rect x="180" y="64" width="113.3" height="10" rx="2" fill="#1D4ED8"/>
+<text x="298.3" y="72" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#1D4ED8">$39.0B</text>
+<text x="26" y="94" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">Physical Intelligence (VLA大脑)</text>
+<rect x="180" y="86" width="122" height="10" rx="2" fill="#E2E8F0"/>
+<rect x="180" y="86" width="58.1" height="10" rx="2" fill="#1D4ED8"/>
+<text x="243.1" y="94" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#1D4ED8">$20.0B</text>
+<text x="26" y="116" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">Skild AI (跨本体通用大脑)</text>
+<rect x="180" y="108" width="122" height="10" rx="2" fill="#E2E8F0"/>
+<rect x="180" y="108" width="40.7" height="10" rx="2" fill="#1D4ED8"/>
+<text x="225.7" y="116" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#1D4ED8">$14.0B</text>
+<text x="26" y="138" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">Wayve (自动驾驶世界模型)</text>
+<rect x="180" y="130" width="122" height="10" rx="2" fill="#E2E8F0"/>
+<rect x="180" y="130" width="25.0" height="10" rx="2" fill="#6D28D9"/>
+<text x="210.0" y="138" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#6D28D9">$8.6B</text>
+<text x="26" y="160" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">World Labs (AMD $8.2B收购)</text>
+<rect x="180" y="152" width="122" height="10" rx="2" fill="#E2E8F0"/>
+<rect x="180" y="152" width="23.8" height="10" rx="2" fill="#0284C7"/>
+<text x="208.8" y="160" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#0284C7">$8.2B</text>
+<text x="26" y="182" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">智元机器人 (国内~500亿RMB)</text>
+<rect x="180" y="174" width="122" height="10" rx="2" fill="#E2E8F0"/>
+<rect x="180" y="174" width="20.0" height="10" rx="2" fill="#D95D24"/>
+<text x="205.0" y="182" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#D95D24">$6.9B</text>
+<text x="26" y="204" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">AMI Labs (LeCun JEPA种子)</text>
+<rect x="180" y="196" width="122" height="10" rx="2" fill="#E2E8F0"/>
+<rect x="180" y="196" width="13.1" height="10" rx="2" fill="#6D28D9"/>
+<text x="198.1" y="204" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#6D28D9">$4.5B</text>
+<rect x="358" y="34" width="366" height="184" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="370" y="51" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#0B132B">物理AI与世界模型五大赛道 2035 TAM ($B) 与增速</text>
+<text x="370" y="79" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">人形与具身整机及供应链</text>
+<rect x="516" y="70" width="104" height="12" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="70" width="98.9" height="12" rx="2" fill="#D95D24"/>
+<text x="626.0" y="79" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.4" font-weight="700" fill="#D95D24">$195B</text>
+<text x="714" y="79" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#64748B">CAGR 36%</text>
+<text x="370" y="108" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">物理AI端侧算力(Thor等)</text>
+<rect x="516" y="99" width="104" height="12" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="99" width="68.5" height="12" rx="2" fill="#0F766E"/>
+<text x="626.0" y="108" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.4" font-weight="700" fill="#0F766E">$135B</text>
+<text x="714" y="108" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#64748B">CAGR 21%</text>
+<text x="370" y="137" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">世界模型与空间智能平台</text>
+<rect x="516" y="128" width="104" height="12" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="128" width="44.6" height="12" rx="2" fill="#1D4ED8"/>
+<text x="626.0" y="137" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.4" font-weight="700" fill="#1D4ED8">$88B</text>
+<text x="714" y="137" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#64748B">CAGR 38%</text>
+<text x="370" y="166" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">通用具身大模型(VLA/WAM)</text>
+<rect x="516" y="157" width="104" height="12" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="157" width="34.5" height="12" rx="2" fill="#6D28D9"/>
+<text x="626.0" y="166" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.4" font-weight="700" fill="#6D28D9">$68B</text>
+<text x="714" y="166" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#64748B">CAGR 40%</text>
+<text x="370" y="195" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">GPU多物理仿真与合成工具</text>
+<rect x="516" y="186" width="104" height="12" rx="2" fill="#F1F5F9"/>
+<rect x="516" y="186" width="18.3" height="12" rx="2" fill="#0284C7"/>
+<text x="626.0" y="195" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.4" font-weight="700" fill="#0284C7">$36B</text>
+<text x="714" y="195" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#64748B">CAGR 37%</text>
+<text x="16" y="236" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">来源：2026公开融资及并购披露（Physical Intelligence拟融资估值$20B、Skild $14B、AMD拟$8.2B收购World Labs等）及产业研究汇总。</text>
+</svg>
+      </div>
+
+      <h2 class="blue">2026产业价值分配的三大结构性规律</h2>
+      <div class="grid-3" style="margin-top:1.5mm;">
+        <div class="card card-accent-us">
+          <h3>规律 1：通用“大脑”享最高软件估值乘数</h3>
+          <p class="small"><strong>Physical Intelligence</strong> 累计融资超$20B级别资本加持、估值冲刺<strong>$20B</strong>；<strong>Skild AI</strong> 2026年1月完成$1.4B C轮融资、估值跃至<strong>$14B</strong>。原因在于通用“大脑”模型边际复制成本近乎为零，可跨人形、四足、工业机械臂授权收费。</p>
+        </div>
+        <div class="card card-accent-eu">
+          <h3>规律 2：世界模型成为芯片巨头的必争战略并购标的</h3>
+          <p class="small">Fei-Fei Li 创立的 <strong>World Labs</strong> 2026年2月融资$1B（估值$5B），9月即获 <strong>AMD 以$8.2B全股票协议收购</strong>；Yann LeCun 离开Meta创立的 <strong>AMI Labs</strong> 3月斩获$1.03B欧洲史上最大种子轮（投后$4.53B）。算力巨头正争抢物理世界抽象入口。</p>
+        </div>
+        <div class="card card-accent-cn">
+          <h3>规律 3：中国迈入“万台量产与资本分化元年”</h3>
+          <p class="small">2026年8月<strong>宇树科技</strong>登陆科创板成为A股标杆；<strong>智元机器人</strong>估值跃至约<strong>500亿RMB</strong>并启动赴港IPO；<strong>银河通用</strong>累计融资超75亿RMB、估值跨过<strong>200亿RMB</strong>并在宁德时代与药店零售批量交付。纯PPT团队加速出清。</p>
+        </div>
+      </div>
+
+      <div class="thesis-box amber" style="margin-top:2.4mm;">
+        <strong>“卖铲子”超级引擎——NVIDIA 物理AI生态：</strong>无论最终哪家整机或VLA大脑胜出，<strong>NVIDIA</strong> 通过“云端Cosmos世界模型 + Isaac Lab仿真 + 端侧Jetson Thor算力平台”构筑全栈收税底座，2026年物理AI相关年化营收已迈向 <strong>$25B+</strong> 量级。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.04 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 01 // 产业篇 (3/4)：世界模型×仿真数据飞轮与中美韩三角竞合</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 01 // DATA FLYWHEEL ARCHITECTURE &amp; US-CN-KR TRI-POLAR COMPETITION</span>
+          <h1>世界模型×GPU仿真×VLA数据飞轮，与中美韩物理AI三角错位格局</h1>
+        </div>
+        <div class="tag">工程闭环与国别分工</div>
+      </div>
+
+      <p>物理AI面临的最大工程难题是“真实世界交互数据太慢、太贵、易损坏硬件”。2026年领先团队已将研发范式重构为<strong>“世界模型生成长尾场景 → GPU万倍并行物理仿真 → VLA/隐空间策略训练 → 端侧量化部署与失败回流”</strong>的闭环数据飞轮。</p>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="240" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">世界模型 × 物理仿真 × VLA 策略闭环：现代物理AI数据飞轮工程架构</text>
+<defs><marker id="pw_us" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/></marker><marker id="pw_cn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D95D24"/></marker><marker id="pw_kr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/></marker></defs>
+<rect x="16" y="38" width="204" height="68" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="118.0" y="56" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#1D4ED8">1. 世界模型与合成生成</text>
+<text x="26" y="75" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">• Cosmos / Genie 3 / Marble 3D</text>
+<text x="26" y="91" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">• 生成反事实长尾边缘物理场景</text>
+<rect x="268" y="38" width="204" height="68" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+<text x="370.0" y="56" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#0F766E">2. GPU并行物理仿真</text>
+<text x="278" y="75" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">• Isaac Lab / Genesis / MuJoCo MJX</text>
+<text x="278" y="91" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">• 域随机化(摩擦/质量/光照)百万并发</text>
+<rect x="520" y="38" width="204" height="68" rx="5" fill="#FFF7ED" stroke="#D95D24" stroke-width="1.5"/>
+<text x="622.0" y="56" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#D95D24">3. VLA / 隐空间策略训练</text>
+<text x="530" y="75" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">• Pi-0 / OpenVLA / TD-MPC2 / V-JEPA</text>
+<text x="530" y="91" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">• 流匹配动作块(Action Chunking)优化</text>
+<line x1="220" y1="72" x2="266" y2="72" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#pw_us)"/>
+<line x1="472" y1="72" x2="518" y2="72" stroke="#0F766E" stroke-width="1.8" marker-end="url(#pw_kr)"/>
+<rect x="16" y="128" width="346" height="82" rx="5" fill="#0B132B"/>
+<text x="28" y="146" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">5. 失败边界回流与在线微调 (Sim2Real Gap Closure)</text>
+<text x="28" y="162" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#E2E8F0">• 真实产线/家庭长尾失败切片自动回传世界模型重放</text>
+<text x="28" y="177" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#E2E8F0">• 校正摩擦系数/软体形变参数，形成“越用越准”闭环</text>
+<text x="28" y="193" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.0" font-weight="700" fill="#FDBA74">核心价值：把昂贵真机试错转移至算力与仿真沙盒内部</text>
+<rect x="378" y="128" width="346" height="82" rx="5" fill="#F8FAFC" stroke="#D95D24" stroke-width="1.4"/>
+<text x="390" y="146" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.5" font-weight="700" fill="#D95D24">4. 端侧量化部署与高频硬件执行</text>
+<text x="390" y="162" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">• Jetson Thor / 地平线芯片 TensorRT 量化低延迟推理</text>
+<text x="390" y="177" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">• 下层1000Hz全身WBC/力控接管安全碰撞与触觉反馈</text>
+<text x="390" y="193" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.0" font-weight="700" fill="#0B132B">硬件载体：人形(Optimus/G1/Figure) + 双臂轮式(Galbot)</text>
+<line x1="622" y1="106" x2="580" y2="126" stroke="#D95D24" stroke-width="1.6" marker-end="url(#pw_cn)"/>
+<line x1="378" y1="169" x2="364" y2="169" stroke="#D95D24" stroke-width="1.6" marker-end="url(#pw_cn)"/>
+<line x1="118" y1="128" x2="118" y2="108" stroke="#1D4ED8" stroke-width="1.6" marker-end="url(#pw_us)"/>
+<text x="16" y="232" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">工程启示：现代具身岗位要求同时理解“世界模型生成 + GPU并行仿真 + 底层实时控制”，单一模块工程师正在被全栈闭环人才替代。</text>
+</svg>
+      </div>
+
+      <h2 class="blue">全球物理AI与世界模型“中美韩非对称三角格局”</h2>
+      <div class="grid-3">
+        <div class="card card-accent-us">
+          <h3><span class="badge b-us">US</span> 美国：基础模型与芯片栈霸权</h3>
+          <ul class="clean small">
+            <li><strong>核心资产：</strong>垄断<strong>Cosmos / Genie / JEPA / World Labs</strong>等世界模型底座，以及<strong>PI (π<sub>0</sub>) / Skild / Figure Helix</strong>等通用具身算法。</li>
+            <li><strong>算力工具链：</strong>掌控Isaac Lab、MuJoCo MJX、Jetson Thor端侧芯片与云端GPU训练集群。</li>
+            <li><strong>人才需求：</strong>极度渴求WAM/VLA原研科学家、可微仿真与RL核心架构师。</li>
+          </ul>
+        </div>
+        <div class="card card-accent-cn">
+          <h3><span class="badge b-cn">CN</span> 中国：全球供应链与量产落地极</h3>
+          <ul class="clean small">
+            <li><strong>核心资产：</strong>掌控全球70%+执行器、行星滚柱丝杠、灵巧手与传感器产业链，实现<strong>宇树G1</strong>万元美金级成本突破。</li>
+            <li><strong>商业场景：</strong>智元、银河通用、比亚迪/华为具身集群深度扎根3C电子、汽车总装、锂电与智慧零售真实产线。</li>
+            <li><strong>人才需求：</strong>急缺“懂仿真Sim2Real + 懂全身运控 + 能做真机闭环交付”的复合工程师。</li>
+          </ul>
+        </div>
+        <div class="card card-accent-kr">
+          <h3><span class="badge b-kr">KR</span> 韩国：财阀工厂垂直闭环生态</h3>
+          <ul class="clean small">
+            <li><strong>核心资产：</strong><strong>现代汽车 + Boston Dynamics</strong>（电动Atlas直插汽车制造产线）与<strong>三星 + Rainbow Robotics</strong>（半导体晶圆厂自动化）。</li>
+            <li><strong>独特优势：</strong>结合HBM高带宽存储优势与顶级机电制造，走“自有工厂直接消化产能”路径。</li>
+            <li><strong>人才需求：</strong>KAIST/SNU产学研通道稳固，偏好扎实控制理论与感知融合工程师。</li>
+          </ul>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.05 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 01 // 产业篇 (4/4)：2026–2035技术演进与全球核心公司矩阵</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 01 // 2026–2035 ROADMAP &amp; BENCHMARK COMPANY MATRIX</span>
+          <h1>未来十年物理AI与世界模型技术演进图谱，及全球八大标杆企业实景矩阵</h1>
+        </div>
+        <div class="tag">技术演进与标杆企</div>
+      </div>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 224" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="224" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">2026–2035 物理AI与世界模型四大核心技术主线演进路线图</text>
+<rect x="148.0" y="40" width="143.5" height="18" fill="#0B132B" stroke="#334155" stroke-width="0.6"/>
+<text x="219.8" y="52" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#F8FAFC">2026</text>
+<rect x="291.5" y="40" width="143.5" height="18" fill="#0B132B" stroke="#334155" stroke-width="0.6"/>
+<text x="363.2" y="52" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#F8FAFC">2027–2028</text>
+<rect x="435.0" y="40" width="143.5" height="18" fill="#0B132B" stroke="#334155" stroke-width="0.6"/>
+<text x="506.8" y="52" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#F8FAFC">2029–2031</text>
+<rect x="578.5" y="40" width="143.5" height="18" fill="#0B132B" stroke="#334155" stroke-width="0.6"/>
+<text x="650.2" y="52" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#F8FAFC">2032–2035</text>
+<rect x="16" y="62" width="128" height="34" rx="3" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.2"/>
+<text x="80" y="82" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#1D4ED8">世界模型引擎</text>
+<rect x="151.0" y="64" width="137.5" height="30" rx="3" fill="#1D4ED8" fill-opacity="0.10" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="219.8" y="82" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">Cosmos/Genie 3/V-JEPA 2起步</text>
+<rect x="294.5" y="64" width="137.5" height="30" rx="3" fill="#1D4ED8" fill-opacity="0.10" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="363.2" y="82" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">物理守恒3D时空一致生成突破</text>
+<rect x="438.0" y="64" width="137.5" height="30" rx="3" fill="#1D4ED8" fill-opacity="0.10" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="506.8" y="82" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">实时隐空间长程因果规划常态化</text>
+<rect x="581.5" y="64" width="137.5" height="30" rx="3" fill="#1D4ED8" fill-opacity="0.10" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="650.2" y="82" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">通用物理直觉世界基础模型</text>
+<rect x="16" y="100" width="128" height="34" rx="3" fill="#F8FAFC" stroke="#D95D24" stroke-width="1.2"/>
+<text x="80" y="120" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#D95D24">VLA与具身大脑</text>
+<rect x="151.0" y="102" width="137.5" height="30" rx="3" fill="#D95D24" fill-opacity="0.10" stroke="#D95D24" stroke-width="0.9"/>
+<text x="219.8" y="120" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">Pi-0/Helix/OpenVLA灵巧操作</text>
+<rect x="294.5" y="102" width="137.5" height="30" rx="3" fill="#D95D24" fill-opacity="0.10" stroke="#D95D24" stroke-width="0.9"/>
+<text x="363.2" y="120" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">WAM(世界动作模型)统一表征</text>
+<rect x="438.0" y="102" width="137.5" height="30" rx="3" fill="#D95D24" fill-opacity="0.10" stroke="#D95D24" stroke-width="0.9"/>
+<text x="506.8" y="120" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">跨百种本体Zero-Shot迁移</text>
+<rect x="581.5" y="102" width="137.5" height="30" rx="3" fill="#D95D24" fill-opacity="0.10" stroke="#D95D24" stroke-width="0.9"/>
+<text x="650.2" y="120" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">多机协同自主通用物理Agent</text>
+<rect x="16" y="138" width="128" height="34" rx="3" fill="#F8FAFC" stroke="#0F766E" stroke-width="1.2"/>
+<text x="80" y="158" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#0F766E">多物理仿真底座</text>
+<rect x="151.0" y="140" width="137.5" height="30" rx="3" fill="#0F766E" fill-opacity="0.10" stroke="#0F766E" stroke-width="0.9"/>
+<text x="219.8" y="158" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">Isaac Lab/Genesis刚柔耦合</text>
+<rect x="294.5" y="140" width="137.5" height="30" rx="3" fill="#0F766E" fill-opacity="0.10" stroke="#0F766E" stroke-width="0.9"/>
+<text x="363.2" y="158" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">可微物理引擎自动反推参数</text>
+<rect x="438.0" y="140" width="137.5" height="30" rx="3" fill="#0F766E" fill-opacity="0.10" stroke="#0F766E" stroke-width="0.9"/>
+<text x="506.8" y="158" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">光-力-热-触觉全模态仿真</text>
+<rect x="581.5" y="140" width="137.5" height="30" rx="3" fill="#0F766E" fill-opacity="0.10" stroke="#0F766E" stroke-width="0.9"/>
+<text x="650.2" y="158" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">数字孪生零样本直出产线策略</text>
+<rect x="16" y="176" width="128" height="34" rx="3" fill="#F8FAFC" stroke="#6D28D9" stroke-width="1.2"/>
+<text x="80" y="196" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#6D28D9">商业量产与国产链</text>
+<rect x="151.0" y="178" width="137.5" height="30" rx="3" fill="#6D28D9" fill-opacity="0.10" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="219.8" y="196" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">汽车/3C工厂千至万台试点</text>
+<rect x="294.5" y="178" width="137.5" height="30" rx="3" fill="#6D28D9" fill-opacity="0.10" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="363.2" y="196" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">特种高危+商业物流规模盈利</text>
+<rect x="438.0" y="178" width="137.5" height="30" rx="3" fill="#6D28D9" fill-opacity="0.10" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="506.8" y="196" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">BOM下探10万RMB级普及拐点</text>
+<rect x="581.5" y="178" width="137.5" height="30" rx="3" fill="#6D28D9" fill-opacity="0.10" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="650.2" y="196" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">家庭康养与泛工业百万台级生态</text>
+<text x="16" y="216" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">周期规律：2026是“万台试点与资本向头部集中元年”，2027–2029将是世界模型与WAM软件栈从实验室走向规模ROI的黄金窗口。</text>
+</svg>
+      </div>
+
+      <h2 class="blue">全球物理AI与世界模型八大标杆玩家深度档案（2026实证快照）</h2>
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:19%;">企业 / 机构</th>
+            <th style="width:23%;">核心技术路线与代表产品</th>
+            <th style="width:25%;">2026关键商业/资本里程碑</th>
+            <th style="width:33%;">核心用人画像与应届/博士切入点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge b-us">US</span> <strong>Physical Intelligence</strong></td>
+            <td>通用具身VLA底座模型 <span class="mono">π<sub>0</sub> / π<sub>0.5</sub></span>，跨硬件流匹配动作策略</td>
+            <td>累计融资超$2B，拟以近<strong>$20B估值</strong>再融$1B，软件大脑估值第一梯队</td>
+            <td>CoRL/RSS/ICLR顶会一作，极看重跨本体泛化数据管线与大规模VLA训练工程能力</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-us">US</span> <strong>Skild AI</strong></td>
+            <td>Omni-bodied“全能通用脑”，兼容双足/四足/机械臂</td>
+            <td>2026年1月完成软银/英伟达领投$1.4B C轮，<strong>估值$14B</strong></td>
+            <td>偏好大规模仿真RL、Sim2Real鲁棒性及非结构化复杂环境操作人才</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-us">US</span> <strong>Figure AI</strong></td>
+            <td>自研人形整机(Figure 02/03) + <strong>Helix</strong>端到端VLA系统</td>
+            <td>C轮后估值达<strong>$39B</strong>，落地宝马汽车产线多班次工业作业</td>
+            <td>全栈软硬件协同：C++实时控制、触觉/视觉VLA部署与高并发车队调度</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-eu">EU</span> <strong>AMI Labs / World Labs</strong></td>
+            <td>AMI(LeCun): <strong>JEPA</strong>隐空间世界模型；World Labs: 3D空间模型<strong>Marble</strong></td>
+            <td>AMI种子轮$1.03B(<strong>$4.53B</strong>)；AMD 2026.09拟以<strong>$8.2B</strong>收购World Labs</td>
+            <td>自监督表征学习、3D高斯泼溅/隐式几何、视频世界生成与物理约束建模</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-eu">UK</span> <strong>Wayve</strong></td>
+            <td>自动驾驶具身AI与<strong>GAIA</strong>驾驶世界模型</td>
+            <td>2026年2月完成$1.2B D轮（含里程碑达$1.5B），投后<strong>$8.6B</strong></td>
+            <td>端到端驾驶策略、Action-Conditioned生成式长尾仿真与车载端侧推理</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-us">US</span> <strong>NVIDIA (Cosmos/Isaac)</strong></td>
+            <td><strong>Cosmos</strong>世界基础模型 + <strong>Isaac Lab</strong> + <strong>GR00T</strong> + Jetson Thor</td>
+            <td>物理AI相关收入迈向<strong>$25B+</strong>年化规模，成为行业标准底层基础设施</td>
+            <td>GPU并行物理仿真内核(PhysX/Warp)、合成数据管线与TensorRT边缘部署</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-cn">CN</span> <strong>宇树 / 智元机器人</strong></td>
+            <td>宇树(H1/H2/G1全栈运控)；智元(灵渠OS+全系列具身整机)</td>
+            <td>宇树2026.08登陆A股科创板；智元估值约<strong>500亿RMB</strong>启动赴港IPO</td>
+            <td>强化学习双足运控、ROS2/C++实时中间件、多模态数据采集与工业产线集成</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-cn">CN</span> <strong>银河通用 (Galbot)</strong></td>
+            <td><strong>AstraBrain银河星脑</strong> + 合成仿真闭环 + Galbot G1/S1</td>
+            <td>2026.03再融25亿(累计超75亿)，估值破<strong>200亿RMB</strong>，批量进驻宁德时代</td>
+            <td>“具身领航者计划”：仿真合成数据、灵巧手抓取、VLA后训练与真实工业部署</td>
+          </tr>
+        </tbody>
+      </table>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.06 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 02 // 薪资篇 (1/2)：2026中美韩物理AI与世界模型三大岗位族实证</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 02 // GLOBAL COMPENSATION BENCHMARKS (US / CN / KR)</span>
+          <h1>2026 中美韩物理AI与世界模型薪酬实证：三大岗位族总包全景</h1>
+        </div>
+        <div class="tag">全球薪酬对照</div>
+      </div>
+
+      <p>与传统软件或通用LLM应用岗相比，2026年具备<strong>物理AI、世界模型与Sim2Real闭环经验</strong>的工程师享受 <strong>25%–45% 的结构性薪资溢价</strong>。按汇率 <span class="mono">1 USD ≈ 7.2 CNY ≈ 1,400 KRW</span> 口径，下表对齐了美、中、韩三地核心岗位族真实总包中位数。</p>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 246" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="246" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">2026 中美韩 物理AI与世界模型三大核心岗位族总包中位数（万美元/年，Nominal USD）</text>
+<rect x="466" y="12" width="10" height="10" rx="2" fill="#1D4ED8"/>
+<text x="480" y="20" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">美国 (含RSU/股权)</text>
+<rect x="558" y="12" width="10" height="10" rx="2" fill="#D95D24"/>
+<text x="572" y="20" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">中国 (含校社溢价)</text>
+<rect x="650" y="12" width="10" height="10" rx="2" fill="#0F766E"/>
+<text x="664" y="20" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#1E293B">韩国 (本土+BD均值)</text>
+<rect x="16" y="36" width="224" height="172" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="128.0" y="52" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.0" font-weight="700" fill="#0B132B">岗位族1: 世界模型与WAM/VLA算法</text>
+<line x1="32" y1="161.0" x2="230" y2="161.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="29" y="164.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">15</text>
+<line x1="32" y1="136.0" x2="230" y2="136.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="29" y="139.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">30</text>
+<line x1="32" y1="111.0" x2="230" y2="111.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="29" y="114.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">45</text>
+<line x1="32" y1="86.0" x2="230" y2="86.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="29" y="89.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">60</text>
+<rect x="42" y="153.5" width="12" height="32.5" rx="1.5" fill="#1D4ED8"/>
+<text x="48" y="150.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">20</text>
+<rect x="57" y="175.2" width="12" height="10.8" rx="1.5" fill="#D95D24"/>
+<text x="63" y="172.2" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">6</text>
+<rect x="72" y="176.0" width="12" height="10.0" rx="1.5" fill="#0F766E"/>
+<text x="78" y="173.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">6</text>
+<text x="62" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">应届</text>
+<rect x="106" y="129.3" width="12" height="56.7" rx="1.5" fill="#1D4ED8"/>
+<text x="112" y="126.3" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">34</text>
+<rect x="121" y="163.5" width="12" height="22.5" rx="1.5" fill="#D95D24"/>
+<text x="127" y="160.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">14</text>
+<rect x="136" y="168.5" width="12" height="17.5" rx="1.5" fill="#0F766E"/>
+<text x="142" y="165.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">10</text>
+<text x="126" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">3-5年</text>
+<rect x="170" y="92.7" width="12" height="93.3" rx="1.5" fill="#1D4ED8"/>
+<text x="176" y="89.7" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">56</text>
+<rect x="185" y="141.0" width="12" height="45.0" rx="1.5" fill="#D95D24"/>
+<text x="191" y="138.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">27</text>
+<rect x="200" y="155.2" width="12" height="30.8" rx="1.5" fill="#0F766E"/>
+<text x="206" y="152.2" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">18</text>
+<text x="190" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">资深/Lead</text>
+<rect x="258" y="36" width="224" height="172" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="370.0" y="52" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.0" font-weight="700" fill="#0B132B">岗位族2: 物理仿真与Sim2Real工程</text>
+<line x1="274" y1="161.0" x2="472" y2="161.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="271" y="164.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">15</text>
+<line x1="274" y1="136.0" x2="472" y2="136.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="271" y="139.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">30</text>
+<line x1="274" y1="111.0" x2="472" y2="111.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="271" y="114.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">45</text>
+<line x1="274" y1="86.0" x2="472" y2="86.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="271" y="89.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">60</text>
+<rect x="284" y="156.8" width="12" height="29.2" rx="1.5" fill="#1D4ED8"/>
+<text x="290" y="153.8" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">18</text>
+<rect x="299" y="176.3" width="12" height="9.7" rx="1.5" fill="#D95D24"/>
+<text x="305" y="173.3" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">6</text>
+<rect x="314" y="176.7" width="12" height="9.3" rx="1.5" fill="#0F766E"/>
+<text x="320" y="173.7" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">6</text>
+<text x="304" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">应届</text>
+<rect x="348" y="136.8" width="12" height="49.2" rx="1.5" fill="#1D4ED8"/>
+<text x="354" y="133.8" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">30</text>
+<rect x="363" y="166.0" width="12" height="20.0" rx="1.5" fill="#D95D24"/>
+<text x="369" y="163.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">12</text>
+<rect x="378" y="170.2" width="12" height="15.8" rx="1.5" fill="#0F766E"/>
+<text x="384" y="167.2" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">10</text>
+<text x="368" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">3-5年</text>
+<rect x="412" y="106.0" width="12" height="80.0" rx="1.5" fill="#1D4ED8"/>
+<text x="418" y="103.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">48</text>
+<rect x="427" y="146.0" width="12" height="40.0" rx="1.5" fill="#D95D24"/>
+<text x="433" y="143.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">24</text>
+<rect x="442" y="157.7" width="12" height="28.3" rx="1.5" fill="#0F766E"/>
+<text x="448" y="154.7" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">17</text>
+<text x="432" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">资深/Lead</text>
+<rect x="500" y="36" width="224" height="172" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="612.0" y="52" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.0" font-weight="700" fill="#0B132B">岗位族3: 全身运控/触觉与端侧部署</text>
+<line x1="516" y1="161.0" x2="714" y2="161.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="513" y="164.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">15</text>
+<line x1="516" y1="136.0" x2="714" y2="136.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="513" y="139.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">30</text>
+<line x1="516" y1="111.0" x2="714" y2="111.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="513" y="114.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">45</text>
+<line x1="516" y1="86.0" x2="714" y2="86.0" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="513" y="89.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">60</text>
+<rect x="526" y="158.5" width="12" height="27.5" rx="1.5" fill="#1D4ED8"/>
+<text x="532" y="155.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">16</text>
+<rect x="541" y="177.3" width="12" height="8.7" rx="1.5" fill="#D95D24"/>
+<text x="547" y="174.3" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">5</text>
+<rect x="556" y="175.7" width="12" height="10.3" rx="1.5" fill="#0F766E"/>
+<text x="562" y="172.7" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">6</text>
+<text x="546" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">应届</text>
+<rect x="590" y="141.0" width="12" height="45.0" rx="1.5" fill="#1D4ED8"/>
+<text x="596" y="138.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">27</text>
+<rect x="605" y="168.5" width="12" height="17.5" rx="1.5" fill="#D95D24"/>
+<text x="611" y="165.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">10</text>
+<rect x="620" y="169.3" width="12" height="16.7" rx="1.5" fill="#0F766E"/>
+<text x="626" y="166.3" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">10</text>
+<text x="610" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">3-5年</text>
+<rect x="654" y="112.7" width="12" height="73.3" rx="1.5" fill="#1D4ED8"/>
+<text x="660" y="109.7" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#1D4ED8">44</text>
+<rect x="669" y="151.0" width="12" height="35.0" rx="1.5" fill="#D95D24"/>
+<text x="675" y="148.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#D95D24">21</text>
+<rect x="684" y="156.8" width="12" height="29.2" rx="1.5" fill="#0F766E"/>
+<text x="690" y="153.8" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.2" font-weight="700" fill="#0F766E">18</text>
+<text x="674" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" font-weight="700" fill="#1E293B">资深/Lead</text>
+<text x="16" y="238" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">数据锚点：Levels.fyi (2026) Figure AI/Tesla/Boston Dynamics/NVIDIA + 国内宇树/智元/银河通用校社招口径（汇率1 USD=7.2 CNY=1,400 KRW）。</text>
+</svg>
+      </div>
+
+      <h2 class="blue">2026 中美韩标杆企业公开与实证薪酬锚点（Levels.fyi + 校社招调研）</h2>
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:22%;">标杆企业</th>
+            <th style="width:27%;">核心物理AI / 世界模型岗位</th>
+            <th style="width:23%;">2026年化总包锚点</th>
+            <th style="width:28%;">结构特征与核心门槛备注</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge b-us">US</span> <strong>Figure AI</strong></td>
+            <td>Helix VLA / Robotics AI Engineer</td>
+            <td class="mono"><strong>$255K</strong> median<br/><span class="small">资深可达 <strong>$350K–$450K+</strong></span></td>
+            <td>$39B高估值下高比例期权激励；极重工程交付速度与端到端策略真机稳定率</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-us">US</span> <strong>Physical Intelligence / Skild</strong></td>
+            <td>Robot Foundation Model / WAM Researcher</td>
+            <td class="mono"><strong>$260K–$600K+</strong><br/><span class="small">顶会核心研究员更高</span></td>
+            <td>顶级风投支撑的软件大脑估值奇迹，对标OpenAI/Anthropic抢夺顶会一作博士</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-us">US</span> <strong>NVIDIA / Tesla Optimus</strong></td>
+            <td>Cosmos World Model / Optimus Control AI</td>
+            <td class="mono"><strong>$250K–$480K+</strong><br/><span class="small">Base + 4年RSU复利</span></td>
+            <td>二级市场高流动性RSU，抗风险极强；需扎实的CUDA/Isaac/RL或全身控制功底</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-us">US/KR</span> <strong>Boston Dynamics</strong></td>
+            <td>Electric Atlas Perception / Whole-Body RL</td>
+            <td class="mono"><strong>$220K</strong> median<br/><span class="small">软件/AI岗 <strong>$160K–$250K+</strong></span></td>
+            <td>虽属现代汽车集团但驻波士顿按美系薪资定级，传统动力学+RL融合天花板</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-cn">CN</span> <strong>宇树 / 智元 / 银河通用</strong></td>
+            <td>具身大模型 / 世界模型 / Sim2Real (校招)</td>
+            <td class="mono"><strong>25–45万 RMB</strong> (常规硕博)<br/><span class="small">顶博/领航计划 <strong>50–100万+</strong></span></td>
+            <td>2026抢人大战元年，应届薪资较传统机械/自动化翻倍；3–5年骨干达50–90万+</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-cn">CN</span> <strong>华为 / 字节 / 比亚迪具身</strong></td>
+            <td>世界模型预研(GR系列) / 具身运控架构</td>
+            <td class="mono"><strong>45–120万+ RMB</strong><br/><span class="small">天才少年/顶博突破200万</span></td>
+            <td>依托超大规模算力卡池与工业制造场景，适合系统工程与大规模视频世界模型人才</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-kr">KR</span> <strong>现代 / 三星 / Rainbow</strong></td>
+            <td>Robotics / Physical AI R&amp;D (韩国本土)</td>
+            <td class="mono"><strong>0.5–1.8亿 KRW</strong><br/><span class="small">约 <strong>$36K–$130K+</strong> 含分红</span></td>
+            <td>韩国本土Base偏稳健但叠加10%–30%业绩奖金与住房津贴，赴美分部可跳升至美系薪资</td>
+          </tr>
+        </tbody>
+      </table>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.07 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 02 // 薪资篇 (2/2)：薪酬结构拆解、股权复利与税后PPP真实购买力</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 02 // PAY STRUCTURE, EQUITY UPSIDE &amp; AFTER-TAX PPP REALITY</span>
+          <h1>穿透名义数字：美系股权期权、国内具身溢价与税后PPP购买力真相</h1>
+        </div>
+        <div class="tag">薪酬结构拆解</div>
+      </div>
+
+      <p>跨国对比物理AI职业回报时，绝不能只把年薪按汇率换算成美元。2026年美、中、韩三地形成了截然不同的财富分配结构：硅谷/波士顿由<strong>50%+股权/RSU</strong>主导，深圳/上海依赖<strong>高现金流+低税负PPP红利+上市期权</strong>，而韩国则呈现“本土稳健、美系分部跃迁”的双轨特征。</p>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 226" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="226" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">物理AI工程师薪酬结构拆解（Base/奖金/股权）与税后购买力平价(PPP)校正</text>
+<rect x="16" y="34" width="366" height="162" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="28" y="52" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.5" font-weight="700" fill="#0B132B">典型3–5年骨干岗总包构成比例（%）</text>
+<rect x="190" y="44" width="9" height="9" rx="1.5" fill="#334155"/>
+<text x="202" y="52" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" fill="#1E293B">固定Base</text>
+<rect x="253" y="44" width="9" height="9" rx="1.5" fill="#0F766E"/>
+<text x="265" y="52" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" fill="#1E293B">绩效/签约奖金</text>
+<rect x="316" y="44" width="9" height="9" rx="1.5" fill="#1D4ED8"/>
+<text x="328" y="52" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" fill="#1E293B">RSU/独角兽股权</text>
+<text x="26" y="82" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">美系独角兽 (PI/Figure)</text>
+<rect x="148" y="72" width="92.4" height="15" fill="#334155"/>
+<text x="194.2" y="82" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">42%</text>
+<rect x="240.4" y="72" width="17.6" height="15" fill="#0F766E"/>
+<rect x="258.0" y="72" width="110.0" height="15" fill="#1D4ED8"/>
+<text x="313.0" y="82" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">50%</text>
+<text x="26" y="112" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">美系大厂 (NVIDIA/Tesla)</text>
+<rect x="148" y="102" width="83.6" height="15" fill="#334155"/>
+<text x="189.8" y="112" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">38%</text>
+<rect x="231.6" y="102" width="26.4" height="15" fill="#0F766E"/>
+<text x="244.8" y="112" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">12%</text>
+<rect x="258.0" y="102" width="110.0" height="15" fill="#1D4ED8"/>
+<text x="313.0" y="112" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">50%</text>
+<text x="26" y="142" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">中国具身龙头 (智元/银河)</text>
+<rect x="148" y="132" width="123.2" height="15" fill="#334155"/>
+<text x="209.6" y="142" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">56%</text>
+<rect x="271.2" y="132" width="48.4" height="15" fill="#0F766E"/>
+<text x="295.4" y="142" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">22%</text>
+<rect x="319.6" y="132" width="48.4" height="15" fill="#1D4ED8"/>
+<text x="343.8" y="142" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">22%</text>
+<text x="26" y="172" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">韩系财阀 (现代/三星本土)</text>
+<rect x="148" y="162" width="149.6" height="15" fill="#334155"/>
+<text x="222.8" y="172" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">68%</text>
+<rect x="297.6" y="162" width="61.6" height="15" fill="#0F766E"/>
+<text x="328.4" y="172" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#FFFFFF">28%</text>
+<rect x="359.2" y="162" width="8.8" height="15" fill="#1D4ED8"/>
+<rect x="396" y="34" width="328" height="162" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="410" y="52" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.5" font-weight="700" fill="#0B132B">3–5年骨干名义美元 vs 税后PPP真实购买力</text>
+<text x="408" y="82" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">硅谷/波士顿 (美系核心)</text>
+<rect x="526" y="72" width="136.0" height="9" rx="1.5" fill="#94A3B8"/>
+<text x="667.0" y="80" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#475569">名义 100</text>
+<rect x="526" y="84" width="136.0" height="10" rx="1.5" fill="#1D4ED8"/>
+<text x="667.0" y="92" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#1D4ED8">PPP 100</text>
+<text x="408" y="122" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">深圳/上海 (国内具身龙头)</text>
+<rect x="526" y="112" width="54.4" height="9" rx="1.5" fill="#94A3B8"/>
+<text x="585.4" y="120" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#475569">名义 40</text>
+<rect x="526" y="124" width="96.6" height="10" rx="1.5" fill="#D95D24"/>
+<text x="627.6" y="132" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#D95D24">PPP 71</text>
+<text x="408" y="162" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">首尔/板桥 (韩系机器人)</text>
+<rect x="526" y="152" width="43.5" height="9" rx="1.5" fill="#94A3B8"/>
+<text x="574.5" y="160" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#475569">名义 32</text>
+<rect x="526" y="164" width="62.6" height="10" rx="1.5" fill="#0F766E"/>
+<text x="593.6" y="172" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#0F766E">PPP 46</text>
+<text x="16" y="218" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">PPP说明：硅谷扣除约38%税负与高昂住房后作为基准100；深圳/上海具身核心骨干叠加低税负与生活成本，实际购买力可达硅谷约71%。</text>
+</svg>
+      </div>
+
+      <h2 class="blue">2026年物理AI求职必须看透的四大薪酬真相</h2>
+      <div class="grid-2" style="margin-bottom:2mm;">
+        <div class="card card-accent-us">
+          <h3>真相一：世界模型/VLA算法岗享25%–45%跨赛道溢价</h3>
+          <p class="small">2026年通用全栈SWE美国中位包在$15万–$19万区间，而掌握<strong>VLA/世界模型/Isaac Lab Sim2Real</strong>的工程师中位包直接跳升至$22万–$34万+，原因在于“既懂PyTorch大模型训练、又懂刚体动力学和真机硬件Debug”的交叉人才全球存量极少。</p>
+        </div>
+        <div class="card card-accent-cn">
+          <h3>真相二：国内“25–45万起步、顶博百万”并非短期泡沫</h3>
+          <p class="small">宇树科创板上市、智元冲刺港股与银河通用量产交付，让头部具身企业拥有真实融资造血与商业订单。国内大厂（字节Seed/华为/大疆）与200亿估值独角兽正用互联网大厂级别现金（45–90万+）抢夺具备真机落地经验的自动化/CS硕博。</p>
+        </div>
+        <div class="card card-accent-kr">
+          <h3>真相三：韩国路径的正确打开方式是“KAIST读研 → 赴美BD或回国”</h3>
+          <p class="small">韩国本土机器人工程师起薪仅约5,000万–7,000万韩元（约26–36万RMB），低于国内一线具身独角兽。但现代集团控股<strong>Boston Dynamics</strong>后打通了美韩研发走廊；利用韩国全奖读博攒下顶会与真机履历，再跳转波士顿/硅谷或回国大厂是最优套利解。</p>
+        </div>
+        <div class="card card-accent-navy">
+          <h3>真相四：警惕“纯数据标注/调参手”，向“仿真+控制+系统”纵深迁移</h3>
+          <p class="small">只会操作遥操手柄采集数据或跑通现成开源训练脚本的初级岗位正在快速贬值；真正维持高薪护城河的是<strong>构建高保真多物理仿真环境、设计可迁移隐空间世界模型、优化端侧1000Hz低延迟推理与力控安全边界</strong>。</p>
+        </div>
+      </div>
+
+      <div class="thesis-box amber">
+        <strong>个人长期资产公式：</strong>净资产增速 = <strong>跨栈稀缺度（物理动力学 × 世界模型 × 端侧系统）× 股权平台乘数（已上市RSU / 头部拟IPO期权）× 区域税后PPP留存率（深圳/上海已达硅谷71%）</strong>。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.08 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 03 // 名校篇 (1/3)：美国顶尖大学物理AI与世界模型实验室矩阵</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 03 // GLOBAL ELITE GRADUATE PROGRAMS — UNITED STATES</span>
+          <h1>美国顶尖大学 物理AI与世界模型研究生项目（MS / PhD）与王牌课题组</h1>
+        </div>
+        <div class="tag">美国名校矩阵</div>
+      </div>
+
+      <p>美国高校几乎囊括了现代世界模型与具身学习的核心学术源头：从<strong>Stanford/Berkeley</strong>的VLA与空间智能，到<strong>CMU/MIT</strong>的全身动态控制与TD-MPC2，再到<strong>NYU</strong>的JEPA自监督世界模型阵营。申请切忌唯综排论，必须锁定在<strong>CoRL / RSS / ICRA / NeurIPS / ICLR / CVPR</strong>持续产出开源系统与代表作的PI。</p>
+
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:15%;">顶尖大学与项目</th>
+            <th style="width:25%;">物理AI / 世界模型核心导师</th>
+            <th style="width:30%;">主攻方向与代表开源/框架成果</th>
+            <th style="width:30%;">南科大自动化本科生申请切入点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Stanford</strong><br/><span class="small">CS / EE / ME<br/>(SAIL / SVLL)</span></td>
+            <td><strong>Fei-Fei Li</strong> (空间智能)<br/><strong>Chelsea Finn</strong> (CS224R)<br/><strong>Karen Liu / Shuran Song</strong></td>
+            <td>3D空间世界模型(World Labs)、<strong>BEHAVIOR</strong>家居基准、双臂灵巧操作(ALOHA/UMI)、VLA策略</td>
+            <td><span class="badge b-us">全美第一梯队</span> 竞争极烈，建议大三争取暑研，用高分GPA+高质量Sim2Real开源项目破局</td>
+          </tr>
+          <tr>
+            <td><strong>UC Berkeley</strong><br/><span class="small">EECS (PhD/MEng)<br/>(BAIR)</span></td>
+            <td><strong>Sergey Levine</strong> (CS285)<br/><strong>Pieter Abbeel / Jitendra Malik</strong><br/><strong>Ken Goldberg</strong></td>
+            <td><strong>OpenVLA / Octo</strong>、Offline RL、视觉预见世界模型、人形Sim2Real全身控制</td>
+            <td>Physical Intelligence创业核心源头；深度复现CS285作业并向LeRobot/OpenVLA提PR极加分</td>
+          </tr>
+          <tr>
+            <td><strong>CMU RI</strong><br/><span class="small">Robotics Institute<br/>(MS-R / PhD)</span></td>
+            <td><strong>Deepak Pathak / Abhinav Gupta</strong><br/><strong>Guanya Shi / Zackory Erickson</strong></td>
+            <td>野外部署足式/人形运控、视触觉世界模型(<em>Humanoid Touch Dream</em>)、安全交互规划</td>
+            <td>CMU RI拥有全美最完整机器人硬件平台与MS项目(MSR/MRSD)，对工科动手背景极为友好</td>
+          </tr>
+          <tr>
+            <td><strong>MIT CSAIL</strong><br/><span class="small">EECS / AeroAstro<br/>(PhD直博为主)</span></td>
+            <td><strong>Russ Tedrake</strong> (6.8200)<br/><strong>Pulkit Agrawal / Daniela Rus</strong></td>
+            <td><strong>Drake</strong>可微动力学仿真、<strong>TD-MPC2</strong>潜空间规划、高敏捷足式与欠驱动控制</td>
+            <td>极其看重数学物理建模与非线性控制功底；南科大AIM控制理论+Drake仿真作业天然契合</td>
+          </tr>
+          <tr>
+            <td><strong>NYU CDS/Courant</strong><br/><span class="small">CS / Data Science</span></td>
+            <td><strong>Yann LeCun</strong> (JEPA/AMI)<br/><strong>Lerrel Pinto / Saining Xie</strong></td>
+            <td><strong>I-JEPA / V-JEPA</strong>隐空间世界模型、极低成本家庭灵巧操作(Dobb-E)、视觉表征学习</td>
+            <td>全美研究“非像素生成派世界模型(JEPA)”第一重镇；适合偏爱表征学习与极简硬件验证者</td>
+          </tr>
+          <tr>
+            <td><strong>UCSD / Gatech</strong><br/><span class="small">CSE / ECE / ML</span></td>
+            <td><strong>Hao Su / Xiaolong Wang</strong> (UCSD)<br/><strong>Danfei Xu / Seth Hutchinson</strong> (GT)</td>
+            <td><strong>SAPIEN / ManiSkill</strong>高速物理仿真基准、人形全身灵巧操作、可泛化场景表征</td>
+            <td>UCSD与GT拥有极高PhD/MS录取性价比，华人及强工科背景导师多，直通硅谷具身大厂</td>
+          </tr>
+          <tr>
+            <td><strong>UT Austin / UW</strong><br/><span class="small">CS / Robotics</span></td>
+            <td><strong>Yuke Zhu</strong> (UT Austin)<br/><strong>Dieter Fox / Abhishek Gupta</strong> (UW)</td>
+            <td>Robosuite/LIBERO基准、NVIDIA Isaac Lab核心生态联动、多任务模仿学习</td>
+            <td>两校均在具身操作数据集与NVIDIA仿真体系中占据枢纽地位，PhD全奖资助稳定</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="card card-accent-us" style="margin-top:1.5mm;">
+        <h3>南科大 AIM 本科生的美研申博非对称优势：为什么“控制+仿真”比“纯刷CV论文”更具竞争力？</h3>
+        <p class="small">当前全球纯多模态/NLP申请者高度同质化，美国顶尖机器人实验室最头疼的是招来的学生“只会调PyTorch却连坐标变换、刚体惯量矩阵、PD增益调参和ROS2实时线程都不会”。南科大AIM学生天然具备<strong>现代控制理论、机器人动力学与机电系统直觉</strong>，只要补齐<strong>CS285/CS224R + Isaac Lab/Genesis + 世界模型复现</strong>，在套磁阶段便能碾压绝大多数纯CS背景竞争者。</p>
+      </div>
+
+      <div class="thesis-box amber" style="margin-top:2.2mm;">
+        <strong>美研申校组合建议（冲刺—稳健—保底）：</strong>冲刺档瞄准 <strong>Stanford / Berkeley / CMU RI / MIT</strong>；高性价比主力强推 <strong>UCSD / Georgia Tech / UT Austin / UW / NYU</strong>（全奖PhD名额充沛且物理仿真与世界模型方向产出极稳）；若需强工程跳板可搭配 <strong>CMU MS-R / MRSD</strong> 与 <strong>Berkeley MEng</strong>。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.09 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 03 // 名校篇 (2/3)：全球十二大物理AI与世界模型实验室热力矩阵</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 03 // GLOBAL TOP 12 PHYSICAL AI &amp; WORLD MODEL LABS (US / EU / KR / CN)</span>
+          <h1>全球十二大 物理AI与世界模型顶尖实验室五维对比：欧、韩、中重镇全解</h1>
+        </div>
+        <div class="tag">全球实验室热力图</div>
+      </div>
+
+      <div class="chart-wrap" style="margin-bottom:1.4mm;">
+        <svg viewBox="0 0 740 286" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="286" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">全球十二大 物理AI与世界模型顶尖名校实验室五维评估热力图（0–10分）</text>
+<text x="295.0" y="38" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" font-weight="700" fill="#0B132B">世界模型/空间</text>
+<text x="389.0" y="38" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" font-weight="700" fill="#0B132B">VLA与灵巧操作</text>
+<text x="483.0" y="38" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" font-weight="700" fill="#0B132B">RL与Sim2Real</text>
+<text x="577.0" y="38" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" font-weight="700" fill="#0B132B">动力学与运控</text>
+<text x="671.0" y="38" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" font-weight="700" fill="#0B132B">产业转化与ROI</text>
+<rect x="16" y="48.0" width="22" height="13.5" rx="2" fill="#1D4ED8"/>
+<text x="27" y="57.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="58.0" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">Stanford (SAIL / SVLL / Finn)</text>
+<rect x="251" y="47.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="295.0" y="57.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.9</text>
+<rect x="345" y="47.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="389.0" y="57.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">10.0</text>
+<rect x="439" y="47.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="57.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="533" y="47.5" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="577.0" y="57.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.2</text>
+<rect x="627" y="47.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="671.0" y="57.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="16" y="66.5" width="22" height="13.5" rx="2" fill="#1D4ED8"/>
+<text x="27" y="76.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="76.5" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">UC Berkeley (BAIR / Levine)</text>
+<rect x="251" y="66.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="76.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="345" y="66.0" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="389.0" y="76.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.9</text>
+<rect x="439" y="66.0" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="483.0" y="76.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">10.0</text>
+<rect x="533" y="66.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="577.0" y="76.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="627" y="66.0" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="671.0" y="76.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="16" y="85.0" width="22" height="13.5" rx="2" fill="#1D4ED8"/>
+<text x="27" y="94.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="95.0" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">CMU RI (Pathak / Gupta / Shi)</text>
+<rect x="251" y="84.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="94.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="345" y="84.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="389.0" y="94.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="439" y="84.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="483.0" y="94.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="533" y="84.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="577.0" y="94.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.9</text>
+<rect x="627" y="84.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="94.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="16" y="103.5" width="22" height="13.5" rx="2" fill="#1D4ED8"/>
+<text x="27" y="113.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="113.5" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">MIT CSAIL (Tedrake / Agrawal)</text>
+<rect x="251" y="103.0" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="295.0" y="113.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.2</text>
+<rect x="345" y="103.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="389.0" y="113.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="439" y="103.0" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="483.0" y="113.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="533" y="103.0" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="577.0" y="113.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">10.0</text>
+<rect x="627" y="103.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="113.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="16" y="122.0" width="22" height="13.5" rx="2" fill="#1D4ED8"/>
+<text x="27" y="131.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="132.0" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">NYU CDS (LeCun / Pinto / Xie)</text>
+<rect x="251" y="121.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="295.0" y="131.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">10.0</text>
+<rect x="345" y="121.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="389.0" y="131.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="439" y="121.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="131.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="533" y="121.5" width="88" height="15.0" rx="3" fill="#F1F5F9"/>
+<text x="577.0" y="131.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#334155">8.6</text>
+<rect x="627" y="121.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="131.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="16" y="140.5" width="22" height="13.5" rx="2" fill="#1D4ED8"/>
+<text x="27" y="150.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="150.5" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">UCSD / Gatech / UT Austin</text>
+<rect x="251" y="140.0" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="295.0" y="150.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.1</text>
+<rect x="345" y="140.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="389.0" y="150.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="439" y="140.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="150.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="533" y="140.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="577.0" y="150.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="627" y="140.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="150.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="16" y="159.0" width="22" height="13.5" rx="2" fill="#6D28D9"/>
+<text x="27" y="168.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">EU</text>
+<text x="44" y="169.0" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">ETH Zürich (RSL / ASL / CVG)</text>
+<rect x="251" y="158.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="168.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="345" y="158.5" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="168.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.0</text>
+<rect x="439" y="158.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="483.0" y="168.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="533" y="158.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="577.0" y="168.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">10.0</text>
+<rect x="627" y="158.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="671.0" y="168.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="16" y="177.5" width="22" height="13.5" rx="2" fill="#6D28D9"/>
+<text x="27" y="187.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">EU</text>
+<text x="44" y="187.5" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">MPI-IS Tübingen / 剑桥Wayve</text>
+<rect x="251" y="177.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="187.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="345" y="177.0" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="187.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.1</text>
+<rect x="439" y="177.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="187.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="533" y="177.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="577.0" y="187.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="627" y="177.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="187.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="16" y="196.0" width="22" height="13.5" rx="2" fill="#0F766E"/>
+<text x="27" y="205.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">KR</text>
+<text x="44" y="206.0" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">KAIST (RIT / HUBO / Shin)</text>
+<rect x="251" y="195.5" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="295.0" y="205.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.0</text>
+<rect x="345" y="195.5" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="205.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.1</text>
+<rect x="439" y="195.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="205.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="533" y="195.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="577.0" y="205.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="627" y="195.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="671.0" y="205.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="16" y="214.5" width="22" height="13.5" rx="2" fill="#0F766E"/>
+<text x="27" y="224.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">KR</text>
+<text x="44" y="224.5" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">SNU 首尔大 (机器人与触觉)</text>
+<rect x="251" y="214.0" width="88" height="15.0" rx="3" fill="#F1F5F9"/>
+<text x="295.0" y="224.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#334155">8.8</text>
+<rect x="345" y="214.0" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="224.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.0</text>
+<rect x="439" y="214.0" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="483.0" y="224.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.1</text>
+<rect x="533" y="214.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="577.0" y="224.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="627" y="214.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="224.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="16" y="233.0" width="22" height="13.5" rx="2" fill="#D95D24"/>
+<text x="27" y="242.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">CN</text>
+<text x="44" y="243.0" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">清华 / 北大 (陈建宇/王鹤等)</text>
+<rect x="251" y="232.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="242.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="345" y="232.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="389.0" y="242.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="439" y="232.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="242.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="533" y="232.5" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="577.0" y="242.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="627" y="232.5" width="88" height="15.0" rx="3" fill="#0B132B"/>
+<text x="671.0" y="242.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="16" y="251.5" width="22" height="13.5" rx="2" fill="#D95D24"/>
+<text x="27" y="261.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#FFFFFF">CN</text>
+<text x="44" y="261.5" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#1E293B">上交 / 南科大 AIM 协同</text>
+<rect x="251" y="251.0" width="88" height="15.0" rx="3" fill="#DBEAFE"/>
+<text x="295.0" y="261.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#1E3A8A">9.0</text>
+<rect x="345" y="251.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="389.0" y="261.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="439" y="251.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="261.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="533" y="251.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="577.0" y="261.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="627" y="251.0" width="88" height="15.0" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="261.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.5" font-weight="700" fill="#FFFFFF">9.6</text>
+<text x="16" y="279" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">选校坐标：Stanford/Berkeley/NYU统领VLA与JEPA世界模型；CMU/MIT/ETH统领运控与Sim2Real；清华/北大具身产学孵化极强。</text>
+</svg>
+      </div>
+
+      <h2 class="teal" style="margin-top:1mm;">欧洲（ETH / MPI / 剑桥）、韩国（KAIST / SNU）与中国核心实验室深度拆解</h2>
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:19%;">区域与顶尖院校</th>
+            <th style="width:26%;">旗舰实验室 / 核心导师</th>
+            <th style="width:29%;">独门学术、算力与真机资源</th>
+            <th style="width:26%;">学费成本、奖学金与职业出口</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge b-eu">EU</span> <strong>ETH Zürich<br/>苏黎世联邦理工</strong></td>
+            <td><strong>RSL</strong> (Marco Hutter · ANYmal)<br/><strong>ASL / IDSC / CVG</strong> (Pollefeys)</td>
+            <td>全球足式与野外物理AI第一圣地，主导Isaac/RSL_RL生态及3D空间建图定位</td>
+            <td>MSc学费每年仅约<strong>1,500 CHF</strong>，PhD高薪资助；毕业直通ANYbotics、谷歌苏黎世或美欧名校教职</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-eu">EU</span> <strong>MPI-IS Tübingen /<br/>英国剑桥-Wayve系</strong></td>
+            <td><strong>MPI-IS</strong> (Bernhard Schölkopf / Georg Martius · 因果与世界模型)<br/><strong>Cambridge / UCL</strong> (Wayve源头)</td>
+            <td>MPI-IS深耕因果物理推理与触觉机器人；英国拥有Wayve及DeepMind Genie伦敦生态辐射</td>
+            <td>MPI-IS全奖PhD待遇优厚且无学费；与DeepMind/Wayve/AMI Labs(巴黎)人才互通极强</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-kr">KR</span> <strong>KAIST / SNU<br/>韩国顶尖理工双雄</strong></td>
+            <td><strong>KAIST</strong> (Jemin Hwangbo足式RL / Jinwoo Shin世界模型 / HUBO)<br/><strong>SNU</strong> (触觉与灵巧手组)</td>
+            <td>Jemin Hwangbo乃足式Sim2Real开山功臣之一；与现代Boston Dynamics、三星研发深度共建</td>
+            <td>全英文授课 + 免学费 + 每月生活津贴 + 现代/三星专项全奖；时差1小时，性价比与确定性极高</td>
+          </tr>
+          <tr>
+            <td><span class="badge b-cn">CN</span> <strong>清华 / 北大 / 上交 /<br/>南科大 AIM 协同</strong></td>
+            <td><strong>清华</strong> (陈建宇/赵行/许华哲)<br/><strong>北大</strong> (王鹤/卢宗青 · 银河通用)<br/><strong>上交</strong> (卢策吾) · <strong>南科大 AIM</strong></td>
+            <td>国内具身独角兽摇篮（星动纪元、银河通用、穹彻智能等）；拥有海量宇树/灵巧手真机与千卡集群</td>
+            <td>保研/直博全公费且直通一线具身核心岗（年薪45–100万+）；南科大AIM大二即可进组抢占先发</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="thesis-box" style="margin-top:2mm;">
+        <strong>跨区选校黄金法则：</strong>追求<strong>极限学术密度与零学费性价比</strong>优先锁定 <strong>ETH Zürich / MPI-IS Tübingen</strong>；希望<strong>低成本+1小时时差+强真机产学研全奖</strong>首选 <strong>KAIST</strong>；计划深耕<strong>中国万台量产与大湾区供应链</strong>则瞄准 <strong>清北上交保研或南科大AIM直博+大厂联培</strong>。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.10 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 03 // 名校篇 (3/3)：升学路径ROI决策矩阵与顶尖PI套磁蓝本</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 03 // ADMISSION DECISION MATRIX &amp; COLD-EMAIL BLUEPRINT</span>
+          <h1>升学决策树：四大高ROI路径横向对比与物理AI实验室套磁实战模板</h1>
+        </div>
+        <div class="tag">申校与套磁指南</div>
+      </div>
+
+      <h2 class="blue">面向南科大自动化/工学院本科生的四大深造路径决策矩阵</h2>
+      <table class="compact" style="margin-bottom:2.2mm;">
+        <thead>
+          <tr>
+            <th style="width:17%;">深造路径</th>
+            <th style="width:22%;">最适合的同学画像</th>
+            <th style="width:21%;">核心申请硬通货门槛</th>
+            <th style="width:20%;">经济成本与资助情况</th>
+            <th style="width:20%;">毕业5年职业天花板</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>路径A：美国Top15<br/>全奖PhD / 强研MS</strong></td>
+            <td>志在CoRL/RSS/NeurIPS原研，冲刺PI/Skild/Figure/NVIDIA或教职</td>
+            <td>GPA ≥ 3.75/4.0 + 1篇顶会一作或海外顶尖组暑研强推</td>
+            <td>PhD全免学费 + 年津贴$40K–$52K；CMU/Stanford等MS自费约$65K–$95K/年</td>
+            <td>硅谷/波士顿物理AI架构师或科学家（总包$35万–$60万+）</td>
+          </tr>
+          <tr>
+            <td><strong>路径B：ETH Zürich /<br/>MPI-IS 欧陆全奖</strong></td>
+            <td>热爱足式动力学、因果世界模型且追求极高教育ROI与科研纯粹度</td>
+            <td>GPA ≥ 3.75/4.0 + 扎实控制与C++/RL工程 + GitHub实机/仿真作品</td>
+            <td>ETH MSc仅~1,500 CHF/年；ETH/MPI PhD年薪约5万–8万CHF（全欧最高）</td>
+            <td>欧陆DeepMind/Wayve/AMI Labs骨干或回国高层次引才</td>
+          </tr>
+          <tr>
+            <td><strong>路径C：KAIST / SNU<br/>全奖硕博 (Sim2Real)</strong></td>
+            <td>希望低经济成本快速拿到全英名校学位、进入日韩/欧美跨国机器人链</td>
+            <td>GPA ≥ 3.5/4.0 + Isaac Lab/MuJoCo RL仿真视频 + 流畅英文面试</td>
+            <td>免学费 + 导师津贴全覆盖，几乎零家庭负担</td>
+            <td>借现代Boston Dynamics通道赴美，或携顶会回国进头部独角兽</td>
+          </tr>
+          <tr>
+            <td><strong>路径D：清北上交保研<br/>或深圳具身独角兽直通</strong></td>
+            <td>看好中国万台量产与供应链爆发、计划扎根大湾区/京沪拿高PPP回报</td>
+            <td>专业前10%保研资格，或大三在大疆/逐际/银河通用有硬核核心实习</td>
+            <td>全公费/联合培养补助，天然享有最充沛真机与产线数据</td>
+            <td>国内具身龙头算法/运控Lead（60–150万+RMB），生活品质极高</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2" style="margin-bottom:2.2mm;">
+        <div class="card card-accent-cn">
+          <h3>给 Stanford / CMU / ETH / KAIST 导师发套磁信的“3秒Hook法则”</h3>
+          <ul class="clean small">
+            <li><strong>用视频和定量结果说话：</strong>纯文字“我对具身智能很感兴趣”等于垃圾邮件。在邮件正文附上<strong>10秒GIF/视频链接（仿真或SO-ARM100真机策略运行）</strong>，导师3秒即可判断你的工程成色。</li>
+            <li><strong>精确锚定该组最近6个月的开源仓库：</strong>例如联系CMU/ETH组前，先Clone其Isaac Lab或rsl_rl仓库，测试一个Domain Randomization边界失效场景并给出分析。</li>
+            <li><strong>卡准时间窗口：</strong>海外暑研套磁黄金期为<strong>大三上11月–次年1月</strong>；直申PhD套磁则在大三下5月–9月。</li>
+          </ul>
+        </div>
+        <div class="card card-accent-navy">
+          <h3>高回复率英文套磁信标准模板（直接替换方括号使用）</h3>
+          <div style="background:#FFFFFF;border:1px solid #CBD5E1;border-radius:3px;padding:2mm 2.5mm;font-family:'Noto Sans Mono CJK SC','Consolas',monospace;font-size:6.8pt;line-height:1.38;color:#0F172A;">
+            <strong>Subject:</strong> Summer Research / PhD Inquiry: Extending [TD-MPC2 / IsaacLab] for Contact-Rich Sim2Real (SUSTech)<br/><br/>
+            Dear Prof. [Last Name],<br/>
+            I am a junior in Automation (AIM) at SUSTech (English-medium, GPA X.XX/4.0). Following your [CoRL'25/RSS'26] work "[Paper Title]", I reproduced [Specific Module] in [Genesis/MuJoCo MJX] and observed [1 concrete finding, e.g., 18% success gain under randomized friction via latent dynamics rollout].<br/><br/>
+            Video demo &amp; code: [GitHub/Video Link]. I would be honored to contribute to your lab's work on [World Models / Whole-Body Control]. Attached are my CV and a 1-page note.<br/><br/>
+            Best regards, [Your Name]
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-dark">
+        <h3 style="color:#38BDF8;margin-top:0;">套磁底层心法：世界模型与物理AI导师最稀缺“能把仿真跑通、不怕真机炸机”的即战力</h3>
+        <p class="small" style="margin:0;">顶尖课题组PhD和博后极度缺人帮忙搭建GPU并行仿真环境、清洗LeRobot数据管线、或调通真实机械臂底层通信。当你带着一个已经跑通的<strong>开源复现Repo + 真实失败案例剖析</strong>去沟通，回复率将从不足5%跃升至35%–45%以上。</p>
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.11 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 04 // 自学资源篇 (1/3)：全球神课、经典教材与顶会论文精读地图</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 04 // CURATED SELF-STUDY SYLLABUS — COURSES, BOOKS &amp; PAPERS</span>
+          <h1>硬核自学圣经（上）：全球顶尖公开课、必读书籍与顶会论文精读清单</h1>
+        </div>
+        <div class="tag">课程书籍论文地图</div>
+      </div>
+
+      <p>物理AI与世界模型横跨“经典控制动力学、深度强化学习、3D视觉表征与GPU仿真”，网上碎片教程极多但成体系者极少。以下清单严格精选全球顶尖高校开源课程与顶会基石文献，帮你用最短时间打通任督二脉。</p>
+
+      <h2 class="blue">1. 全球顶级视频公开课（YouTube / B站 / 官方讲义）分级路线</h2>
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:14%;">学习阶段</th>
+            <th style="width:32%;">精选神课与主讲名师</th>
+            <th style="width:29%;">核心打通的底层认知</th>
+            <th style="width:25%;">配套Lab与通关标准</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>L0 动力学与控制</strong><br/><span class="small">4–6周</span></td>
+            <td>• <strong>MIT 6.8200 Underactuated Robotics</strong> (Russ Tedrake)<br/>• <strong>Modern Robotics</strong> (Kevin Lynch / Northwestern)</td>
+            <td>彻底理解拉格朗日动力学、SE(3)空间变换、LQR、轨迹优化、混合接触动力学与李雅普诺夫稳定性</td>
+            <td>安装 <strong>Drake</strong> 与 <strong>MuJoCo</strong>，手写倒立摆/四旋翼LQR与轨迹优化控制器</td>
+          </tr>
+          <tr>
+            <td><strong>L1 深度学习与表征</strong><br/><span class="small">4–6周</span></td>
+            <td>• <strong>NYU Deep Learning</strong> (Yann LeCun &amp; Alfredo Canziani)<br/>• <strong>Stanford CS231n</strong> (空间与视觉骨干)</td>
+            <td>掌握能量模型(EBM)、自监督学习(SSL)与<strong>JEPA隐空间世界模型</strong>为何抛弃像素重构的第一性原理</td>
+            <td>使用PyTorch/JAX实现基础视觉Encoder、对比学习与隐空间预测Loss</td>
+          </tr>
+          <tr>
+            <td><strong>L2 深度RL与决策</strong><br/><span class="small">6–8周</span></td>
+            <td>• <strong>UC Berkeley CS285</strong> (Sergey Levine)<br/>• <strong>Stanford CS224R</strong> (Chelsea Finn)</td>
+            <td><strong>具身算法必修双壁！</strong>吃透策略梯度、PPO/SAC、Offline RL、模仿学习与Model-Based RL动力学建模</td>
+            <td>独立完成CS285全部5次PyTorch大作业（含MBRL环境模型训练模块）</td>
+          </tr>
+          <tr>
+            <td><strong>L3 前沿专题与仿真</strong><br/><span class="small">持续精进</span></td>
+            <td>• <strong>CMU 16-831 / Stanford CS331B</strong><br/>• <strong>NVIDIA Isaac Lab &amp; HuggingFace LeRobot官方Workshop</strong></td>
+            <td>掌握大规模GPU并行域随机化、扩散策略(Diffusion Policy)、流匹配VLA与世界模型合成数据训练</td>
+            <td>在Isaac Lab/Genesis中训练出抗扰动足式/机械臂策略并导出ONNX</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2" style="margin-top:1.8mm;">
+        <div class="card card-accent-cn">
+          <h3>2. 案头常备四大权威专业书籍（均提供英文原版或开源PDF）</h3>
+          <ul class="clean small">
+            <li><strong>《Underactuated Robotics》</strong>（Russ Tedrake，MIT开源在线书）：全球最优机器人控制与轨迹优化交互式教材，代码直接配套Drake。</li>
+            <li><strong>《Modern Robotics: Mechanics, Planning, and Control》</strong>（Lynch &amp; Park）：螺旋理论、运动学逆解与动力学方程圣经。</li>
+            <li><strong>《Reinforcement Learning: An Introduction (2nd Ed)》</strong>（Sutton &amp; Barto）：强化学习与Dyna规划/世界模型思想的源头教科书。</li>
+            <li><strong>《Probabilistic Robotics》</strong>（Sebastian Thrun等）：卡尔曼滤波、粒子滤波与状态估计不可替代的底层基石。</li>
+          </ul>
+        </div>
+        <div class="card card-accent-kr">
+          <h3>3. 顶会雷达与10篇必读里程碑论文</h3>
+          <ul class="clean small">
+            <li><strong>核心顶会追踪：</strong>机器人顶会（<strong>CoRL, RSS, ICRA, IROS</strong>）；AI与世界模型顶会（<strong>NeurIPS, ICLR, ICML, CVPR</strong>）。</li>
+            <li><strong>世界模型基石：</strong><em>World Models</em> (Ha &amp; Schmidhuber)、<em>DreamerV3</em> (Hafner)、<em>TD-MPC2</em> (Hansen)、<em>I-JEPA / V-JEPA 2</em> (LeCun等)、<em>Genie</em> (DeepMind)、<em>NVIDIA Cosmos</em>技术报告。</li>
+            <li><strong>具身VLA与操作神作：</strong><em>Diffusion Policy</em> (Chi et al.)、<em>ACT / ALOHA</em> (Zhao et al.)、<em>OpenVLA</em>、<em>π<sub>0</sub> (Physical Intelligence)</em>。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="thesis-box amber" style="margin-top:2.4mm;">
+        <strong>高效自学节奏纪律（“1+1+1”周循环）：</strong>每周固定 <strong>1节名校录像课（如CS285/6.8200）+ 1篇顶会精读笔记（推导核心Loss与动力学公式）+ 1段可运行仿真/真机代码Commit</strong>。坚持20周，你对世界模型与具身控制的理解深度即可超过85%的跟风转码求职者。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.12 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 04 // 自学资源篇 (2/3)：四层开源工具树与“从笔记本到真机”分级靶场</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 04 // OPEN-SOURCE REPOSITORIES, SIMULATORS &amp; HARDWARE SANDBOX</span>
+          <h1>硬核自学圣经（下）：开源代码库工具树与“从笔记本到真机”分级靶场</h1>
+        </div>
+        <div class="tag">开源代码靶场</div>
+      </div>
+
+      <p>物理AI最忌讳“只看炫酷Demo视频不动手写仿真”。2026年的开源生态已极其成熟——即便你只有一台轻薄笔记本或单张消费级RTX 4060/4090显卡，加上一套千元级开源机械臂，也能完整跑通大厂级别的“世界模型+VLA+真机闭环”。</p>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 236" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="236" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">物理AI与世界模型四层硬核自学与开源工具树（从GPU仿真到低成本真机闭环）</text>
+<rect x="16" y="36" width="171" height="132" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.4"/>
+<text x="101.5" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.1" font-weight="700" fill="#0F766E">L1 GPU物理仿真引擎</text>
+<text x="101.5" y="67" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#64748B">零真机启动 · 并行试错</text>
+<line x1="26" y1="73" x2="177" y2="73" stroke="#0F766E" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="26" y="87" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• MuJoCo / MuJoCo MJX</text>
+<text x="26" y="101" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• Genesis-Embodied-AI</text>
+<text x="26" y="115" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• NVIDIA Isaac Lab / Drake</text>
+<rect x="24" y="134" width="155" height="27" rx="3" fill="#FFFFFF" stroke="#0F766E" stroke-width="0.9"/>
+<text x="101.5" y="151" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.0" font-weight="700" fill="#0F766E">产出: 百万步PPO/SAC策略训练</text>
+<rect x="195" y="36" width="171" height="132" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="280.5" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.1" font-weight="700" fill="#1D4ED8">L2 世界模型与MBRL</text>
+<text x="280.5" y="67" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#64748B">核心算法壁垒 · 脑内推演</text>
+<line x1="205" y1="73" x2="356" y2="73" stroke="#1D4ED8" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="205" y="87" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• danijar/dreamerv3</text>
+<text x="205" y="101" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• nicklashansen/tdmpc2</text>
+<text x="205" y="115" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• Meta V-JEPA 2 / DINO-WM</text>
+<rect x="203" y="134" width="155" height="27" rx="3" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="0.9"/>
+<text x="280.5" y="151" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.0" font-weight="700" fill="#1D4ED8">产出: 隐空间滚转规划Benchmark</text>
+<rect x="374" y="36" width="171" height="132" rx="5" fill="#FFF7ED" stroke="#D95D24" stroke-width="1.4"/>
+<text x="459.5" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.1" font-weight="700" fill="#D95D24">L3 模仿学习与VLA大脑</text>
+<text x="459.5" y="67" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#64748B">具身大厂高频考察点</text>
+<line x1="384" y1="73" x2="535" y2="73" stroke="#D95D24" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="384" y="87" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• huggingface/lerobot</text>
+<text x="384" y="101" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• openpi (Pi-0) / OpenVLA</text>
+<text x="384" y="115" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• Diffusion Policy / ACT</text>
+<rect x="382" y="134" width="155" height="27" rx="3" fill="#FFFFFF" stroke="#D95D24" stroke-width="0.9"/>
+<text x="459.5" y="151" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.0" font-weight="700" fill="#D95D24">产出: 真机/仿真微调策略PR</text>
+<rect x="553" y="36" width="171" height="132" rx="5" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+<text x="638.5" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.1" font-weight="700" fill="#6D28D9">L4 端侧部署与低成本真机</text>
+<text x="638.5" y="67" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#64748B">闭环验证 · 简历降维打击</text>
+<line x1="563" y1="73" x2="714" y2="73" stroke="#6D28D9" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="563" y="87" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• SO-ARM100 (~$200)</text>
+<text x="563" y="101" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• Unitree Go2/G1 SDK</text>
+<text x="563" y="115" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" font-weight="700" fill="#0B132B">• TensorRT / ONNX / ROS2</text>
+<rect x="561" y="134" width="155" height="27" rx="3" fill="#FFFFFF" stroke="#6D28D9" stroke-width="0.9"/>
+<text x="638.5" y="151" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.0" font-weight="700" fill="#6D28D9">产出: 完整Sim2Real视频与代码</text>
+<rect x="16" y="180" width="708" height="32" rx="4" fill="#0B132B"/>
+<text x="370" y="200" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#F8FAFC">黄金组合策略：以“L1(Isaac Lab/Genesis) + L2(TD-MPC2/V-JEPA)”构建世界模型内核，再用“L3+L4(LeRobot+SO-ARM100)”打通真机闭环</text>
+<text x="16" y="229" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">避坑提示：不要一上来就盲买昂贵人形整机——先在MuJoCo MJX/Genesis跑通控制律，再用千元级SO-ARM100机械臂完成真机验证。</text>
+</svg>
+      </div>
+
+      <h2 class="blue">精选高ROI GitHub开源仓库实操指南（按硬件门槛分级）</h2>
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:24%;">GitHub 仓库 / 工具链</th>
+            <th style="width:14%;">算力/硬件门槛</th>
+            <th style="width:32%;">源码精读与实操核心任务</th>
+            <th style="width:30%;">简历级可交付产出 (Artifact)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="mono">google-deepmind/mujoco</span><br/><span class="mono">mujoco_mjx</span></td>
+            <td><strong>零GPU / Colab</strong><br/><span class="small">笔记本起步</span></td>
+            <td>读懂MJCF XML机器人建模与接触求解器；使用JAX版<strong>MJX</strong>在单卡上实现每秒数十万步并行RL</td>
+            <td>MJX并行训练的四足/机械臂策略脚本及超参消融实验曲线</td>
+          </tr>
+          <tr>
+            <td><span class="mono">Genesis-Embodied-AI/Genesis</span><br/><span class="mono">isaac-sim/IsaacLab</span></td>
+            <td><strong>单卡RTX 4070+</strong><br/><span class="small">或学校GPU节点</span></td>
+            <td>体验Genesis极速多物理仿真(刚体+软体/液体)；精读Isaac Lab Manager-Based任务封装与域随机化代码</td>
+            <td>自定义灵巧抓取/抗干扰双足环境及高清Sim2Sim迁移评测视频</td>
+          </tr>
+          <tr>
+            <td><span class="mono">danijar/dreamerv3</span><br/><span class="mono">nicklashansen/tdmpc2</span><br/><span class="mono">facebookresearch/vjepa2</span></td>
+            <td><strong>单卡RTX 4090</strong><br/><span class="small">24GB显存佳</span></td>
+            <td>逐行拆解RSSM/隐空间动力学损失函数、MPC交叉熵规划器；在视觉遮挡任务上对比Model-Free PPO与TD-MPC2样本效率</td>
+            <td>带定量样本效率曲线与“脑内预测想象帧”可视化的GitHub对比仓库</td>
+          </tr>
+          <tr>
+            <td><span class="mono">huggingface/lerobot</span><br/><span class="mono">Physical-Intelligence/openpi</span><br/><span class="mono">openvla/openvla</span></td>
+            <td><strong>单卡 + 低成本臂</strong><br/><span class="small">SO-ARM100 ~$200</span></td>
+            <td>用LeRobot采集50–100条桌面抓取遥操数据，训练ACT/Diffusion Policy，并尝试LoRA微调OpenVLA/OpenPi</td>
+            <td>完整开源数据集(HuggingFace Hub) + 真机零样本扰动成功率测评视频</td>
+          </tr>
+          <tr>
+            <td><span class="mono">unitreerobotics/unitree_rl_gym</span><br/><span class="mono">RobotLocomotion/drake</span></td>
+            <td><strong>学校实验室整机</strong><br/><span class="small">Go2/G1或纯仿真</span></td>
+            <td>打通ONNX策略导出、C++ DDS实时通信接口(500Hz)与全身PD底层安全限幅保护</td>
+            <td>可直接在宇树Go2/G1部署的Sim2Real运控部署工程包</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="thesis-box" style="margin-top:2.2mm;">
+        <strong>硬件投入最优解：</strong>本科阶段无需重金购置高端人形硬件！用 <strong>1台Linux工作站/学校RTX 4090节点 + 1套千元级 SO-ARM100 机械臂</strong> 即可完成从 <strong>MuJoCo MJX/Genesis仿真 → TD-MPC2世界模型 → LeRobot真机遥操与VLA部署</strong> 的全栈训练。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.13 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 04 // 自学篇 (3/3)：南科大AIM破局杠杆与30个月作战甘特图</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 04 // SUSTECH AIM ASYMMETRIC LEVERAGE &amp; 30-MONTH ROADMAP</span>
+          <h1>南科大自动化（AIM）学子切入物理AI与世界模型的四大杠杆与30个月作战图</h1>
+        </div>
+        <div class="tag">南科大实战路线</div>
+      </div>
+
+      <p>南方科技大学自动化与智能制造学院（AIM）兼具<strong>“控制理论 + 嵌入式机电 + 智能系统”</strong>基因，与物理AI的天然匹配度极高。依托全英文教材环境、大二进实验室传统及深圳南山具身产业链，南科大本科生完全有条件走出一条降维打击的成长路径。</p>
+
+      <div class="chart-wrap">
+        <svg viewBox="0 0 740 236" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="236" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.6" font-weight="700" fill="#0B132B">南科大自动化(AIM) 30个月（大二下→大四下）物理AI与世界模型作战甘特图</text>
+<rect x="174.0" y="42" width="78.3" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="213.1" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大二下</text>
+<rect x="252.3" y="42" width="78.3" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="291.4" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大二暑</text>
+<rect x="330.6" y="42" width="78.3" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="369.7" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大三上</text>
+<rect x="408.9" y="42" width="78.3" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="448.0" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大三下</text>
+<rect x="487.1" y="42" width="78.3" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="526.3" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大三暑</text>
+<rect x="565.4" y="42" width="78.3" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="604.6" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大四上</text>
+<rect x="643.7" y="42" width="78.3" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="682.9" y="54" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大四下</text>
+<rect x="16" y="64" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="84" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#1D4ED8">跨修硬核课基石</text>
+<rect x="176.0" y="70" width="136.9" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.15" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="244.5" y="84" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">最优化+现代控制+CS285</text>
+<rect x="316.9" y="70" width="136.9" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.15" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="385.4" y="84" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">MIT 6.8200 + CS224R + DL</text>
+<rect x="457.8" y="70" width="144.7" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.15" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="530.2" y="84" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">CSE并行系统 + 三维视觉</text>
+<rect x="606.6" y="70" width="113.4" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.15" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="663.3" y="84" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">毕业设计(WAM/Sim2Real)</text>
+<rect x="16" y="102" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="122" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#0F766E">仿真与世界模型线</text>
+<rect x="191.7" y="108" width="136.9" height="22" rx="3" fill="#0F766E" fill-opacity="0.15" stroke="#0F766E" stroke-width="1.1"/>
+<text x="260.1" y="122" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">MuJoCo/MJX + Genesis RL</text>
+<rect x="332.6" y="108" width="168.2" height="22" rx="3" fill="#0F766E" fill-opacity="0.15" stroke="#0F766E" stroke-width="1.1"/>
+<text x="416.7" y="122" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">TD-MPC2 / Dreamer / V-JEPA</text>
+<rect x="504.8" y="108" width="152.6" height="22" rx="3" fill="#0F766E" fill-opacity="0.15" stroke="#0F766E" stroke-width="1.1"/>
+<text x="581.1" y="122" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">Isaac Lab + Cosmos闭环</text>
+<rect x="16" y="140" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="160" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#D95D24">VLA与真机部署线</text>
+<rect x="254.3" y="146" width="136.9" height="22" rx="3" fill="#D95D24" fill-opacity="0.15" stroke="#D95D24" stroke-width="1.1"/>
+<text x="322.7" y="160" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">SO-ARM100 + LeRobot遥操</text>
+<rect x="395.2" y="146" width="152.6" height="22" rx="3" fill="#D95D24" fill-opacity="0.15" stroke="#D95D24" stroke-width="1.1"/>
+<text x="471.5" y="160" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">Pi-0/OpenVLA + TensorRT</text>
+<rect x="551.8" y="146" width="168.2" height="22" rx="3" fill="#D95D24" fill-opacity="0.15" stroke="#D95D24" stroke-width="1.1"/>
+<text x="635.9" y="160" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">G1/双臂 Sim2Real 实机投稿</text>
+<rect x="16" y="178" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="198" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.9" font-weight="700" fill="#6D28D9">科研实习与升学跃迁</text>
+<rect x="238.6" y="184" width="105.6" height="22" rx="3" fill="#6D28D9" fill-opacity="0.15" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="291.4" y="198" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">进AIM/CSE具身实验室</text>
+<rect x="379.5" y="184" width="105.6" height="22" rx="3" fill="#6D28D9" fill-opacity="0.15" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="432.3" y="198" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">南山具身企业核心实习</text>
+<rect x="489.1" y="184" width="97.8" height="22" rx="3" fill="#6D28D9" fill-opacity="0.15" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="538.0" y="198" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">美欧/KAIST暑研</text>
+<rect x="590.9" y="184" width="129.1" height="22" rx="3" fill="#6D28D9" fill-opacity="0.15" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="655.5" y="198" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.8" font-weight="700" fill="#0B132B">PhD/MS/独角兽收割</text>
+<text x="16" y="229" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#64748B">执行铁律：坚持“周五微交付协议”（每周五产出可运行仿真视频、真机Rollout或GitHub代码），用硬核实证Artifact打动海外PI与独角兽CTO。</text>
+</svg>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.5mm;">
+        <div class="card card-accent-us">
+          <h3>杠杆 1：锻造“AIM控制 + CSE算法 + MEE机电”黄金成绩单</h3>
+          <p class="small">在学好AIM《自动控制原理》《现代控制》《最优化》的同时，大二大三主动跨修<strong>CSE计算机系</strong>的《机器学习》《计算机视觉》《深度学习》与<strong>MEE机械系</strong>动力学课程。这份“懂数学控制又懂大模型代码”的英文成绩单，是美欧导师眼中的绝对稀缺品。</p>
+        </div>
+        <div class="card card-accent-cn">
+          <h3>杠杆 2：提前18个月进驻校内具身/控制/视觉课题组</h3>
+          <p class="small">大二春季即主动联系AIM、CSE、MEE从事<strong>机器人学习、人形运控、三维视觉或灵巧操作</strong>的教授。拒绝长期只做数据标注员，主动认领“Isaac Lab并行环境搭建”或“TD-MPC2世界模型消融实验”等独立可署名模块，大三下前冲击CoRL/ICRA/IROS一作或共一。</p>
+        </div>
+        <div class="card card-accent-kr">
+          <h3>杠杆 3：零距离收割“南山15公里中国具身产业走廊”</h3>
+          <p class="small">南科大半径15公里内集聚了<strong>大疆、腾讯Robotics X、优必选、逐际动力(LimX)、越疆及银河通用/智元大湾区团队</strong>。大三期间即可凭扎实仿真+真机项目拿到头部企业科研实习，真刀真枪在产线级硬件上积累Sim2Real闭环经验。</p>
+        </div>
+        <div class="card card-accent-eu">
+          <h3>杠杆 4：以“控制论负反馈闭环”对抗长周期焦虑</h3>
+          <p class="small">把自动化核心思维用于自我管理：设定目标参考轨迹 <span class="mono">r(t)</span>，把每次真机炸机或仿真失败视为梯度误差 <span class="mono">e(t) = r(t) − y(t)</span>；执行“周五微交付协议”（每周五产出1段仿真视频/代码Commit），双周做一次卡尔曼滤波复盘剔除社交媒体FOMO噪声。</p>
+        </div>
+      </div>
+      <div class="thesis-box amber" style="margin-top:2.2mm;">
+        <strong>大二到大四关键里程碑检查点：</strong>大二下结束前跑通第一个MJX/Genesis RL策略；大三上结束前完成1个世界模型或LeRobot真机作品并进实验室；大三暑期完成海外顶尖组暑研或南山具身龙头实习；大四上收割顶会一作与全奖Offer。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.14 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 05 // 实战篇 (1/2)：四大黄金项目Blueprint与新手低ROI避坑指南</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 05 // PORTFOLIO BLUEPRINTS &amp; BEGINNER ANTI-PATTERNS</span>
+          <h1>四大简历级黄金实战项目蓝本（从零真机到世界模型闭环）与避坑指南</h1>
+        </div>
+        <div class="tag">实战项目蓝图</div>
+      </div>
+
+      <h2 class="blue">直接写入简历与海外套磁信的四大工程项目Blueprint</h2>
+      <div class="grid-2" style="margin-bottom:2mm;">
+        <div class="card card-accent-kr">
+          <h3>项目一（零真机起步）：Genesis × MJX 接触动力学Sim2Sim基准</h3>
+          <p class="small"><strong>工具链：</strong><span class="mono">Genesis + MuJoCo MJX + PPO/SAC</span><br/>
+          <strong>实操步骤：</strong>在Genesis中构建带可变形物体或复杂摩擦地形的四足/双臂任务训练RL策略；随后将完全未微调的策略直接迁移至MuJoCo高精度求解器中评测Zero-Shot Sim2Sim衰减率，并测试域随机化(DR)参数敏感度。<br/>
+          <strong>简历产出：</strong>开源对比仓库 + 迁移成功率消融热力图 + 高帧率策略视频。</p>
+        </div>
+        <div class="card card-accent-us">
+          <h3>项目二（世界模型核心）：TD-MPC2 隐空间操作规划与不确定性评估</h3>
+          <p class="small"><strong>工具链：</strong><span class="mono">PyTorch + TD-MPC2 / DreamerV3 + ManiSkill</span><br/>
+          <strong>实操步骤：</strong>在视觉遮挡、目标质量突变的多步抓取任务中，对比Model-Free SAC/PPO与基于隐空间世界模型的TD-MPC2样本效率；在规划器中加入Ensemble不确定性惩罚以降低碰撞失败率。<br/>
+          <strong>简历产出：</strong>实证展现样本效率提升3–5×，并输出世界模型“脑内想象轨迹”可视化Demo。</p>
+        </div>
+        <div class="card card-accent-cn">
+          <h3>项目三（百元硬件真机闭环）：LeRobot + SO-ARM100 泛化微调</h3>
+          <p class="small"><strong>工具链：</strong><span class="mono">SO-ARM100(~¥1500) + LeRobot + ACT/OpenVLA</span><br/>
+          <strong>实操步骤：</strong>组装配齐双目Webcam的千元级开源机械臂，使用主从遥操采集100条叠毛巾/分拣零件轨迹上传HuggingFace；分别训练Diffusion Policy与LoRA微调OpenVLA/OpenPi，实测光照变化与背景干扰下的泛化率。<br/>
+          <strong>简历产出：</strong>全流程真机一镜到底视频 + 开源数据集 + 推理延迟优化报告。</p>
+        </div>
+        <div class="card card-accent-eu">
+          <h3>项目四（前沿WAM杀手锏）：视频世界模型合成数据增强闭环</h3>
+          <p class="small"><strong>工具链：</strong><span class="mono">Cosmos-Predict / Diffusion + Isaac Lab + VLA</span><br/>
+          <strong>实操步骤：</strong>用物理仿真器渲染基础机器人操作轨迹与深度/分割图作为条件，输入开源世界生成模型批量扩增反光材质、杂乱桌面与极端光影视频数据，验证混合合成数据对下游VLA策略鲁棒性的提升。<br/>
+          <strong>简历产出：</strong>直接命中2026顶级大厂与前沿实验室最核心的“World Model Data Engine”痛点。</p>
+        </div>
+      </div>
+
+      <h2 style="margin-top:1.5mm;">新手进入物理AI与世界模型领域最易踩中的四大低ROI陷阱</h2>
+      <table class="compact">
+        <thead>
+          <tr>
+            <th style="width:24%;">常见低ROI误区</th>
+            <th style="width:36%;">为什么会踩坑/浪费时间</th>
+            <th style="width:40%;">高杠杆正确替代方案</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>只看Demo视频或调GPT API做语音机器人</strong></td>
+            <td>把ChatGPT接入音箱/机械臂毫无物理AI技术壁垒，面试立刻被底层原理问穿</td>
+            <td>老老实实攻克<strong>刚体动力学、CS285 RL、World Models与真机控制闭环</strong></td>
+          </tr>
+          <tr>
+            <td><strong>完全忽视经典控制与状态估计</strong></td>
+            <td>纯端到端VLA一旦高频抖动或发生碰撞保护，不会LQR/MPC/滤波器根本无法兜底</td>
+            <td>精通<strong>MIT 6.8200 + Drake/MuJoCo</strong>，实现“上层VLA/世界模型 + 下层高频WBC”分层控制</td>
+          </tr>
+          <tr>
+            <td><strong>无评测基准地盲目采集垃圾遥操数据</strong></td>
+            <td>手收几千条轨迹却不做数据分布与失败归因分析，模型效果毫无提升还浪费数周</td>
+            <td>用<strong>LeRobot标准化评测脚本</strong>先定定量Success Rate指标，再针对性做世界模型增强</td>
+          </tr>
+          <tr>
+            <td><strong>尚未跑通仿真就高价购置复杂硬件</strong></td>
+            <td>未掌握仿真测试与安全限幅就直接上昂贵真机，极易炸机损毁电机且调试效率极低</td>
+            <td>遵循<strong>“MJX/Genesis仿真 → SO-ARM100千元真机 → 实验室/企业整机”</strong>三步梯度验证</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="thesis-box" style="margin-top:1.8mm;">
+        <strong>简历包装铁律：</strong>物理AI面试官最想看到的不是“我调通了某开源模型”，而是<strong>“我在什么物理扰动/遮挡边界下评测了模型、暴露了什么Sim2Real失效模式、用什么控制或世界模型方法将成功率从X%提升到Y%”</strong>——并附带15秒一镜到底视频链接。
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.15 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 05 // 展望篇 (2/2)：2026–2035 五大范式转移、风险雷达与战略结语</div>
+      <div class="ph-right">物理AI与世界模型领域战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="sec-banner">
+        <div>
+          <span class="kicker">CHAPTER 05 // 2026–2035 PARADIGM SHIFTS &amp; STRATEGIC MANIFESTO</span>
+          <h1>面向 2035 的五大结构性演进、风险雷达与终极行动指令</h1>
+        </div>
+        <div class="tag">十年蓝海与结语</div>
+      </div>
+
+      <h2 class="blue">2026–2035 物理AI与世界模型五大不可逆结构性演进</h2>
+      <div class="grid-2" style="margin-bottom:2mm;">
+        <div class="card card-accent-us">
+          <h3>演进 1：从“被动视频生成”走向“因果世界动作模型(WAM)”</h3>
+          <p class="small">以Cosmos、Genie 3/4与JEPA为起点，世界模型将彻底摆脱“只图画面好看却违背物理守恒”的缺陷，演化为融合3D几何、力学预测与动作生成的统一物理直觉底座。</p>
+        </div>
+        <div class="card card-accent-cn">
+          <h3>演进 2：跨本体“通用大脑”与“硬件白牌量产”分工确立</h3>
+          <p class="small">如同PC时代的Windows+Intel与海量OEM分工，Physical Intelligence/Skild/头部大模型平台提供跨本体通用大脑，中国制造集群将整机BOM压低至10万RMB以内实现百万台普及。</p>
+        </div>
+        <div class="card card-accent-kr">
+          <h3>演进 3：GPU可微多物理仿真终结“真机数据荒”</h3>
+          <p class="small">Genesis、Isaac Lab与可微仿真将刚体、布料、流体与视触觉传感器全部搬进并行GPU，95%的技能探索与长尾容错将在虚拟世界完成，真机仅需少量对齐微调。</p>
+        </div>
+        <div class="card card-accent-eu">
+          <h3>演进 4：触觉与力控多模态彻底解锁灵巧手工业闭环</h3>
+          <p class="small">纯视觉难以完成插拔线束、精密装配与易碎品抓握。结合高密度视触觉阵列的世界模型将把工业柔性装配从“演示级”推进至99.9%产线可用度。</p>
+        </div>
+      </div>
+
+      <div class="card card-accent-navy" style="margin-bottom:2mm;">
+        <h3>演进 5：从工厂隔离区走向开放非结构化物理环境（物流、特种应急与家庭康养）</h3>
+        <p class="small">2026–2028年商业ROI率先在汽车、3C、锂电产线与高危巡检跑通；2030年后，具备安全不确定性量化与长程世界记忆的具身系统将大规模进入养老护理、商业服务与家庭生活。</p>
+      </div>
+
+      <h2 style="margin-top:1.2mm;">职业与学术风险雷达：如何确保自己穿越周期？</h2>
+      <table class="compact" style="margin-bottom:2.2mm;">
+        <thead>
+          <tr>
+            <th style="width:24%;">潜在产业与技术风险</th>
+            <th style="width:36%;">演化冲击路径</th>
+            <th style="width:40%;">个体能力对冲策略（抗周期护城河）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>一级市场估值出清与洗牌</strong></td>
+            <td>2026下半年起资本向头部集中，缺乏量产订单与核心壁垒的腰部创业公司面临淘汰</td>
+            <td>优先进入<strong>具备真实产线落地/平台底座的公司</strong>（或先读顶尖名校PhD储备高壁垒）</td>
+          </tr>
+          <tr>
+            <td><strong>纯软件VLA vs 隐空间JEPA路线分叉</strong></td>
+            <td>若某一模型架构被下一代统一WAM替代，死背单一开源框架API将迅速贬值</td>
+            <td>锚定<strong>第一性原理（最优控制、状态空间模型、Sim2Real、可微物理）</strong>，做到跨框架迁移</td>
+          </tr>
+          <tr>
+            <td><strong>端到端黑盒安全性与硬件寿命瓶颈</strong></td>
+            <td>纯神经网络直接控制高扭矩电机在工业场景存在合规与安全红线</td>
+            <td>兼具<strong>“上层AI策略 + 下层CBF/MPC安全约束与机电系统工程”</strong>双栖能力，永远稀缺</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="card card-accent-navy" style="margin-bottom:2.4mm;">
+        <h3>本周即可启动的三步行动清单（ACTIONABLE CHECKLIST）</h3>
+        <ul class="clean small">
+          <li><strong>第1天（本周内）：</strong>收藏 <span class="mono">UC Berkeley CS285</span> 与 <span class="mono">MIT 6.8200</span> 课程主页，在本地Linux/WSL2成功安装 <span class="mono">MuJoCo</span> 与 <span class="mono">Genesis</span> 并跑通第一个机械臂仿真脚本。</li>
+          <li><strong>第1个月：</strong>精读 <em>TD-MPC2</em>、<em>V-JEPA</em> 与 <em>Diffusion Policy</em> 三篇论文，用单卡跑通 <span class="mono">TD-MPC2</span> 或 <span class="mono">LeRobot</span> 基础示例并产出第一份带定量曲线的GitHub笔记。</li>
+          <li><strong>第1个学期：</strong>在南科大跨修一门CSE/MEE交叉硬核课，进驻具身/控制相关实验室认领独立Sim2Real或World Model模块，并同步规划大三南山具身实习或海外暑研套磁。</li>
+        </ul>
+      </div>
+
+      <div class="card-dark" style="padding:3.4mm 4.6mm;border-left:5px solid #D95D24;">
+        <div style="font-size:9.6pt;font-weight:700;color:#FDBA74;margin-bottom:1.2mm;">战略结语 // THE PHYSICAL AI &amp; WORLD MODELS MANIFESTO</div>
+        <p style="margin:0;font-size:8.4pt;line-height:1.5;color:#E2E8F0;">
+          当数字世界的文本红利趋于饱和，<strong>物理AI与世界模型正在开启人类历史上规模最宏大的产业跃迁——让机器真正理解三维物理法则并重构实体生产力</strong>。对于站在控制、仿真、算法与深圳万亿制造走廊交汇点上的南科大自动化及理工科青年而言，这正是属于你们的黄金时代。少做焦虑的旁观者，多做每周交付代码、仿真曲线与真机视频的硬核系统构建者！
+        </p>
+      </div>
+      
+    <div class="page-footer">
+      <div>PHYSICAL AI &amp; WORLD MODELS INTELLIGENCE · 2026.11 · US / EU / CN / KR · SUSTECH AIM</div>
+      <div class="pf-num">P.16 / 16</div>
+    </div>
+    
+    </section>
+    
+
+    <script>
+      window.addEventListener('DOMContentLoaded', () => {
+        const pages = document.querySelectorAll('.page');
+        const report = [];
+        pages.forEach((p, idx) => {
+          report.push({
+            page: idx + 1,
+            scrollHeight: p.scrollHeight,
+            clientHeight: p.clientHeight,
+            overflowPx: p.scrollHeight - p.clientHeight
+          });
+        });
+        const pre = document.createElement('pre');
+        pre.id = 'page-audit-data';
+        pre.style.display = 'none';
+        pre.textContent = JSON.stringify(report);
+        document.body.appendChild(pre);
+      });
+    </script>
+    
+</body>
+</html>
