@@ -1,0 +1,2367 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</title>
+<style>
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+  font-family: 'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif;
+  color: #1E293B;
+  font-size: 8.6pt;
+  line-height: 1.46;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+  background: #FFFFFF;
+  padding: 11.5mm 13mm 10.5mm 13mm;
+  display: flex;
+  flex-direction: column;
+}
+
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+/* ==================== COVER PAGE ==================== */
+.cover-page {
+  padding: 0;
+  background: #0B132B;
+  color: #FFFFFF;
+}
+
+.cover-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 14mm 14mm;
+  pointer-events: none;
+}
+
+.cover-accent-stripe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6mm;
+  background: linear-gradient(180deg, #1D4ED8 0%, #0EA5E9 52%, #D95D24 100%);
+}
+
+.cover-glow {
+  position: absolute;
+  right: -35mm;
+  top: -25mm;
+  width: 145mm;
+  height: 145mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(29, 78, 216, 0.34) 0%, rgba(11, 19, 43, 0) 70%);
+}
+
+.cover-glow-2 {
+  position: absolute;
+  left: 20mm;
+  bottom: 35mm;
+  width: 110mm;
+  height: 110mm;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 93, 36, 0.22) 0%, rgba(11, 19, 43, 0) 70%);
+}
+
+.cover-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 22mm 18mm 18mm 22mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cover-top-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  padding-bottom: 5mm;
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 8.5pt;
+  letter-spacing: 0.08em;
+  color: #94A3B8;
+}
+
+.cover-pill {
+  display: inline-block;
+  background: rgba(217, 93, 36, 0.18);
+  border: 1px solid #D95D24;
+  color: #FDBA74;
+  padding: 2px 10px;
+  border-radius: 3px;
+  font-weight: 700;
+  font-size: 8pt;
+}
+
+.cover-hero {
+  margin-top: 12mm;
+}
+
+.cover-kicker {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #38BDF8;
+  text-transform: uppercase;
+  margin-bottom: 5mm;
+}
+
+.cover-title {
+  font-size: 27pt;
+  font-weight: 900;
+  line-height: 1.24;
+  color: #FFFFFF;
+  margin: 0 0 6mm 0;
+  letter-spacing: -0.01em;
+}
+
+.cover-title .hl {
+  color: #F59E0B;
+}
+
+.cover-subtitle {
+  font-size: 11.8pt;
+  line-height: 1.6;
+  color: #CBD5E1;
+  font-weight: 400;
+  max-width: 158mm;
+  margin: 0 0 10mm 0;
+  border-left: 3px solid #D95D24;
+  padding-left: 5mm;
+}
+
+.cover-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4mm;
+  margin-top: 6mm;
+}
+
+.cover-pillar {
+  background: rgba(30, 41, 59, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-top: 2.5px solid #1D4ED8;
+  border-radius: 4px;
+  padding: 4mm;
+}
+
+.cover-pillar.amber { border-top-color: #D95D24; }
+.cover-pillar.teal { border-top-color: #14B8A6; }
+
+.cover-pillar .num {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.5pt;
+  color: #94A3B8;
+  margin-bottom: 2mm;
+}
+
+.cover-pillar .ttl {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 1.5mm;
+}
+
+.cover-pillar .desc {
+  font-size: 8pt;
+  color: #CBD5E1;
+  line-height: 1.45;
+}
+
+.cover-bottom {
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  padding-top: 5mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.cover-stats {
+  display: flex;
+  gap: 8mm;
+}
+
+.cover-stat .v {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 15pt;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.cover-stat .l {
+  font-size: 7.5pt;
+  color: #94A3B8;
+}
+
+.cover-sign {
+  text-align: right;
+  font-size: 8pt;
+  color: #94A3B8;
+  line-height: 1.5;
+}
+
+/* ==================== RUNNING HEADER & FOOTER ==================== */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5px solid #0B132B;
+  padding-bottom: 1.8mm;
+  margin-bottom: 3.2mm;
+  flex-shrink: 0;
+}
+
+.ph-left {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.4pt;
+  font-weight: 700;
+  color: #0B132B;
+  letter-spacing: 0.06em;
+}
+
+.ph-right {
+  font-size: 7.4pt;
+  color: #64748B;
+  font-weight: 600;
+}
+
+.page-footer {
+  margin-top: auto;
+  padding-top: 2mm;
+  border-top: 0.8px solid #CBD5E1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 7.3pt;
+  color: #64748B;
+  flex-shrink: 0;
+}
+
+.pf-num {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-weight: 700;
+  color: #0B132B;
+  background: #F1F5F9;
+  padding: 1px 7px;
+  border-radius: 3px;
+}
+
+/* ==================== HEADINGS & CHAPTER BANNERS ==================== */
+.sec-banner {
+  background: linear-gradient(90deg, #0B132B 0%, #162238 78%, #1D4ED8 100%);
+  color: #FFFFFF;
+  padding: 2.6mm 4.5mm;
+  border-radius: 4px;
+  margin-bottom: 3mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sec-banner .kicker {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.1pt;
+  color: #38BDF8;
+  letter-spacing: 0.09em;
+  display: block;
+}
+
+.sec-banner h1 {
+  font-size: 12.2pt;
+  font-weight: 900;
+  margin: 1px 0 0 0;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+.sec-banner .tag {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 7.6pt;
+  background: rgba(217, 93, 36, 0.92);
+  color: #FFFFFF;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-weight: 700;
+  white-space: nowrap;
+  margin-left: 3mm;
+}
+
+h2 {
+  font-size: 10pt;
+  font-weight: 800;
+  color: #0B132B;
+  margin: 2.5mm 0 1.6mm 0;
+  padding-left: 2.5mm;
+  border-left: 3.5px solid #D95D24;
+  line-height: 1.28;
+}
+
+h2.blue { border-left-color: #1D4ED8; }
+h2.teal { border-left-color: #0F766E; }
+
+h3 {
+  font-size: 8.9pt;
+  font-weight: 700;
+  color: #162238;
+  margin: 1.2mm 0 1mm 0;
+}
+
+p {
+  margin: 0 0 1.8mm 0;
+  text-align: justify;
+}
+
+/* ==================== LAYOUTS & CARDS ==================== */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.2mm;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.8mm;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5mm;
+}
+
+.card {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 4px;
+  padding: 2.3mm 3mm;
+}
+
+.card-dark {
+  background: #0B132B;
+  color: #FFFFFF;
+  border-radius: 4px;
+  padding: 2.8mm 3.8mm;
+}
+
+.card-dark p { color: #CBD5E1; }
+
+.card-accent-us { border-top: 2.8px solid #1D4ED8; }
+.card-accent-cn { border-top: 2.8px solid #D95D24; }
+.card-accent-kr { border-top: 2.8px solid #0F766E; }
+.card-accent-navy { border-top: 2.8px solid #0B132B; }
+
+.kpi-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-left: 3.5px solid #1D4ED8;
+  border-radius: 4px;
+  padding: 2.4mm 3mm;
+}
+
+.kpi-box.amber { border-left-color: #D95D24; }
+.kpi-box.teal { border-left-color: #0F766E; }
+.kpi-box.navy { border-left-color: #0B132B; }
+
+.kpi-val {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 13pt;
+  font-weight: 800;
+  color: #0B132B;
+  line-height: 1.2;
+}
+
+.kpi-lbl {
+  font-size: 7.7pt;
+  font-weight: 700;
+  color: #475569;
+  margin-top: 0.8mm;
+}
+
+.kpi-sub {
+  font-size: 7.2pt;
+  color: #64748B;
+  margin-top: 0.6mm;
+  line-height: 1.35;
+}
+
+.thesis-box {
+  background: linear-gradient(90deg, #F8FAFC 0%, #EFF6FF 100%);
+  border: 1px solid #BFDBFE;
+  border-left: 4px solid #1D4ED8;
+  border-radius: 4px;
+  padding: 2.3mm 3.6mm;
+  margin: 2mm 0;
+  font-family: 'Noto Serif CJK SC', 'Songti SC', 'SimSun', serif;
+  font-size: 8.5pt;
+  color: #0F172A;
+  line-height: 1.48;
+}
+
+.thesis-box.amber {
+  background: linear-gradient(90deg, #FFFBEB 0%, #FFF7ED 100%);
+  border-color: #FED7AA;
+  border-left-color: #D95D24;
+}
+
+.chart-wrap {
+  margin: 1.8mm 0 2.2mm 0;
+}
+
+/* ==================== TABLES ==================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 7.55pt;
+  line-height: 1.34;
+  margin: 1.4mm 0 2mm 0;
+}
+
+thead th {
+  background: #0B132B;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-align: left;
+  padding: 1.45mm 2mm;
+  border: 0.5px solid #1E293B;
+}
+
+tbody td {
+  padding: 1.25mm 1.9mm;
+  border-bottom: 0.6px solid #E2E8F0;
+  border-left: 0.5px solid #F1F5F9;
+  border-right: 0.5px solid #F1F5F9;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #F8FAFC;
+}
+
+table.compact {
+  font-size: 7.15pt;
+  line-height: 1.28;
+  margin: 1mm 0 1.4mm 0;
+}
+
+table.compact thead th {
+  padding: 1.2mm 1.7mm;
+}
+
+table.compact tbody td {
+  padding: 1.0mm 1.7mm;
+}
+
+.badge {
+  display: inline-block;
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 6.7pt;
+  font-weight: 700;
+  padding: 0.8px 4.5px;
+  border-radius: 2.5px;
+  color: #FFFFFF;
+  vertical-align: middle;
+}
+
+.b-us { background: #1D4ED8; }
+.b-cn { background: #D95D24; }
+.b-kr { background: #0F766E; }
+.b-navy { background: #0B132B; }
+.b-slate { background: #475569; }
+
+ul.clean {
+  margin: 0.8mm 0 1.4mm 0;
+  padding-left: 3.8mm;
+}
+
+ul.clean li {
+  margin-bottom: 0.9mm;
+}
+
+.toc-item {
+  display: flex;
+  align-items: baseline;
+  padding: 2mm 0;
+  border-bottom: 1px dashed #CBD5E1;
+}
+
+.toc-num {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-weight: 800;
+  color: #D95D24;
+  width: 12mm;
+  flex-shrink: 0;
+  font-size: 9.6pt;
+}
+
+.toc-title {
+  font-weight: 700;
+  color: #0B132B;
+  font-size: 9.4pt;
+}
+
+.toc-sub {
+  font-size: 7.7pt;
+  color: #64748B;
+  margin-top: 0.6mm;
+}
+
+.toc-pg {
+  margin-left: auto;
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+  font-weight: 700;
+  color: #1D4ED8;
+  font-size: 8.8pt;
+  padding-left: 4mm;
+  white-space: nowrap;
+}
+
+.mono {
+  font-family: 'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace;
+}
+
+.small {
+  font-size: 7.45pt;
+  color: #334155;
+  line-height: 1.38;
+}
+
+.bold { font-weight: 700; }
+.text-us { color: #1D4ED8; font-weight: 700; }
+.text-cn { color: #D95D24; font-weight: 700; }
+.text-kr { color: #0F766E; font-weight: 700; }
+
+</style>
+</head>
+<body>
+
+    <section class="page cover-page">
+      <div class="cover-grid-bg"></div>
+      <div class="cover-accent-stripe"></div>
+      <div class="cover-glow"></div>
+      <div class="cover-glow-2"></div>
+      <div class="cover-inner">
+        <div class="cover-top-meta">
+          <span>STRATEGIC WHITEPAPER // COMPUTE-IN-MEMORY &amp; AI MEMORY</span>
+          <span class="cover-pill">2026.11 BASELINE · 2035 HORIZON</span>
+        </div>
+
+        <div class="cover-hero">
+          <div class="cover-eyebrow">BREAKING THE VON NEUMANN MEMORY WALL · HIGH-VALUE INDUSTRY &amp; ENGINEERING ROADMAP</div>
+          <h1 class="cover-title">存算一体与AI记忆架构<br>高附加值产业战略白皮书</h1>
+          <div class="cover-subtitle">
+            从 HBM4 定制逻辑底片、数字/非易失存算芯片、CXL 3.1/Mooncake/3FS 池化系统，到 Agent 认知记忆与南科大自动化实战路径（2026–2035）
+          </div>
+
+          <div class="cover-pillars">
+            <div class="cover-pillar">
+              <div class="cp-tag">PILLAR 01 // 底层硬件破壁</div>
+              <div class="cp-title">HBM4 Base Die 与 CIM 芯片</div>
+              <div class="cp-desc">韩国83% HBM寡头垄断与$31.5/GB溢价；数字SRAM-CIM、3D-DRAM、ReRAM/MRAM原位计算降耗70–80%。</div>
+            </div>
+            <div class="cover-pillar">
+              <div class="cp-tag">PILLAR 02 // 系统与池化</div>
+              <div class="cp-title">CXL 3.1 × Mooncake × 3FS</div>
+              <div class="cp-desc">Prefill/Decode分离式调度、170–300ns跨机架DRAM池化与USRBIO高速NVMe冷热KV分层卸载。</div>
+            </div>
+            <div class="cover-pillar">
+              <div class="cp-tag">PILLAR 03 // 认知记忆跃迁</div>
+              <div class="cp-title">Titans × Graphiti × 人才跃迁</div>
+              <div class="cp-desc">从朴素RAG迈向“工作/情景/语义/测试时神经记忆”；中美韩高薪赛道拆解与南科大AIM 30个月作战图。</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cover-stats">
+            <div class="cs-item">
+              <div class="cs-num">06</div>
+              <div class="cs-lbl">高壁垒高毛利细分赛道</div>
+            </div>
+            <div class="cs-item">
+              <div class="cs-num">09</div>
+              <div class="cs-lbl">全栈纯矢量工程架构图</div>
+            </div>
+            <div class="cs-item">
+              <div class="cs-num">2–16×</div>
+              <div class="cs-lbl">PIM/CIM访存吞吐跃迁</div>
+            </div>
+            <div class="cs-item">
+              <div class="cs-num">2035</div>
+              <div class="cs-lbl">十年产业演进与职业视窗</div>
+            </div>
+          </div>
+
+          <div class="cover-footer">
+            <div>TARGET AUDIENCE: 南方科技大学 自动化与智能制造学院 (AIM) · 芯片/系统/AI记忆架构研究者</div>
+            <div>EDITION 2026.11 · CALIBRATED ZERO-OVERFLOW A4</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">OVERVIEW // 执行摘要、第一性原理与全书导航</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">00</span>执行摘要：当“算力过剩”遇上“记忆饥渴”</div>
+
+        <div class="thesis-box">
+          <strong>核心战略判断：</strong>2026年AI产业的第一性矛盾已从“晶体管FLOPS算力不足”彻底转向<strong>“冯·诺依曼存储墙（Memory Wall）与长程记忆缺失”</strong>。大模型慢思考（Test-Time Scaling）与多智能体并发使Decode推理阶段超过70%的时间耗费在内存搬运，系统总能耗的90%以上消耗于数据移动而非计算本身。唯有打通<strong>“底层存算一体硬件（CIM/HBM4）→ 机架级池化系统（CXL 3.1/Mooncake/3FS）→ 认知记忆引擎（Titans/Graphiti）”</strong>的跨层技术栈，才能切入毛利率最高、护城河最深的高附加值产业。
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi-box">
+            <div class="kpi-val text-kr">83%</div>
+            <div class="kpi-lbl">韩系HBM全球营收份额</div>
+            <div class="kpi-sub">SK海力士50% + 三星33%</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val text-us">$44.6B</div>
+            <div class="kpi-lbl">2035新型存储与CIM市场</div>
+            <div class="kpi-sub">CAGR 19.7% · 硬件CIM达38%</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val text-cn">70–80%</div>
+            <div class="kpi-lbl">PIM/CIM系统级降耗幅度</div>
+            <div class="kpi-sub">原位计算消除权重搬运</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-val">3–5×</div>
+            <div class="kpi-lbl">认知记忆Agent溢价倍数</div>
+            <div class="kpi-sub">从无状态Chatbot到长程状态机</div>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:3mm;">
+          <div class="card card-accent-us">
+            <h4>为什么普通算法岗内卷，而“存算+记忆”极度稀缺？</h4>
+            <p class="small">纯软件调包与浅层RAG已沦为红海；真正卡住中美韩巨头咽喉的是<strong>“懂器件物理与电路（Verilog/SRAM/3D-DRAM）、通系统与通信（CXL/RDMA/vLLM KV调度）、能驾驭认知记忆数学模型（Titans/时序图谱）”</strong>的复合型工程人才，全球供需比长期低于 0.15。</p>
+          </div>
+          <div class="card card-accent-cn">
+            <h4>国产算力突围与个体高杠杆窗口</h4>
+            <p class="small">在先进制程与HBM受限背景下，中国产业界以<strong>系统软件破存储墙（DeepSeek 3FS / Mooncake）</strong>和<strong>非HBM路线存算一体（后摩智能M50、亿铸科技3D-DRAM、知存科技Flash-CIM）</strong>双线突围，开出2–3×海外挖角乘数，为南科大AIM学子提供罕见红利。</p>
+          </div>
+        </div>
+
+        <div class="sec-title"><span class="sec-num">TOC</span>全书六章战略导航（16页精准地图）</div>
+        <div class="card" style="padding:2mm 4mm;">
+          <div class="toc-item">
+            <div class="toc-num">CH.01</div>
+            <div><div class="toc-title">存储墙危机与六大高附加值产业全景</div><div class="toc-sub">四级存储剪刀差总架构 · 2026–2035六大高壁垒赛道商业拐点、护城河与TAM矩阵</div></div>
+            <div class="toc-pg">P.03 – P.04</div>
+          </div>
+          <div class="toc-item">
+            <div class="toc-num">CH.02</div>
+            <div><div class="toc-title">底层硬件破壁：HBM4定制底片与四大CIM芯片路线</div><div class="toc-sub">SK海力士/三星/美光寡头博弈 · Digital SRAM / 3D-DRAM / ReRAM / MRAM 对比与标杆企业</div></div>
+            <div class="toc-pg">P.05 – P.06</div>
+          </div>
+          <div class="toc-item">
+            <div class="toc-num">CH.03</div>
+            <div><div class="toc-title">系统池化与认知跃迁：CXL 3.1/Mooncake/3FS 与 Agent 记忆</div><div class="toc-sub">Prefill/Decode分离KV缓存全链路 · Mem0 / Letta / Zep Graphiti / Google Titans 架构解析</div></div>
+            <div class="toc-pg">P.07 – P.08</div>
+          </div>
+          <div class="toc-item">
+            <div class="toc-num">CH.04</div>
+            <div><div class="toc-title">全球人才薪酬三层穿透与十大顶尖实验室选校</div><div class="toc-sub">中美韩三大赛道薪资基准 · 股权/分红池/PPP校准 · Stanford/MIT/Berkeley/KAIST/SNU热力图</div></div>
+            <div class="toc-pg">P.09 – P.10</div>
+          </div>
+          <div class="toc-item">
+            <div class="toc-num">CH.05</div>
+            <div><div class="toc-title">存算全栈能力树与南科大自动化(AIM) 30个月作战路线图</div><div class="toc-sub">四层硬核技能栈 · AIM跨修EEE/CSE与大湾区硬科技杠杆 · 大二至大四学期级里程碑甘特图</div></div>
+            <div class="toc-pg">P.11 – P.13</div>
+          </div>
+          <div class="toc-item" style="border-bottom:none;">
+            <div class="toc-num">CH.06</div>
+            <div><div class="toc-title">长期主义控制论、2035五大颠覆趋势与行动纲领</div><div class="toc-sub">PID+Kalman抗噪内驱系统 · 逻辑与存储边界消融 · 六大赛道入局清单与风险对冲</div></div>
+            <div class="toc-pg">P.14 – P.16</div>
+          </div>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.02 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 01 // 后摩尔“存储墙”危机与四级存储剪刀差总架构</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">01.1</span>第一性原理：四级存储剪刀差与原位计算（CIM）破壁逻辑</div>
+        <p style="margin:0 0 2.5mm 0;">在AI工作负载中，计算单元的算力增速（每两年约3.1×）远超DRAM内存带宽增速（每两年约1.4×），形成持续扩大的“存储墙剪刀差”。当Context Window迈向百万Token且多智能体并发成为常态，系统性能不再受限于ALU数量，而是受限于<strong>数据跨越封装边界的物理距离与功耗</strong>。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 256" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="256" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">AI“存储墙”破壁总架构：四级存储剪刀差 × 存算一体(CIM) × 认知记忆分层映射</text>
+<rect x="16" y="38" width="446" height="38" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.3"/>
+<text x="26" y="53" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#1D4ED8">L0 片上SRAM / 数字CIM宏</text>
+<text x="452" y="53" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#0B132B">20–80 TB/s · ~100MB</text>
+<text x="26" y="68" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" fill="#1E293B">算子融合 / FlashAttention / 零搬运MAC</text>
+<rect x="16" y="84" width="446" height="38" rx="4" fill="#FFF7ED" stroke="#D95D24" stroke-width="1.3"/>
+<text x="26" y="99" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#D95D24">L1 HBM4 / 3D-DRAM & Base Die</text>
+<text x="452" y="99" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#0B132B">8–16 TB/s/卡 · 192–288GB</text>
+<text x="26" y="114" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" fill="#1E293B">模型权重常驻 + 热KV Cache + 定制4nm逻辑底片</text>
+<rect x="16" y="130" width="446" height="38" rx="4" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.3"/>
+<text x="26" y="145" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#0F766E">L2 CXL 3.1 内存池化交换网</text>
+<text x="452" y="145" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#0B132B">0.4–1.2 TB/s · 2–16TB/节点</text>
+<text x="26" y="160" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" fill="#1E293B">170–300ns跨机架温KV共享 + Mooncake前缀去重</text>
+<rect x="16" y="176" width="446" height="38" rx="4" fill="#F8FAFC" stroke="#475569" stroke-width="1.3"/>
+<text x="26" y="191" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#475569">L3 分布式NVMe / 3FS USRBIO</text>
+<text x="452" y="191" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#0B132B">0.1–0.4 TB/s · PB级持久化</text>
+<text x="26" y="206" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" fill="#1E293B">冷KV卸载 + 情景/语义长程记忆底座 (Zero-FUSE)</text>
+<rect x="478" y="38" width="246" height="176" rx="5" fill="#0B132B"/>
+<text x="492" y="57" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="9.4" font-weight="700" fill="#38BDF8">第一性原理：为什么必须重构记忆架构？</text>
+<rect x="492" y="76" width="54" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#D95D24" stroke-width="1"/>
+<text x="519" y="93" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="9.2" font-weight="700" fill="#D95D24">>90%</text>
+<text x="554" y="87" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#F8FAFC">冯·诺依曼数据搬运能耗占比</text>
+<text x="554" y="99" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" fill="#94A3B8">传统GPU算力单元等待数据“饿死”</text>
+<rect x="492" y="110" width="54" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#F59E0B" stroke-width="1"/>
+<text x="519" y="127" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="9.2" font-weight="700" fill="#F59E0B">>70%</text>
+<text x="554" y="121" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#F8FAFC">LLM Decode阶段访存受限时间</text>
+<text x="554" y="133" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" fill="#94A3B8">长上下文推理呈极致Bandwidth-Bound</text>
+<rect x="492" y="144" width="54" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#10B981" stroke-width="1"/>
+<text x="519" y="161" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="9.2" font-weight="700" fill="#10B981">2–16×</text>
+<text x="554" y="155" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#F8FAFC">HBM-PIM / CIM 吞吐跃迁倍数</text>
+<text x="554" y="167" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" fill="#94A3B8">权重原位计算 + 系统功耗降70%–80%</text>
+<rect x="492" y="178" width="54" height="26" rx="3" fill="rgba(255,255,255,0.08)" stroke="#60A5FA" stroke-width="1"/>
+<text x="519" y="195" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="9.2" font-weight="700" fill="#60A5FA">2M+</text>
+<text x="554" y="189" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#F8FAFC">Google Titans 原生记忆上下文</text>
+<text x="554" y="201" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" fill="#94A3B8">测试时记忆(Test-Time)替代静态RAG</text>
+<text x="16" y="246" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" fill="#64748B">架构洞察：单一器件无法兼顾“极速带宽、TB级容量与非易失性”；高附加值壁垒集中于跨层级软硬协同与原位计算(CIM)。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:17%;">存储层级</th>
+              <th style="width:15%;">带宽 / 延迟</th>
+              <th style="width:14%;">单卡/节点容量</th>
+              <th style="width:27%;">核心物理瓶颈与破局技术</th>
+              <th style="width:27%;">AI记忆与计算职责</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>L0 片上SRAM / 数字CIM</strong></td>
+              <td class="mono">20–80 TB/s<br>&lt; 1 ns</td>
+              <td class="mono">~100 MB – 1 GB</td>
+              <td>单元面积大(6T/8T)；通过<strong>SRAM-CIM宏</strong>在存储阵列内直接完成MAC乘加</td>
+              <td>算子融合、FlashAttention分块、端侧大模型极速低功耗推理</td>
+            </tr>
+            <tr>
+              <td><strong>L1 HBM4 / 3D-DRAM</strong></td>
+              <td class="mono">8–16 TB/s<br>~40–60 ns</td>
+              <td class="mono">192–288 GB/卡</td>
+              <td>TSV微凸块与热密度受限；转向<strong>4nm定制Base Die</strong>与混合键合(Hybrid Bonding)</td>
+              <td>模型权重常驻、活跃Decode热KV Cache、HBM-PIM近存计算</td>
+            </tr>
+            <tr>
+              <td><strong>L2 CXL 3.1 内存池</strong></td>
+              <td class="mono">0.4–1.2 TB/s<br>170–300 ns</td>
+              <td class="mono">2–16 TB/节点</td>
+              <td>PCIe 6.0通道与Switch跳数延迟；借助<strong>MHD多头设备</strong>实现跨主机零拷贝共享</td>
+              <td>多轮对话温KV Cache池化、Mooncake全局前缀去重与共享</td>
+            </tr>
+            <tr>
+              <td><strong>L3 NVMe / 3FS集群</strong></td>
+              <td class="mono">0.1–0.4 TB/s<br>10–80 μs</td>
+              <td class="mono">PB级持久化</td>
+              <td>内核FUSE上下文切换开销；采用<strong>USRBIO用户态环形I/O</strong>榨干SSD并行带宽</td>
+              <td>冷KV卸载、Agent情景日志(Episodic)与时序知识图谱持久化</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-top:2.5mm;">
+          <div class="card card-accent-us">
+            <h4>为什么“存算一体(CIM)”不是单点替代，而是重构L0/L1？</h4>
+            <p class="small">传统GPU将权重从HBM搬入SRAM再送入Tensor Core，单次64位访存能耗是浮点乘加的<strong>100–600倍</strong>。CIM通过把计算逻辑直接嵌入SRAM、3D-DRAM或非易失ReRAM/MRAM阵列内部，实现“权重不动、数据流过”，在边缘端与云端推理中将能效比推高一个数量级。</p>
+          </div>
+          <div class="card card-accent-kr">
+            <h4>为什么“AI记忆架构”正在成为独立软件基础设施？</h4>
+            <p class="small">过去大模型只有“预训练参数记忆”与“临时上下文”。2026年生产级Agent需要跨越数周的<strong>情景记忆、双时序语义图谱与测试时参数更新（Titans）</strong>。硬件层的L2/L3池化（CXL+3FS）必须与软件层的认知记忆引擎紧耦合，才能实现低延迟、无幻觉的长期智能。</p>
+          </div>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.03 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 01 // 全球存算一体与AI记忆六大高附加值赛道价值矩阵</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">01.2</span>六大高壁垒赛道：商业拐点、技术护城河与 2035 TAM 测算</div>
+        <p style="margin:0 0 2.5mm 0;">剔除低毛利的通用模组与浅层API套壳，我们从<strong>物理壁垒、代际溢价能力与生态锁定效应</strong>出发，筛选出2026–2035年最具高附加值潜力的六大核心赛道。整体关联产业规模将从2026年的百亿美元级跃迁至2035年的<strong>4,200亿美元（含HBM定制底片与高端封装生态）</strong>。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 258" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="258" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">存算一体与AI记忆六大高附加值赛道：商业拐点 × 技术护城河 × 2035年市场规模 ($B)</text>
+<rect x="68" y="36" width="468" height="178" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="68.0" y1="36" x2="68.0" y2="214" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="68.0" y="228" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">2026</text>
+<line x1="161.6" y1="36" x2="161.6" y2="214" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="161.6" y="228" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">2027</text>
+<line x1="255.2" y1="36" x2="255.2" y2="214" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="255.2" y="228" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">2028</text>
+<line x1="348.8" y1="36" x2="348.8" y2="214" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="348.8" y="228" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">2029</text>
+<line x1="442.4" y1="36" x2="442.4" y2="214" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="442.4" y="228" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">2030</text>
+<line x1="536.0" y1="36" x2="536.0" y2="214" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="536.0" y="228" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">2031</text>
+<line x1="68" y1="194.2" x2="536" y2="194.2" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="62" y="197.2" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">82</text>
+<line x1="68" y1="154.7" x2="536" y2="154.7" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="62" y="157.7" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">86</text>
+<line x1="68" y1="115.1" x2="536" y2="115.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="62" y="118.1" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">90</text>
+<line x1="68" y1="75.6" x2="536" y2="75.6" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="62" y="78.6" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">94</text>
+<line x1="68" y1="36.0" x2="536" y2="36.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="62" y="39.0" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8" fill="#1E293B">98</text>
+<text x="302.0" y="242" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#0B132B">规模化商业拐点年份 (Commercial Inflection Year)</text>
+<text x="18" y="125.0" text-anchor="middle" transform="rotate(-90 18 125.0)" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#0B132B">综合技术与生态护城河 (0-100)</text>
+<circle cx="133.5" cy="53.8" r="23.5" fill="#0F766E" fill-opacity="0.22" stroke="#0F766E" stroke-width="1.8"/>
+<circle cx="133.5" cy="53.8" r="3.2" fill="#0F766E"/>
+<text x="157.5" y="57.8" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">① HBM4定制Base Die ($145B)</text>
+<circle cx="255.2" cy="85.4" r="14.9" fill="#1D4ED8" fill-opacity="0.22" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="255.2" cy="85.4" r="3.2" fill="#1D4ED8"/>
+<text x="273.2" y="79.4" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">② 云侧DIMC/3D-DRAM ($58B)</text>
+<circle cx="208.4" cy="120.1" r="16.5" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-width="1.8"/>
+<circle cx="208.4" cy="120.1" r="3.2" fill="#0284C7"/>
+<text x="228.4" y="110.1" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">③ CXL 3.1/KV池化 ($72B)</text>
+<circle cx="161.6" cy="164.6" r="12.6" fill="#D95D24" fill-opacity="0.22" stroke="#D95D24" stroke-width="1.8"/>
+<circle cx="161.6" cy="164.6" r="3.2" fill="#D95D24"/>
+<text x="81.6" y="190.6" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">④ 端侧SRAM/Flash CIM ($42B)</text>
+<circle cx="423.7" cy="100.3" r="12.0" fill="#6D28D9" fill-opacity="0.22" stroke="#6D28D9" stroke-width="1.8"/>
+<circle cx="423.7" cy="100.3" r="3.2" fill="#6D28D9"/>
+<text x="378.7" y="125.3" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">⑤ 车规MRAM/ReRAM ($38B)</text>
+<circle cx="189.7" cy="139.8" r="15.7" fill="#059669" fill-opacity="0.22" stroke="#059669" stroke-width="1.8"/>
+<circle cx="189.7" cy="139.8" r="3.2" fill="#059669"/>
+<text x="209.7" y="151.8" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">⑥ Agent认知记忆引擎 ($65B)</text>
+<rect x="550" y="36" width="174" height="178" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="560" y="54" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#0B132B">2035 价值分布洞察</text>
+<rect x="560" y="72" width="154" height="60" rx="4" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1"/>
+<text x="568" y="87" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#1D4ED8">芯片与封装底座 ($283B)</text>
+<text x="568" y="101" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">HBM4 Base Die($145B) +</text>
+<text x="568" y="113" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">云侧DIMC($58B) + 端侧($42B)</text>
+<text x="568" y="125" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#0B132B">+ 非易失存算($38B)</text>
+<rect x="560" y="140" width="154" height="60" rx="4" fill="#FFFFFF" stroke="#D95D24" stroke-width="1"/>
+<text x="568" y="155" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#D95D24">系统池化与记忆 ($137B)</text>
+<text x="568" y="169" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">CXL 3.1/KV池化($72B) +</text>
+<text x="568" y="181" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" fill="#1E293B">Agent认知记忆($65B)</text>
+<text x="568" y="193" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.2" font-weight="700" fill="#0B132B">CAGR 31%–38% 增速最高</text>
+<text x="16" y="250" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">数据口径：结合 TrendForce、GM Insights、BIS Research 及 2026.11 头部厂商融资与量产节奏综合校准（气泡面积∝2035 TAM）。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:23%;">高附加值细分赛道</th>
+              <th style="width:9%;">商业拐点</th>
+              <th style="width:8%;">护城河</th>
+              <th style="width:11%;">2035 TAM</th>
+              <th style="width:9%;">CAGR</th>
+              <th style="width:40%;">核心技术卡点与全球标杆锚点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>① HBM4/4E定制Base Die与封装</strong></td>
+              <td class="mono">2026.8</td>
+              <td class="mono">96.5</td>
+              <td class="mono"><strong>$145B</strong></td>
+              <td class="mono">24%</td>
+              <td>4nm/5nm逻辑底片 + 12/16-Hi混合键合；SK海力士+TSMC / 三星4nm / Rubin</td>
+            </tr>
+            <tr>
+              <td><strong>② 云侧全数字DIMC与3D-DRAM</strong></td>
+              <td class="mono">2028.0</td>
+              <td class="mono">93.0</td>
+              <td class="mono"><strong>$58B</strong></td>
+              <td class="mono">34%</td>
+              <td>突破SRAM容量极限的推理芯片与CUDA生态编译栈；d-Matrix($2B) / 亿铸科技</td>
+            </tr>
+            <tr>
+              <td><strong>③ CXL 3.1池化与分离式KV系统</strong></td>
+              <td class="mono">2027.5</td>
+              <td class="mono">89.5</td>
+              <td class="mono"><strong>$72B</strong></td>
+              <td class="mono">31%</td>
+              <td>170–300ns机架级内存池化 + Prefill/Decode分离；Mooncake / 3FS / Astera</td>
+            </tr>
+            <tr>
+              <td><strong>④ 端侧SRAM/Flash超低功耗CIM</strong></td>
+              <td class="mono">2027.0</td>
+              <td class="mono">85.0</td>
+              <td class="mono"><strong>$42B</strong></td>
+              <td class="mono">29%</td>
+              <td>端边大模型&lt;10W极低功耗推理与语音视觉常驻；后摩智能M50 / 知存 / 苹芯</td>
+            </tr>
+            <tr>
+              <td><strong>⑤ 车规与具身非易失ReRAM/MRAM</strong></td>
+              <td class="mono">2029.8</td>
+              <td class="mono">91.5</td>
+              <td class="mono"><strong>$38B</strong></td>
+              <td class="mono">26%</td>
+              <td>零待机功耗、抗辐射与高温高耐久原位计算；EnCharge AI / 车规STT-MRAM</td>
+            </tr>
+            <tr>
+              <td><strong>⑥ Agent认知记忆与时序图谱</strong></td>
+              <td class="mono">2027.2</td>
+              <td class="mono">87.5</td>
+              <td class="mono"><strong>$65B</strong></td>
+              <td class="mono">38%</td>
+              <td>双时序知识图谱 + 测试时神经记忆巩固；Google Titans / Mem0 / Letta / Zep</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-3" style="margin-top:2.5mm;">
+          <div class="card card-accent-kr">
+            <h4>高附加值规律 1：逻辑与存储融合</h4>
+            <p class="small">当Base Die从普通DRAM工艺升级为4nm FinFET，存储芯片厂开始直接收取“定制ASIC设计税”，单GB均价从$15.5翻倍至$31.5。</p>
+          </div>
+          <div class="card card-accent-us">
+            <h4>高附加值规律 2：全数字与编译器</h4>
+            <p class="small">纯模拟存算因精度漂移难以部署千亿参数模型；具备<strong>全数字无损精度 + PyTorch/vLLM编译器</strong>的CIM方案正收割大额融资。</p>
+          </div>
+          <div class="card card-accent-cn">
+            <h4>高附加值规律 3：系统定义硬件</h4>
+            <p class="small">Mooncake与DeepSeek 3FS证明：通过软件重新定义KV缓存生命周期，可在同等硬件下压低50%+算力TCO，是稀缺的系统级护城河。</p>
+          </div>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.04 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 02 // HBM4/4E定制Base Die与韩美中三极卡位战</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">02.1</span>HBM4 产业代际跃迁：从“大宗存储”变为“先进逻辑定制件”</div>
+        <p style="margin:0 0 2.5mm 0;">2026年是HBM3E向<strong>HBM4（2048-bit超宽接口）</strong>切换的关键元年。随着NVIDIA Rubin等下一代平台商用，HBM最底层负责I/O缓冲与控制的Base Die不再采用传统DRAM工艺，而是全面转向<strong>4nm/5nm先进逻辑晶圆代工</strong>，使其能够直接集成客户专属PHY、ECC甚至近存算子。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="240" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">HBM4 寡头格局（2026 Q2 营收份额）与定制逻辑底座 (Custom Base Die) 物理架构</text>
+<rect x="16" y="34" width="330" height="182" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="28" y="52" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#0B132B">2026 Q2 全球 HBM 营收份额 &amp; 代际溢价</text>
+<text x="28" y="76" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#1E293B">SK海力士 (TSMC协同)</text>
+<rect x="28" y="81" width="220" height="13" rx="2" fill="#E2E8F0"/>
+<rect x="28" y="81" width="183.3" height="13" rx="2" fill="#0F766E"/>
+<text x="217.3" y="91" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8.2" font-weight="700" fill="#0F766E">50%</text>
+<text x="28" y="104" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7" fill="#64748B">Rubin首批HBM4约70%份额</text>
+<text x="28" y="120" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#1E293B">三星电子 (4nm自研底片)</text>
+<rect x="28" y="125" width="220" height="13" rx="2" fill="#E2E8F0"/>
+<rect x="28" y="125" width="121.0" height="13" rx="2" fill="#0284C7"/>
+<text x="155.0" y="135" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8.2" font-weight="700" fill="#0284C7">33%</text>
+<text x="28" y="148" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7" fill="#64748B">年底目标冲击~38%</text>
+<text x="28" y="164" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#1E293B">美光 Micron (HBM3E主力)</text>
+<rect x="28" y="169" width="220" height="13" rx="2" fill="#E2E8F0"/>
+<rect x="28" y="169" width="66.0" height="13" rx="2" fill="#1D4ED8"/>
+<text x="100.0" y="179" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="8.2" font-weight="700" fill="#1D4ED8">18%</text>
+<text x="28" y="192" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7" fill="#64748B">HBM4验证追赶中</text>
+<rect x="28" y="194" width="306" height="16" rx="3" fill="#0B132B"/>
+<text x="181" y="205" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.6" font-weight="700" fill="#FDBA74">代际单价跃升：HBM3E (~$15.5/GB) → HBM4 ($31–32/GB, ~2×)</text>
+<rect x="360" y="34" width="364" height="182" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="374" y="52" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#0B132B">HBM4 2048-bit 宽总线 × 定制逻辑 Base Die 剖面</text>
+<rect x="382" y="64" width="170" height="10" rx="1.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<line x1="415" y1="64" x2="415" y2="74" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="467" y1="64" x2="467" y2="74" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="519" y1="64" x2="519" y2="74" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<rect x="382" y="77" width="170" height="10" rx="1.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<line x1="415" y1="77" x2="415" y2="87" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="467" y1="77" x2="467" y2="87" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="519" y1="77" x2="519" y2="87" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<rect x="382" y="90" width="170" height="10" rx="1.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<line x1="415" y1="90" x2="415" y2="100" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="467" y1="90" x2="467" y2="100" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="519" y1="90" x2="519" y2="100" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<rect x="382" y="103" width="170" height="10" rx="1.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<line x1="415" y1="103" x2="415" y2="113" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="467" y1="103" x2="467" y2="113" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="519" y1="103" x2="519" y2="113" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<rect x="382" y="116" width="170" height="10" rx="1.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<line x1="415" y1="116" x2="415" y2="126" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="467" y1="116" x2="467" y2="126" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="519" y1="116" x2="519" y2="126" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<rect x="382" y="129" width="170" height="10" rx="1.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="0.9"/>
+<line x1="415" y1="129" x2="415" y2="139" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="467" y1="129" x2="467" y2="139" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<line x1="519" y1="129" x2="519" y2="139" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,1"/>
+<rect x="392" y="90" width="150" height="24" rx="3" fill="rgba(255,255,255,0.9)" stroke="#93C5FD" stroke-width="0.7"/>
+<text x="467" y="100" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.9" font-weight="700" fill="#0B132B">12-Hi / 16-Hi DRAM Core Dies</text>
+<text x="467" y="110" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.6" fill="#1E293B">(TSV微凸块 / 混合键合)</text>
+<rect x="382" y="146" width="170" height="28" rx="3" fill="#FFF7ED" stroke="#D95D24" stroke-width="1.6"/>
+<text x="467" y="159" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#D95D24">定制逻辑 Base Die (4nm/5nm FinFET)</text>
+<text x="467" y="170" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.1" fill="#1E293B">内嵌PHY/ECC/BIST + 近存计算路由逻辑</text>
+<rect x="374" y="180" width="336" height="22" rx="3" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2"/>
+<text x="542" y="194" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.6" font-weight="700" fill="#0B132B">2.5D 硅中介层 (CoWoS-L / 2048-bit UCIe &amp; HBM4超宽通道)</text>
+<rect x="568" y="114" width="136" height="60" rx="4" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="636" y="136" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.5" font-weight="700" fill="#1D4ED8">AI加速器 / XPU</text>
+<text x="636" y="150" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" fill="#1E293B">Rubin / Ascend / TPU</text>
+<text x="636" y="164" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" fill="#64748B">逻辑与存储边界消融</text>
+<text x="568" y="75" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" font-weight="700" fill="#0F766E">• 韩国控制83%全球HBM营收</text>
+<text x="568" y="89" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• Base Die从DRAM厂转向晶圆代工</text>
+<text x="568" y="103" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• 国内以长鑫+昇腾超节点破局</text>
+<text x="16" y="232" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">来源：Counterpoint Research (2026 Q2) &amp; TrendForce HBM4 产业链调研。三星凭借4nm自有代工线加速追赶，SK海力士深度绑定台积电。</text>
+</svg>
+        </div>
+
+        <div class="grid-3" style="margin-top:2.5mm;">
+          <div class="card card-accent-kr">
+            <h4><span class="badge b-kr">KOREA</span> SK海力士与三星的“双雄竞合”</h4>
+            <ul class="clean small">
+              <li><strong>SK海力士（2026 Q2 50%份额）：</strong>虽因将部分产线倾斜至高毛利常规DRAM导致总份额略微收敛，但仍牢牢锁定NVIDIA Rubin首批HBM4约<strong>70%</strong>供应，并与台积电深度结盟定制Base Die。</li>
+              <li><strong>三星电子（33% → 冲刺38%）：</strong>凭借全球唯一的“存储+4nm FinFET自有晶圆代工+先进封装”垂直整合能力，率先突破HBM4良率并加速抢占Google TPU与AWS Trainium定制单。</li>
+            </ul>
+          </div>
+          <div class="card card-accent-us">
+            <h4><span class="badge b-us">USA</span> 美光追赶与云巨头ASIC定制化</h4>
+            <ul class="clean small">
+              <li><strong>美光（18%份额）：</strong>主力仍锚定高良率HBM3E大批量交付，HBM4验证节奏略微落后韩系双雄，但在美国本土补贴与国防/超算供应链中具备不可替代性。</li>
+              <li><strong>Hyperscaler 去单一依赖：</strong>Google、AWS、Meta自研XPU全面转向定制HBM4 Base Die，将原属于GPU厂商的部分内存控制与近存滤波逻辑下沉至HBM底片内部。</li>
+            </ul>
+          </div>
+          <div class="card card-accent-cn">
+            <h4><span class="badge b-cn">CHINA</span> 出口管制下的“超节点+3D堆叠”突围</h4>
+            <ul class="clean small">
+              <li><strong>长鑫存储(CXMT)与封测链：</strong>在先进EUV与HBM4设备受限下，国内集中攻关HBM3/3E等效替代与2.5D硅中介层国产化。</li>
+              <li><strong>系统级对冲（昇腾超节点）：</strong>华为通过UnifiedBus灵衢互联协议将数百颗NPU的片上与近存带宽池化为单一逻辑大内存域，以“集群互联带宽”弥补单卡HBM代差，同时衍生出2–3×的本土架构师高薪需求。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:2.2mm;background:#F8FAFC;">
+          <h4>HBM4 / HBM4E 高附加值产业链关键环节拆解</h4>
+          <table class="compact">
+            <thead>
+              <tr>
+                <th style="width:20%;">核心环节</th>
+                <th style="width:24%;">技术演进方向 (2026→2029)</th>
+                <th style="width:28%;">核心壁垒与良率卡点</th>
+                <th style="width:28%;">代表参与者</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>定制逻辑 Base Die</strong></td>
+                <td>DRAM工艺 → 4nm/5nm FinFET</td>
+                <td>逻辑厂与存储厂跨界面协同设计(Co-design)</td>
+                <td>TSMC / Samsung Foundry / Marvell</td>
+              </tr>
+              <tr>
+                <td><strong>键合与堆叠工艺</strong></td>
+                <td>TC-NCF/MR-MUF → 无凸块混合键合</td>
+                <td>16-Hi堆叠散热与亚微米铜-铜对准良率</td>
+                <td>SK Hynix / Besi / ASMPT / 拓荆</td>
+              </tr>
+              <tr>
+                <td><strong>HBM-PIM 近存逻辑</strong></td>
+                <td>Bank级内嵌FP16/BF16 MAC单元</td>
+                <td>热功耗墙限制与主机端编程模型标准化</td>
+                <td>Samsung HBM-PIM / SK GDDR6-AiM</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.05 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 02 // 存算一体芯片技术路线深潜：SRAM / 3D-DRAM / ReRAM / MRAM</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">02.2</span>四大存算一体（CIM）物理介质对比与商业化领跑者</div>
+        <p style="margin:0 0 2mm 0;">经过多年实验室探索，2026年存算一体已跨越“学术Demo期”，进入拼<strong>量产定点、全数字无损精度、3D堆叠容量与CUDA/PyTorch生态兼容</strong>的硬核兑现期。资本明显向能够跑通大语言模型推理的头部标的集中。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 244" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="244" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">四大存算一体(CIM)硬件技术路线五维工程评估（0–10分）</text>
+<polygon points="175.0,114.5 193.5,128.0 186.5,149.8 163.5,149.8 156.5,128.0" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+<polygon points="175.0,95.0 212.1,121.9 197.9,165.6 152.1,165.6 137.9,121.9" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+<polygon points="175.0,75.5 230.6,115.9 209.4,181.3 140.6,181.3 119.4,115.9" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+<polygon points="175.0,56.0 249.2,109.9 220.8,197.1 129.2,197.1 100.8,109.9" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+<line x1="175" y1="134" x2="175.0" y2="56.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="175.0" y="43.0" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">能效比(TOPS/W)</text>
+<line x1="175" y1="134" x2="249.2" y2="109.9" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="264.1" y="108.0" text-anchor="start" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">存储密度</text>
+<line x1="175" y1="134" x2="220.8" y2="197.1" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="227.8" y="213.0" text-anchor="start" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">计算精度</text>
+<line x1="175" y1="134" x2="129.2" y2="197.1" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="122.2" y="213.0" text-anchor="end" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">生态兼容性</text>
+<line x1="175" y1="134" x2="100.8" y2="109.9" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="85.9" y="108.0" text-anchor="end" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">量产成熟度</text>
+<polygon points="175.0,65.4 213.6,121.5 219.0,194.6 132.8,192.1 105.3,111.3" fill="#1D4ED8" fill-opacity="0.12" stroke="#1D4ED8" stroke-width="1.8"/>
+<polygon points="175.0,67.7 244.7,111.3 218.6,193.9 134.7,189.5 118.6,115.7" fill="#D95D24" fill-opacity="0.12" stroke="#D95D24" stroke-width="1.8"/>
+<polygon points="175.0,57.6 243.2,111.8 203.4,173.1 145.7,174.4 124.6,117.6" fill="#0F766E" fill-opacity="0.12" stroke="#0F766E" stroke-width="1.8"/>
+<polygon points="175.0,63.8 237.3,113.8 211.7,184.5 140.2,182.0 120.1,116.2" fill="#6D28D9" fill-opacity="0.12" stroke="#6D28D9" stroke-width="1.8"/>
+<rect x="344" y="36" width="380" height="42" rx="4" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="354" y="50" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#1D4ED8">数字 SRAM-CIM（当前商业化最快）</text>
+<text x="714" y="50" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.1" font-weight="700" fill="#0B132B">[8.8 | 5.2 | 9.6 | 9.2 | 9.4]</text>
+<text x="354" y="67" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">无ADC/DAC转换损耗，FP8/INT8精度无损，适配成熟CMOS；瓶颈在SRAM面积密度。</text>
+<rect x="344" y="84" width="380" height="42" rx="4" fill="#F8FAFC" stroke="#D95D24" stroke-width="1.1"/>
+<text x="354" y="98" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#D95D24">3D-DRAM 全数字GP-IMC（大算力云侧破局）</text>
+<text x="714" y="98" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.1" font-weight="700" fill="#0B132B">[8.5 | 9.4 | 9.5 | 8.8 | 7.6]</text>
+<text x="354" y="115" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">借3D堆叠突破SRAM容量天花板，兼容CUDA/PyTorch生态；门槛在3D晶圆级键合良率。</text>
+<rect x="344" y="132" width="380" height="42" rx="4" fill="#F8FAFC" stroke="#0F766E" stroke-width="1.1"/>
+<text x="354" y="146" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#0F766E">模拟 ReRAM-CIM（极致能效边缘）</text>
+<text x="714" y="146" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.1" font-weight="700" fill="#0B132B">[9.8 | 9.2 | 6.2 | 6.4 | 6.8]</text>
+<text x="354" y="163" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">利用欧姆/基尔霍夫定律实现模拟MAC；受限于器件漂移与外围ADC功耗面积占比。</text>
+<rect x="344" y="180" width="380" height="42" rx="4" fill="#F8FAFC" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="354" y="194" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#6D28D9">STT/SOT-MRAM（车规与高可靠非易失）</text>
+<text x="714" y="194" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.1" font-weight="700" fill="#0B132B">[9.0 | 8.4 | 8.0 | 7.6 | 7.4]</text>
+<text x="354" y="211" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">零待机功耗+抗辐射+高耐久，完美契合ADAS与工业控制器；先进节点微缩仍在爬坡。</text>
+<text x="16" y="236" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">工程结论：2026–2028 云端与大模型推理由“数字SRAM-CIM + 3D-DRAM”主导；2029+ 端侧与特种场景向ReRAM/MRAM非易失演进。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:16%;">标杆企业</th>
+              <th style="width:16%;">核心技术路线</th>
+              <th style="width:22%;">2026 融资与量产进展</th>
+              <th style="width:22%;">旗舰产品与实证指标</th>
+              <th style="width:24%;">高附加值应用场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>d-Matrix</strong> <span class="badge b-us">US</span></td>
+              <td>数字 SRAM-CIM (DIMC)</td>
+              <td>融资$2.75亿(估值$20亿)，累计近$4.5亿，全面量产</td>
+              <td>Corsair加速卡 / SquadRack机架，微软/Arista生态协同</td>
+              <td>云端大模型低延迟、低TCO并发推理集群</td>
+            </tr>
+            <tr>
+              <td><strong>后摩智能 Houmo</strong> <span class="badge b-cn">CN</span></td>
+              <td>SRAM 存算一体</td>
+              <td>完成数十亿元B轮融资，已股改，获<strong>150+产品定点</strong></td>
+              <td>M50芯片：160 TOPS INT8，150 GB/s带宽；M6X推进中</td>
+              <td>Agent PC、具身智能机器人大脑、端边大模型</td>
+            </tr>
+            <tr>
+              <td><strong>亿铸科技 Yizhu</strong> <span class="badge b-cn">CN</span></td>
+              <td>3D-DRAM 全数字GP-IMC</td>
+              <td>2026.10完成<strong>超10亿元</strong>融资，商用芯片已流片测试</td>
+              <td>YICA软件平台兼容CUDA/PyTorch，覆盖算力卡与一体机</td>
+              <td>云侧大算力通用AI推理与超异构算力中心</td>
+            </tr>
+            <tr>
+              <td><strong>知存科技 Witmem</strong> <span class="badge b-cn">CN</span></td>
+              <td>Flash / 多元存算</td>
+              <td>全球最早实现CIM芯片“KK级”量产出货</td>
+              <td>WTM2101等系列，极低静态与动态功耗</td>
+              <td>智能穿戴、常开语音交互、轻量级边缘视觉</td>
+            </tr>
+            <tr>
+              <td><strong>苹芯科技 Pimchip</strong> <span class="badge b-cn">CN</span></td>
+              <td>28nm SRAM-CIM</td>
+              <td>产业级28nm存算单元流片点亮，指标国际领先</td>
+              <td>低成本、高能效端侧NPU与存算IP核</td>
+              <td>物联网智能感知、端侧低功耗多模态推理</td>
+            </tr>
+            <tr>
+              <td><strong>EnCharge AI</strong> <span class="badge b-us">US</span></td>
+              <td>模拟/混合信号CIM</td>
+              <td>Princeton系创立，获海外多轮顶级VC重注</td>
+              <td>超高TOPS/W模拟电荷域/阻变计算阵列</td>
+              <td>电池供电边缘设备、笔记本AI协处理器</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-top:2.2mm;">
+          <div class="card card-accent-us">
+            <h4>工程分水岭：为什么“全数字”与“3D-DRAM”成为云侧主流？</h4>
+            <p class="small">模拟存算虽在单宏上能效极高，但外围ADC/DAC往往吞噬掉50%以上面积与功耗，且温漂导致大模型精度崩塌。<strong>全数字DIMC</strong>彻底消除模数转换，而<strong>3D-DRAM存算</strong>则一举解决SRAM容量太小（难以装下7B–70B权重）的死穴。</p>
+          </div>
+          <div class="card card-accent-kr">
+            <h4>非易失赛道（ReRAM / MRAM）的不可替代护城河</h4>
+            <p class="small">在<strong>汽车ADAS、工业控制、具身机器人本体端侧</strong>，设备需要“断电记忆保持+微秒级瞬时唤醒+抗极端温差/辐射”。STT/SOT-MRAM与ReRAM凭借非易失特性，正在替代传统嵌入式Flash与部分SRAM。</p>
+          </div>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.06 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 03 // 系统级破壁：CXL 3.1内存池化、Mooncake与DeepSeek 3FS</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">03.1</span>软件定义内存墙：以池化与分级存储重构大模型推理基础设施</div>
+        <p style="margin:0 0 2.5mm 0;">在百万Token长上下文与多智能体并发场景下，单台128k上下文请求即可产生数十至上百GB的KV Cache，直接撑爆昂贵的GPU HBM。2026年全球顶尖基础设施团队通过<strong>“Prefill/Decode计算分离 + CXL 3.1跨机架DRAM池化 + 3FS高速SSD持久化”</strong>，实现了算力与记忆容量的彻底解耦。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 244" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="244" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">系统级破壁：Prefill/Decode分离 × CXL 3.1 池化 × Mooncake × DeepSeek 3FS 全链路</text>
+<defs><marker id="kv_us" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/></marker><marker id="kv_cn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#D95D24"/></marker><marker id="kv_kr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/></marker></defs>
+<rect x="16" y="40" width="200" height="68" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="116.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#1D4ED8">Prefill 算力集群 (Compute-Bound)</text>
+<text x="26" y="77" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• 高FLOPS卡专注首字提示词并行计算</text>
+<text x="26" y="93" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• 生成KV Block并计算内容哈希前缀</text>
+<rect x="270" y="40" width="200" height="68" rx="5" fill="#FFF7ED" stroke="#D95D24" stroke-width="1.5"/>
+<text x="370.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#D95D24">Mooncake 调度与传输引擎</text>
+<text x="280" y="77" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• Kimi/vLLM V1/SGLang 原生集成</text>
+<text x="280" y="93" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• RDMA零拷贝传输 + 全局前缀去重</text>
+<rect x="524" y="40" width="200" height="68" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+<text x="624.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#0F766E">Decode 算力集群 (Memory-Bound)</text>
+<text x="534" y="77" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• 高带宽HBM/PIM卡专注自回归生成</text>
+<text x="534" y="93" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#1E293B">• 按需拉取KV Cache，彻底消除算力争抢</text>
+<line x1="216" y1="74" x2="268" y2="74" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#kv_us)"/>
+<line x1="470" y1="74" x2="522" y2="74" stroke="#D95D24" stroke-width="1.8" marker-end="url(#kv_cn)"/>
+<rect x="16" y="132" width="346" height="82" rx="5" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.4"/>
+<text x="28" y="150" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#0284C7">温层：CXL 3.0 / 3.1 跨主机内存池化交换网</text>
+<text x="28" y="166" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" fill="#1E293B">• 多头设备(MHD) + 机架级Switch Fabric，170–300ns极低延迟</text>
+<text x="28" y="181" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" fill="#1E293B">• 承接溢出HBM的活跃多轮对话KV Cache，替代昂贵GPU显存扩容</text>
+<text x="28" y="196" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.3" font-weight="700" fill="#0B132B">代表生态：Astera Labs Scorpio / Samsung CMM-D / 澜起科技</text>
+<rect x="378" y="132" width="346" height="82" rx="5" fill="#0B132B"/>
+<text x="390" y="150" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.8" font-weight="700" fill="#38BDF8">冷层：DeepSeek 3FS (Fire-Flyer File System)</text>
+<text x="390" y="166" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" fill="#E2E8F0">• USRBIO 用户态环形I/O旁路内核FUSE，榨干NVMe SSD集群极限带宽</text>
+<text x="390" y="181" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.6" fill="#E2E8F0">• 持久化PB级历史KV前缀与长程Agent状态，结合LMCache大幅压低TTFT</text>
+<text x="390" y="196" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.3" font-weight="700" fill="#FDBA74">实证效果：代码/多轮Agent场景 KV缓存命中率飙升 + 首字延迟锐减</text>
+<line x1="340" y1="108" x2="260" y2="130" stroke="#D95D24" stroke-width="1.5" marker-end="url(#kv_cn)"/>
+<line x1="400" y1="108" x2="480" y2="130" stroke="#0F766E" stroke-width="1.5" marker-end="url(#kv_kr)"/>
+<text x="16" y="236" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">系统工程本质：用“廉价DRAM池(CXL) + 极致并发NVMe(3FS) + 分离调度(Mooncake)”破解单卡HBM容量与成本锁死。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:19%;">核心系统组件</th>
+              <th style="width:17%;">所在存储/网络层</th>
+              <th style="width:32%;">关键机制与性能突破</th>
+              <th style="width:32%;">主流开源/商业生态集成</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>CXL 3.0 / 3.1 Fabric</strong></td>
+              <td>机架级DRAM温层<br>(170–300 ns)</td>
+              <td>引入Switch交换织网、多头设备(MHD)与点对点路由，允许多个计算节点共享统一内存池</td>
+              <td>Astera Labs Scorpio交换芯片、Samsung CMM-D、Micron CZ120、澜起科技</td>
+            </tr>
+            <tr>
+              <td><strong>Mooncake 架构</strong></td>
+              <td>全局KV调度与<br>RDMA传输层</td>
+              <td>将计算密集型Prefill与访存密集型Decode解耦；基于内容哈希实现跨节点全局前缀去重</td>
+              <td>Kimi生产底座开源；原生接入 vLLM V1 (<span class="mono">MooncakeStoreConnector</span>)、SGLang、LMDeploy</td>
+            </tr>
+            <tr>
+              <td><strong>DeepSeek 3FS</strong></td>
+              <td>分布式NVMe冷层<br>(PB级持久化)</td>
+              <td>自研 <strong>USRBIO</strong> 用户态环形I/O引擎绕过传统内核FUSE瓶颈，榨干全闪存集群聚合读写带宽</td>
+              <td>DeepSeek推理/训练底座；配合 LMCache / SGLang HiCache 承接长程Agent历史KV</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-top:2.5mm;">
+          <div class="card card-accent-cn">
+            <h4>工程案例：为什么 Mooncake + 3FS 是中国算力的“非对称杀手锏”？</h4>
+            <p class="small">在单卡显存容量与NVLink互联受限的约束下，Mooncake利用集群中闲置的CPU内存与SSD构建全局KV Cache池，避免海量重复系统提示词与多轮对话历史被重复Prefill；而3FS则让SSD集群具备近似内存的流式吞吐能力，直接将长文本首字延迟（TTFT）压低一个数量级。</p>
+          </div>
+          <div class="card card-accent-us">
+            <h4>高附加值岗位画像：CXL / 推理引擎 / AI存储系统架构师</h4>
+            <p class="small">这类架构师不需要只会调PyTorch，而是必须精通<strong>Linux内核旁路（io_uring/DPDK/USRBIO）、RDMA Verbs零拷贝、PCIe/CXL协议栈、vLLM/SGLang显存分页（PagedAttention）调度</strong>。这是目前北美与国内大厂薪资倒挂最严重、议价权最高的系统岗之一。</p>
+          </div>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.07 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 03 // AI记忆架构范式跃迁：从RAG到Titans与Agent认知记忆</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">03.2</span>认知记忆分层：从“无状态向量拼接”走向“时间感知与测试时记忆”</div>
+        <p style="margin:0 0 2.5mm 0;">早期AI Agent将记忆简单等同于“把对话历史塞进超长Prompt”或“朴素切片RAG”，导致随着时间推移出现严重的信息遗忘、事实冲突与检索噪声。2026年，工业界与学术界全面向人类认知心理学对齐，构建出四层记忆架构与原生神经网络记忆模块。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="240" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">AI认知记忆架构四象限：从“朴素RAG”向“操作系统级虚拟分页 + 测试时记忆”跃迁</text>
+<rect x="16" y="38" width="170" height="122" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="101" y="57" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#1D4ED8">工作记忆 (Working Memory)</text>
+<line x1="26" y1="65" x2="176" y2="65" stroke="#1D4ED8" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="26" y="82" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#0B132B">定位：即时上下文窗口 / 物理RAM</text>
+<text x="26" y="99" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">机制：短时Attention + 核心Memory Block</text>
+<rect x="24" y="114" width="154" height="36" rx="3" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="0.8"/>
+<text x="101" y="129" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" font-weight="700" fill="#64748B">代表架构/框架</text>
+<text x="101" y="143" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#1D4ED8">Letta (MemGPT) 上下文换页</text>
+<rect x="195" y="38" width="170" height="122" rx="5" fill="#FFF7ED" stroke="#D95D24" stroke-width="1.4"/>
+<text x="280" y="57" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#D95D24">情景记忆 (Episodic M_e)</text>
+<line x1="205" y1="65" x2="355" y2="65" stroke="#D95D24" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="205" y="82" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#0B132B">定位：带时间戳的交互与工具日志</text>
+<text x="205" y="99" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">机制：回答“何时发生了什么错误/轨迹”</text>
+<rect x="203" y="114" width="154" height="36" rx="3" fill="#FFFFFF" stroke="#D95D24" stroke-width="0.8"/>
+<text x="280" y="129" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" font-weight="700" fill="#64748B">代表架构/框架</text>
+<text x="280" y="143" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#D95D24">LangGraph Checkpoints / 3FS</text>
+<rect x="374" y="38" width="170" height="122" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.4"/>
+<text x="459" y="57" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#0F766E">语义记忆 (Semantic M_s)</text>
+<line x1="384" y1="65" x2="534" y2="65" stroke="#0F766E" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="384" y="82" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#0B132B">定位：去重实体关系与双时序图谱</text>
+<text x="384" y="99" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">机制：动态追踪事实有效期，防幻觉覆盖</text>
+<rect x="382" y="114" width="154" height="36" rx="3" fill="#FFFFFF" stroke="#0F766E" stroke-width="0.8"/>
+<text x="459" y="129" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" font-weight="700" fill="#64748B">代表架构/框架</text>
+<text x="459" y="143" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#0F766E">Mem0 / Zep (Graphiti时序图谱)</text>
+<rect x="553" y="38" width="170" height="122" rx="5" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+<text x="638" y="57" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.4" font-weight="700" fill="#6D28D9">神经长程记忆 (Neural LTM)</text>
+<line x1="563" y1="65" x2="713" y2="65" stroke="#6D28D9" stroke-width="0.6" stroke-opacity="0.4"/>
+<text x="563" y="82" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#0B132B">定位：测试时参数动态更新 (TTT)</text>
+<text x="563" y="99" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.3" fill="#1E293B">机制：Surprise惊奇度指标过滤与巩固</text>
+<rect x="561" y="114" width="154" height="36" rx="3" fill="#FFFFFF" stroke="#6D28D9" stroke-width="0.8"/>
+<text x="638" y="129" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.1" font-weight="700" fill="#64748B">代表架构/框架</text>
+<text x="638" y="143" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.2" font-weight="700" fill="#6D28D9">Google Titans (2M+上下文)</text>
+<rect x="16" y="174" width="708" height="40" rx="5" fill="#0B132B"/>
+<text x="28" y="191" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.6" font-weight="700" fill="#38BDF8">工程演进闭环：海马体式巩固 (Hippocampal Consolidation)</text>
+<text x="28" y="206" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.7" fill="#E2E8F0">原始情景流 (Episodic) → 异步提炼实体冲突消解 (Mem0/Graphiti) → 高惊奇度样本微调神经记忆权重 (Titans) → 零延迟语义召回</text>
+<text x="16" y="232" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">商业化价值：无状态Chatbot已成红海；具备跨月级“程序记忆+时序语义图谱”的企业级Agent系统客单价提升3–5倍。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:19%;">代表框架 / 模型</th>
+              <th style="width:20%;">核心记忆范式</th>
+              <th style="width:27%;">事实冲突与时间演化处理</th>
+              <th style="width:34%;">核心适用场景与产业落地价值</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Mem0</strong></td>
+              <td>事实抽取 + 多向量索引</td>
+              <td>自动解析交互流提取用户画像与偏好，遇矛盾时原地更新属性</td>
+              <td>个性化AI助手、高并发客服、低延迟跨会话用户偏好记忆</td>
+            </tr>
+            <tr>
+              <td><strong>Letta (原MemGPT)</strong></td>
+              <td>OS级虚拟上下文分页</td>
+              <td>将Context视作RAM、外部库视作Disk，Agent自主调用工具改写Core Block</td>
+              <td>长周期自主运行Agent、需要自我演进人设与工作流的数字员工</td>
+            </tr>
+            <tr>
+              <td><strong>Zep (Graphiti引擎)</strong></td>
+              <td>双时序知识图谱</td>
+              <td>为每条边赋予有效时间区间与版本，精确区分“过去成立”与“当前成立”</td>
+              <td>企业ERP/CRM决策代理、医疗/金融合规审计（严禁幻觉覆盖历史）</td>
+            </tr>
+            <tr>
+              <td><strong>Google Titans</strong></td>
+              <td>神经长程记忆 (TTT)</td>
+              <td>推理时计算 <strong>Surprise（惊奇度）</strong>梯度，动态将关键信息写入神经网络权重</td>
+              <td>原生支持 2M+ Token 超长上下文处理，突破Transformer二次方复杂度</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-top:2.5mm;">
+          <div class="card card-accent-us">
+            <h4>Google Titans 与海马体机制的工程启示</h4>
+            <p class="small">Transformer虽精确但呈二次方复杂度，Mamba等线性SSM压缩状态又易丢失细节。Titans用“短时Attention + 神经长程记忆模块”实现了双剑合璧：日常琐碎信息直接衰减遗忘，唯有高Surprise值的关键事件才触发测试时参数巩固，为端侧与云端统一记忆模型指明方向。</p>
+          </div>
+          <div class="card card-accent-kr">
+            <h4>硬件与认知层的终极交汇：记忆即算力</h4>
+            <p class="small">当Agent的记忆不再只是外部数据库查询，而是结合了<strong>Graphiti多跳图遍历 + Titans测试时权重微调 + 3FS KV前缀流式加载</strong>，底层硬件必须同时具备高随机图访问带宽（CXL）与原位权重更新能力（CIM/MRAM），软硬协同成为终极壁垒。</p>
+          </div>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.08 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 04 // 全球AI存储与存算架构人才薪酬三层穿透对比</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">04.1</span>中美韩三大高壁垒赛道薪酬全景与结构拆解（2026基准）</div>
+        <p style="margin:0 0 2mm 0;">对比只聚焦高壁垒核心研发岗（剔除浅层应用开发），按美元名义总包（1 USD ≈ 7.2 CNY ≈ 1,400 KRW）对齐三个职级。2026年全球头部厂商对HBM架构、存算芯片与KV系统人才的争夺已进入白热化。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 248" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="248" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">2026 中美韩存算一体与AI记忆架构三大赛道总包薪资中位数（万美元/年，Nominal USD）</text>
+<rect x="470" y="12" width="10" height="10" rx="2" fill="#1D4ED8"/>
+<text x="484" y="20" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">美国 (含RSU)</text>
+<rect x="560" y="12" width="10" height="10" rx="2" fill="#D95D24"/>
+<text x="574" y="20" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">中国 (含稀缺溢价)</text>
+<rect x="650" y="12" width="10" height="10" rx="2" fill="#0F766E"/>
+<text x="664" y="20" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">韩国 (含OP分红池)</text>
+<rect x="16" y="36" width="224" height="174" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="128.0" y="52" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#0B132B">赛道1: CIM/HBM芯片与工艺架构</text>
+<line x1="32" y1="154.9" x2="230" y2="154.9" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="29" y="157.9" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">15</text>
+<line x1="32" y1="123.9" x2="230" y2="123.9" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="29" y="126.9" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">30</text>
+<line x1="32" y1="92.8" x2="230" y2="92.8" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="29" y="95.8" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">45</text>
+<rect x="42" y="144.6" width="12" height="41.4" rx="1.5" fill="#1D4ED8"/>
+<text x="48" y="141.6" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">20</text>
+<rect x="57" y="171.9" width="12" height="14.1" rx="1.5" fill="#D95D24"/>
+<text x="63" y="168.9" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">7</text>
+<rect x="72" y="172.5" width="12" height="13.5" rx="1.5" fill="#0F766E"/>
+<text x="78" y="169.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">6</text>
+<text x="62" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">应届</text>
+<rect x="106" y="117.6" width="12" height="68.4" rx="1.5" fill="#1D4ED8"/>
+<text x="112" y="114.6" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">33</text>
+<rect x="121" y="157.0" width="12" height="29.0" rx="1.5" fill="#D95D24"/>
+<text x="127" y="154.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">14</text>
+<rect x="136" y="162.2" width="12" height="23.8" rx="1.5" fill="#0F766E"/>
+<text x="142" y="159.2" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">12</text>
+<text x="126" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">3-5年</text>
+<rect x="170" y="78.3" width="12" height="107.7" rx="1.5" fill="#1D4ED8"/>
+<text x="176" y="75.3" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">52</text>
+<rect x="185" y="128.0" width="12" height="58.0" rx="1.5" fill="#D95D24"/>
+<text x="191" y="125.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">28</text>
+<rect x="200" y="140.4" width="12" height="45.6" rx="1.5" fill="#0F766E"/>
+<text x="206" y="137.4" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">22</text>
+<text x="190" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">资深/Lead</text>
+<rect x="258" y="36" width="224" height="174" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="370.0" y="52" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#0B132B">赛道2: CXL/KV缓存与分布式系统</text>
+<line x1="274" y1="154.9" x2="472" y2="154.9" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="271" y="157.9" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">15</text>
+<line x1="274" y1="123.9" x2="472" y2="123.9" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="271" y="126.9" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">30</text>
+<line x1="274" y1="92.8" x2="472" y2="92.8" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="271" y="95.8" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">45</text>
+<rect x="284" y="146.6" width="12" height="39.4" rx="1.5" fill="#1D4ED8"/>
+<text x="290" y="143.6" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">19</text>
+<rect x="299" y="172.5" width="12" height="13.5" rx="1.5" fill="#D95D24"/>
+<text x="305" y="169.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">6</text>
+<rect x="314" y="173.6" width="12" height="12.4" rx="1.5" fill="#0F766E"/>
+<text x="320" y="170.6" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">6</text>
+<text x="304" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">应届</text>
+<rect x="348" y="121.8" width="12" height="64.2" rx="1.5" fill="#1D4ED8"/>
+<text x="354" y="118.8" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">31</text>
+<rect x="363" y="158.0" width="12" height="28.0" rx="1.5" fill="#D95D24"/>
+<text x="369" y="155.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">14</text>
+<rect x="378" y="164.9" width="12" height="21.1" rx="1.5" fill="#0F766E"/>
+<text x="384" y="161.9" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">10</text>
+<text x="368" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">3-5年</text>
+<rect x="412" y="82.4" width="12" height="103.6" rx="1.5" fill="#1D4ED8"/>
+<text x="418" y="79.4" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">50</text>
+<rect x="427" y="130.1" width="12" height="55.9" rx="1.5" fill="#D95D24"/>
+<text x="433" y="127.1" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">27</text>
+<rect x="442" y="147.7" width="12" height="38.3" rx="1.5" fill="#0F766E"/>
+<text x="448" y="144.7" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">18</text>
+<text x="432" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">资深/Lead</text>
+<rect x="500" y="36" width="224" height="174" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="612.0" y="52" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8.2" font-weight="700" fill="#0B132B">赛道3: Agent记忆引擎与长上下文</text>
+<line x1="516" y1="154.9" x2="714" y2="154.9" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="513" y="157.9" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">15</text>
+<line x1="516" y1="123.9" x2="714" y2="123.9" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="513" y="126.9" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">30</text>
+<line x1="516" y1="92.8" x2="714" y2="92.8" stroke="#E2E8F0" stroke-width="0.8" stroke-dasharray="2,2"/>
+<text x="513" y="95.8" text-anchor="end" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.8" fill="#64748B">45</text>
+<rect x="526" y="147.7" width="12" height="38.3" rx="1.5" fill="#1D4ED8"/>
+<text x="532" y="144.7" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">18</text>
+<rect x="541" y="173.2" width="12" height="12.8" rx="1.5" fill="#D95D24"/>
+<text x="547" y="170.2" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">6</text>
+<rect x="556" y="174.0" width="12" height="12.0" rx="1.5" fill="#0F766E"/>
+<text x="562" y="171.0" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">6</text>
+<text x="546" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">应届</text>
+<rect x="590" y="123.9" width="12" height="62.1" rx="1.5" fill="#1D4ED8"/>
+<text x="596" y="120.9" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">30</text>
+<rect x="605" y="159.5" width="12" height="26.5" rx="1.5" fill="#D95D24"/>
+<text x="611" y="156.5" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">13</text>
+<rect x="620" y="166.3" width="12" height="19.7" rx="1.5" fill="#0F766E"/>
+<text x="626" y="163.3" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">10</text>
+<text x="610" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">3-5年</text>
+<rect x="654" y="86.6" width="12" height="99.4" rx="1.5" fill="#1D4ED8"/>
+<text x="660" y="83.6" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#1D4ED8">48</text>
+<rect x="669" y="133.2" width="12" height="52.8" rx="1.5" fill="#D95D24"/>
+<text x="675" y="130.2" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#D95D24">26</text>
+<rect x="684" y="150.8" width="12" height="35.2" rx="1.5" fill="#0F766E"/>
+<text x="690" y="147.8" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="6.4" font-weight="700" fill="#0F766E">17</text>
+<text x="674" y="199" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.4" font-weight="700" fill="#1E293B">资深/Lead</text>
+<text x="16" y="240" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">注：中国资深HBM/存算架构师（华为/长鑫/独角兽）受国产替代“2–3×挖角乘数”拉动；韩国SK海力士10%营业利润分红池使核心岗峰值可达$40–50万。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:13%;">国家/地区</th>
+              <th style="width:24%;">典型雇主锚点</th>
+              <th style="width:27%;">薪酬结构与特殊激励机制</th>
+              <th style="width:36%;">税后购买力 (PPP) 与 2026 人才市场特征</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge b-us">US</span> <strong>美国</strong></td>
+              <td>NVIDIA / Google / Broadcom / d-Matrix / SK Hynix US</td>
+              <td>Base $16.5–26万 + 高比例RSU股权（资深总包普遍 <strong>$35万–$52万+</strong>）</td>
+              <td>名义总包全球绝对天花板；硅谷高税高房价，但股权增值弹性极大，适合积累原始资本</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-cn">CN</span> <strong>中国</strong></td>
+              <td>华为 / 长鑫(CXMT) / 后摩 / 亿铸 / DeepSeek / 月之暗面</td>
+              <td>高底薪 + 稀缺人才签字费/安家费 + 期权；资深海外挖角触发 <strong>2–3×乘数</strong></td>
+              <td>名义约为硅谷35%–54%，但<strong>税后PPP购买力可达硅谷70%+</strong>；核心系统与芯片岗极度稀缺</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-kr">KR</span> <strong>韩国</strong></td>
+              <td>SK海力士 / 三星电子 (DS/Foundry) / Naver</td>
+              <td>常规Base较低($6–8万) + <strong>无上限营业利润分红池(SK海力士10% OP池)</strong></td>
+              <td>2026 HBM超级周期下核心内存设计岗峰值总包突破 <strong>$40万–$50万</strong>；生活成本显著低于硅谷</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-top:2.2mm;">
+          <div class="card card-accent-us">
+            <h4>第一层穿透：为什么“懂系统的芯片人”与“懂芯片的系统人”最贵？</h4>
+            <p class="small">在NVIDIA、d-Matrix或华为2012实验室，单纯会画电路版图或单纯会写Python推理脚本的工程师都有明确天花板；而能把<strong>PyTorch算子下推到CIM阵列或CXL内存池</strong>的跨界架构师，往往在3–5年经验即可拿齐资深Staff级包裹。</p>
+          </div>
+          <div class="card card-accent-kr">
+            <h4>第二层穿透：韩国“利润分红池”的周期套利机会</h4>
+            <p class="small">韩国存储巨头虽在基础月薪上不占优势，但SK海力士将营业利润的10%纳入PS分红池且取消上限，三星亦重启高额OPI与留才股票激励。在HBM4/4E紧缺周期（2026–2028），进入韩系头部实验室或研发中心具备极高财务回报。</p>
+          </div>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.09 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 04 // 全球十大存算一体与AI记忆实验室热力图与留学选校</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">04.2</span>全球十大顶尖实验室五维热力评估与升学套磁策略</div>
+        <p style="margin:0 0 2mm 0;">存算一体与AI记忆架构属于典型的<strong>“重流片、重集群、重产学研闭环”</strong>方向。选校绝不能只看综合排名，而必须精准锚定拥有TSMC/Samsung先进工艺流片通道（MPW）或百卡级开源推理集群的课题组。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 268" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="268" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">全球十大存算一体与AI记忆架构顶尖实验室五维评估热力图（0–10分）</text>
+<text x="295.0" y="40" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">数字/模拟CIM电路</text>
+<text x="389.0" y="40" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">HBM/3D器件封装</text>
+<text x="483.0" y="40" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">CXL/分布式KV</text>
+<text x="577.0" y="40" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">认知记忆/长文本</text>
+<text x="671.0" y="40" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">流片/产业转化</text>
+<rect x="16" y="51" width="22" height="14" rx="2" fill="#1D4ED8"/>
+<text x="27" y="61" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="61" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">Stanford (Horowitz/Rain/SAIL)</text>
+<rect x="251" y="50" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="295.0" y="61" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="345" y="50" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="389.0" y="61" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.2</text>
+<rect x="439" y="50" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="483.0" y="61" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="533" y="50" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="577.0" y="61" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="627" y="50" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="671.0" y="61" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="16" y="71" width="22" height="14" rx="2" fill="#1D4ED8"/>
+<text x="27" y="81" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="81" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">MIT CSAIL (Sze/Han/Eyeriss)</text>
+<rect x="251" y="70" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="295.0" y="81" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="345" y="70" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="81" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">9.0</text>
+<rect x="439" y="70" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="81" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="533" y="70" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="577.0" y="81" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="627" y="70" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="81" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="16" y="91" width="22" height="14" rx="2" fill="#1D4ED8"/>
+<text x="27" y="101" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="101" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">UC Berkeley (SkyLab/vLLM/BAIR)</text>
+<rect x="251" y="90" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="295.0" y="101" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">8.8</text>
+<rect x="345" y="90" width="88" height="16" rx="3" fill="#F1F5F9"/>
+<text x="389.0" y="101" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#334155">8.6</text>
+<rect x="439" y="90" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="483.0" y="101" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">10.0</text>
+<rect x="533" y="90" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="577.0" y="101" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="627" y="90" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="671.0" y="101" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="16" y="111" width="22" height="14" rx="2" fill="#1D4ED8"/>
+<text x="27" y="121" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="121" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">Princeton (Verma/EnCharge系)</text>
+<rect x="251" y="110" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="295.0" y="121" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.9</text>
+<rect x="345" y="110" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="121" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">8.8</text>
+<rect x="439" y="110" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="483.0" y="121" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">8.7</text>
+<rect x="533" y="110" width="88" height="16" rx="3" fill="#F1F5F9"/>
+<text x="577.0" y="121" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#334155">8.6</text>
+<rect x="627" y="110" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="671.0" y="121" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="16" y="131" width="22" height="14" rx="2" fill="#1D4ED8"/>
+<text x="27" y="141" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="141" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">Georgia Tech (Yu Shimeng CIM)</text>
+<rect x="251" y="130" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="295.0" y="141" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="345" y="130" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="389.0" y="141" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="439" y="130" width="88" height="16" rx="3" fill="#F1F5F9"/>
+<text x="483.0" y="141" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#334155">8.5</text>
+<rect x="533" y="130" width="88" height="16" rx="3" fill="#F1F5F9"/>
+<text x="577.0" y="141" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#334155">8.2</text>
+<rect x="627" y="130" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="141" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.2</text>
+<rect x="16" y="151" width="22" height="14" rx="2" fill="#1D4ED8"/>
+<text x="27" y="161" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">US</text>
+<text x="44" y="161" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">CMU (Mutlu PIM/Ramulator)</text>
+<rect x="251" y="150" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="161" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="345" y="150" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="389.0" y="161" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.5</text>
+<rect x="439" y="150" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="483.0" y="161" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.8</text>
+<rect x="533" y="150" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="577.0" y="161" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">8.8</text>
+<rect x="627" y="150" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="161" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="16" y="171" width="22" height="14" rx="2" fill="#6D28D9"/>
+<text x="27" y="181" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">CH</text>
+<text x="44" y="181" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">ETH Zürich (Benini PULP/D-IMC)</text>
+<rect x="251" y="170" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="295.0" y="181" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="345" y="170" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="181" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">8.9</text>
+<rect x="439" y="170" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="181" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.2</text>
+<rect x="533" y="170" width="88" height="16" rx="3" fill="#F1F5F9"/>
+<text x="577.0" y="181" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#334155">8.5</text>
+<rect x="627" y="170" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="181" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.4</text>
+<rect x="16" y="191" width="22" height="14" rx="2" fill="#0F766E"/>
+<text x="27" y="201" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">KR</text>
+<text x="44" y="201" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">KAIST (Joungho Kim HBM-PIM)</text>
+<rect x="251" y="190" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="201" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.2</text>
+<rect x="345" y="190" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="389.0" y="201" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">10.0</text>
+<rect x="439" y="190" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="483.0" y="201" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">8.9</text>
+<rect x="533" y="190" width="88" height="16" rx="3" fill="#F1F5F9"/>
+<text x="577.0" y="201" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#334155">8.3</text>
+<rect x="627" y="190" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="671.0" y="201" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.9</text>
+<rect x="16" y="211" width="22" height="14" rx="2" fill="#0F766E"/>
+<text x="27" y="221" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">KR</text>
+<text x="44" y="221" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">SNU 首尔大 (HBM/CXL架构)</text>
+<rect x="251" y="210" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="295.0" y="221" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">9.0</text>
+<rect x="345" y="210" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="389.0" y="221" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.7</text>
+<rect x="439" y="210" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="483.0" y="221" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">9.1</text>
+<rect x="533" y="210" width="88" height="16" rx="3" fill="#F1F5F9"/>
+<text x="577.0" y="221" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#334155">8.4</text>
+<rect x="627" y="210" width="88" height="16" rx="3" fill="#0B132B"/>
+<text x="671.0" y="221" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.6</text>
+<rect x="16" y="231" width="22" height="14" rx="2" fill="#D95D24"/>
+<text x="27" y="241" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7" font-weight="700" fill="#FFFFFF">CN</text>
+<text x="44" y="241" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#1E293B">清华/南科大 (AIM+EEE+SME协同)</text>
+<rect x="251" y="230" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="295.0" y="241" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.3</text>
+<rect x="345" y="230" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="389.0" y="241" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">9.1</text>
+<rect x="439" y="230" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="483.0" y="241" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.2</text>
+<rect x="533" y="230" width="88" height="16" rx="3" fill="#DBEAFE"/>
+<text x="577.0" y="241" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#1E3A8A">9.0</text>
+<rect x="627" y="230" width="88" height="16" rx="3" fill="#1D4ED8"/>
+<text x="671.0" y="241" text-anchor="middle" font-family="'Noto Sans Mono CJK SC', 'Consolas', 'Microsoft YaHei', monospace" font-size="7.8" font-weight="700" fill="#FFFFFF">9.5</text>
+<text x="16" y="260" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">选校提示：美系偏重“编译器/vLLM/模拟混合CIM流片”，韩系KAIST/SNU拥有全球独一无二的HBM4/CXL晶圆厂联合流片与全额奖学金通道。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.2mm;">
+          <thead>
+            <tr>
+              <th style="width:18%;">区域与项目梯队</th>
+              <th style="width:28%;">核心靶向课题组 / 研究中心</th>
+              <th style="width:26%;">代表成果与产业直通车</th>
+              <th style="width:28%;">南科大AIM学子申请/套磁切入点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge b-us">US</span> <strong>电路与CIM双子星</strong></td>
+              <td>Stanford (Horowitz/Rain) · MIT (Sze/Han) · Princeton (Verma)</td>
+              <td>Eyeriss、EnCharge AI、Rain AI；ISSCC论文收割机</td>
+              <td>英文顶会(ISSCC/VLSI/DAC)一作或参与过28nm以上实际流片测试</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-us">US</span> <strong>系统与PIM大本营</strong></td>
+              <td>UC Berkeley SkyLab · CMU SAFARI (Mutlu) · Gatech (Yu)</td>
+              <td>vLLM、Ramulator2、NeuroSim；全美CXL/KV系统核心输出地</td>
+              <td>向vLLM/SGLang/Ramulator2提交高质量PR，展示硬核C++/CUDA功底</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-kr">KR</span> <strong>HBM4与封装圣地</strong></td>
+              <td>KAIST (Joungho Kim TERA Lab) · SNU (电气/计算机)</td>
+              <td>SK海力士/三星官方联合实验室，直接参与HBM4/CXL物理原型</td>
+              <td>全额奖学金+大厂定向资助(EPSS)；英语授课且与中国时差1小时，性价比极高</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-cn">CN</span> <strong>国内协同生态</strong></td>
+              <td>清华微电子/集成电路学院 · 南科大 AIM+EEE+SME</td>
+              <td>国际固态电路顶会主力；大湾区芯片企业联合培养</td>
+              <td>大二提前进组拿流片/系统工程经验，进可冲美韩Top10 PhD，退可保研清北/直通大厂</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="card card-accent-navy" style="margin-top:2.2mm;">
+          <h4>套磁黄金法则：用“可验证的工程Artifact”取代空洞的GPA陈述</h4>
+          <p class="small">美国与韩国顶尖PI每年收到数百封高GPA申请信。能让你在3秒内脱颖而出的只有三样硬通货：<strong>① GitHub上获Star的KV Cache/CXL调度开源实现或Ramulator2扩展模块；② 实际完成RTL→GDSII或FPGA原型的CIM加速器代码库；③ 在NeurIPS/ICLR/ISCA/MICRO发表或处于Under Review的扎实的实验论文。</strong></p>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.10 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 05 // 存算一体全栈工程师能力树与核心技术栈拆解</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">05.1</span>四层全栈技术地图：构建不可替代的“硬件—系统—认知”护城河</div>
+        <p style="margin:0 0 2.5mm 0;">本科阶段切忌在四个层级上平均用力导致流于表面。最科学的策略是：<strong>以“第2层系统与编译器”为中轴主干，向上打通“第3层认知记忆”，或向下扎穿“第1层数字CIM/RTL设计”</strong>，形成“T型+跨界”的稀缺能力结构。</p>
+
+        <div class="grid-2" style="margin-bottom:2.5mm;">
+          <div class="card card-accent-us">
+            <h4>Layer 0 &amp; 1：器件物理、CIM电路与体系结构模拟</h4>
+            <ul class="clean small">
+              <li><strong>数字前端与仿真：</strong>SystemVerilog / Chisel 硬件描述语言、Verilator 周期精确仿真、Synopsys VCS / Design Compiler 综合流程。</li>
+              <li><strong>存储与存算建模：</strong>精通 <strong>Ramulator 2.0</strong> (DRAM/HBM/CXL周期级仿真)、<strong>NeuroSim / Timeloop / Accelergy</strong>（CIM能效与面积PPA评估）。</li>
+              <li><strong>前沿物理概念：</strong>理解6T/8T SRAM读写干扰、TSV热阻、混合键合互连、ReRAM电导漂移与ADC量化误差建模。</li>
+            </ul>
+          </div>
+          <div class="card card-accent-cn">
+            <h4>Layer 2：高速互联、AI编译器与推理存储引擎（核心中轴）</h4>
+            <ul class="clean small">
+              <li><strong>底层高性能编程：</strong>C++20 / Rust、CUDA / Triton 算子开发（手写 FlashAttention / PagedAttention / 量化反量化Kernel）。</li>
+              <li><strong>分布式与I/O栈：</strong>Linux <strong>io_uring / RDMA Verbs</strong>、SPDK/USRBIO用户态存储旁路，彻底理解零拷贝数据传输路径。</li>
+              <li><strong>推理引擎源码级掌控：</strong>拆解 <strong>vLLM V1、SGLang、Mooncake、LMCache</strong> 源码，掌握Prefill/Decode分离调度与KV前缀树管理。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:2.5mm;">
+          <div class="card card-accent-kr">
+            <h4>Layer 3：认知记忆算法与测试时计算（大脑层）</h4>
+            <ul class="clean small">
+              <li><strong>工程框架实操：</strong>Mem0、Letta (MemGPT)、Zep (Graphiti双时序知识图谱) 的多租户部署与检索延迟优化。</li>
+              <li><strong>前沿神经架构：</strong>复现 <strong>Mamba-2 / RWKV / Google Titans</strong> 的线性注意力与测试时记忆更新（TTT）梯度计算。</li>
+              <li><strong>量化评测基准：</strong>熟练使用 LoCoMo、LongMemEval、Needle-in-a-Haystack 对长程记忆幻觉率与召回率做严谨消融实验。</li>
+            </ul>
+          </div>
+          <div class="card" style="border-top:3px solid #6D28D9;">
+            <h4>数学与计算机科学基石（大二必修硬核底盘）</h4>
+            <ul class="clean small">
+              <li><strong>控制与系统数学：</strong>线性代数（SVD/低秩分解与KV压缩）、矩阵微积分、概率图模型与随机过程。</li>
+              <li><strong>CS核心四大件：</strong>《深入理解计算机系统》(CSAPP)、《计算机体系结构：量化研究方法》、操作系统虚拟内存与并发、分布式一致性协议。</li>
+              <li><strong>自动化独特视角：</strong>将 <strong>PID反馈控制与状态估计</strong> 迁移至动态KV预算分配与芯片热/功耗闭环管理（DVFS）。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sec-title"><span class="sec-num">05.2</span>精选高ROI开源学习与实战靶场清单</div>
+        <table class="compact">
+          <thead>
+            <tr>
+              <th style="width:22%;">开源项目 / 课程靶场</th>
+              <th style="width:16%;">所属层级</th>
+              <th style="width:32%;">核心训练目标</th>
+              <th style="width:30%;">可交付产出 (Portfolio Artifact)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>MIT 6.5930 / Stanford CS217</strong></td>
+              <td>CIM/硬件加速</td>
+              <td>掌握脉动阵列、数据流映射(Dataflow)与CIM架构PPA权衡</td>
+              <td>基于Timeloop的大模型注意力CIM映射优化报告</td>
+            </tr>
+            <tr>
+              <td><strong>CMU SAFARI Ramulator 2</strong></td>
+              <td>HBM/PIM仿真</td>
+              <td>理解DRAM Bank时序、HBM-PIM指令扩展与CXL内存延迟模型</td>
+              <td>扩展支持自定义KV卸载策略的HBM4-CXL混合仿真器</td>
+            </tr>
+            <tr>
+              <td><strong>Mooncake &amp; LMCache</strong></td>
+              <td>KV池化系统</td>
+              <td>掌握Prefill/Decode解耦、RDMA传输与跨节点前缀缓存命中率</td>
+              <td>本地双卡/模拟集群下的TTFT与吞吐量压测Benchmark</td>
+            </tr>
+            <tr>
+              <td><strong>Graphiti + Titans 复现</strong></td>
+              <td>认知记忆层</td>
+              <td>打通双时序图谱冲突消解与测试时惊奇度记忆更新机制</td>
+              <td>具备跨会话防幻觉记忆的垂直领域Agent开源原型</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.11 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 05 // 南科大自动化(AIM)“软硬协同+存算破局”非对称杠杆</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">05.3</span>南科大自动化与智能制造学院（AIM）的四大独家非对称杠杆</div>
+        <p style="margin:0 0 2.5mm 0;">相比纯计算机学院学生缺乏硬件与物理系统直觉、纯微电子学生缺乏分布式软件与大模型视野，南科大AIM“控制+系统+硬件+算法”的交叉基因，配合深圳南山硬科技走廊，天然构成了切入存算一体与AI记忆赛道的黄金跳板。</p>
+
+        <div class="grid-2" style="margin-bottom:2.5mm;">
+          <div class="card card-accent-us">
+            <h4>杠杆 1：全校跨院系自由选课，锻造“AIM+EEE+CSE”铁三角</h4>
+            <p class="small">充分利用南科大灵活的培养方案与导师制，在保留AIM控制理论与嵌入式系统优势的同时，大二起主动跨修<strong>电子与电气工程系(EEE)</strong>的《数字集成电路设计》《超大规模集成电路(VLSI)》以及<strong>计算机系(CSE)</strong>的《操作系统》《计算机体系结构》，用一张硬核交叉成绩单碾压单一背景竞争者。</p>
+          </div>
+          <div class="card card-accent-cn">
+            <h4>杠杆 2：依托书院与学术导师制，提前18个月进驻前沿实验室</h4>
+            <p class="small">大二春季即可跨院系联系<strong>AIM、EEE及深港微电子学院(SME)</strong>在存内计算、先进封装或边缘AI系统方向有流片/顶会产出的课题组。不打杂、不盲从，主动认领“硬件仿真建模（Ramulator/Gem5）”或“推理系统端到端评测”等模块，在大三前攒出首个可写入简历的科研模块。</p>
+          </div>
+          <div class="card card-accent-kr">
+            <h4>杠杆 3：收割深圳“15公里硬科技与芯片走廊”区位红利</h4>
+            <p class="small">南科大校园方圆15公里内集聚了<strong>华为2012实验室、鹏城实验室、腾讯AI Infra、以及后摩智能/亿铸科技等头部存算独角兽的研发分支</strong>。大三学期中即可争取Part-time或暑期硬核系统/芯片验证实习，用真实产线级Benchmark经验拉开与内地纯刷题本科生的代差。</p>
+          </div>
+          <div class="card" style="border-top:3px solid #6D28D9;">
+            <h4>杠杆 4：全英文教材与授课体系直通美/韩顶尖研究组</h4>
+            <p class="small">南科大原汁原味的英文教材与双语科研环境，使你能够无痛啃下《Computer Architecture: A Quantitative Approach》与ISSCC/ISCA顶会原文，并直接用流利学术英语套磁<strong>Stanford/CMU/Berkeley/KAIST/SNU</strong>教授，零过渡衔接海外暑研与全奖PhD。</p>
+          </div>
+        </div>
+
+        <div class="sec-title"><span class="sec-num">05.4</span>南科大本科生切入存算与记忆赛道的“避坑指南”</div>
+        <table class="compact">
+          <thead>
+            <tr>
+              <th style="width:24%;">常见误区（低ROI陷阱）</th>
+              <th style="width:34%;">底层原因剖析</th>
+              <th style="width:42%;">AIM高杠杆破局替代方案</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>只用LangChain拼装套壳RAG</td>
+              <td>无技术壁垒，大模型原生上下文与记忆能力演进会瞬间淘汰浅层应用</td>
+              <td>深入研究 <strong>Graphiti双时序图谱 + Titans测试时记忆</strong>，或魔改vLLM/Mooncake缓存调度</td>
+            </tr>
+            <tr>
+              <td>盲目追求从零手搓模拟电路</td>
+              <td>本科生缺乏先进工艺PDK与流片经费，纯模拟调参周期过长且难出成果</td>
+              <td>主攻 <strong>数字SRAM-CIM RTL设计、FPGA原型验证</strong> 或 <strong>体系结构级周期精确仿真</strong></td>
+            </tr>
+            <tr>
+              <td>仅限刷高GPA不写工程代码</td>
+              <td>芯片与AI Infra顶尖实验室与企业极度看重工程落地与Debug能力</td>
+              <td>坚持GitHub周更：Verilog/CUDA算子/C++20系统项目，确保简历每个Bullet都有Repo支撑</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.12 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 05 // 30个月（大二至大四）存算一体与AI记忆实战作战路线图</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">05.5</span>学期级时间轴：从零基础小白到顶会/大厂收割者的30个月路径</div>
+        <p style="margin:0 0 2mm 0;">将大二下至大四下的30个月划分为四个清晰阶段，确保每个学期都有<strong>可量化的代码/仿真/论文交付物（Deliverables）</strong>，避免陷入“只看不练”的假努力陷阱。</p>
+
+        <div class="chart-wrap">
+          <svg viewBox="0 0 740 236" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="740" height="236" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="16" y="21" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="10.8" font-weight="700" fill="#0B132B">南科大自动化(AIM) 30个月（大二下→大四下）存算一体与AI记忆作战甘特图</text>
+<rect x="176.0" y="46" width="78.0" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="215.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大二下</text>
+<rect x="254.0" y="46" width="78.0" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="293.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大二暑</text>
+<rect x="332.0" y="46" width="78.0" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="371.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大三上</text>
+<rect x="410.0" y="46" width="78.0" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="449.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大三下</text>
+<rect x="488.0" y="46" width="78.0" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="527.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大三暑</text>
+<rect x="566.0" y="46" width="78.0" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="605.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大四上</text>
+<rect x="644.0" y="46" width="78.0" height="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.8"/>
+<text x="683.0" y="58" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.8" font-weight="700" fill="#0B132B">大四下</text>
+<rect x="16" y="70" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="90" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#1D4ED8">硬件与CIM电路线</text>
+<rect x="178.0" y="76" width="113.0" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.16" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="234.5" y="90" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">跨修数字IC/Verilog与计组</text>
+<rect x="295.0" y="76" width="152.0" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.16" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="371.0" y="90" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">Ramulator2建模 + 28nm SRAM-CIM仿真</text>
+<rect x="451.0" y="76" width="152.0" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.16" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="527.0" y="90" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">参与EEE/SME流片或FPGA原型验证</text>
+<rect x="607.0" y="76" width="113.0" height="22" rx="3" fill="#1D4ED8" fill-opacity="0.16" stroke="#1D4ED8" stroke-width="1.1"/>
+<text x="663.5" y="90" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">ISSCC/ISCA论文冲刺</text>
+<rect x="16" y="107" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="127" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#D95D24">系统与KV池化线</text>
+<rect x="193.6" y="113" width="136.4" height="22" rx="3" fill="#D95D24" fill-opacity="0.16" stroke="#D95D24" stroke-width="1.1"/>
+<text x="261.8" y="127" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">C++20/CUDA编程 + FlashAttention复现</text>
+<rect x="334.0" y="113" width="167.6" height="22" rx="3" fill="#D95D24" fill-opacity="0.16" stroke="#D95D24" stroke-width="1.1"/>
+<text x="417.8" y="127" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">vLLM/SGLang + Mooncake源码魔改</text>
+<rect x="505.6" y="113" width="136.4" height="22" rx="3" fill="#D95D24" fill-opacity="0.16" stroke="#D95D24" stroke-width="1.1"/>
+<text x="573.8" y="127" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">CXL/3FS 异构KV卸载基准测试</text>
+<rect x="646.0" y="113" width="74.0" height="22" rx="3" fill="#D95D24" fill-opacity="0.16" stroke="#D95D24" stroke-width="1.1"/>
+<text x="683.0" y="127" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">MLSys/OSDI开源贡献</text>
+<rect x="16" y="144" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="164" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#0F766E">认知记忆算法线</text>
+<rect x="217.0" y="150" width="128.6" height="22" rx="3" fill="#0F766E" fill-opacity="0.16" stroke="#0F766E" stroke-width="1.1"/>
+<text x="281.3" y="164" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">Agent Memory综述 + Mem0复现</text>
+<rect x="349.6" y="150" width="167.6" height="22" rx="3" fill="#0F766E" fill-opacity="0.16" stroke="#0F766E" stroke-width="1.1"/>
+<text x="433.4" y="164" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">Graphiti时序图谱 + Titans测试时记忆</text>
+<rect x="521.2" y="150" width="159.8" height="22" rx="3" fill="#0F766E" fill-opacity="0.16" stroke="#0F766E" stroke-width="1.1"/>
+<text x="601.1" y="164" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">多智能体长程记忆系统落地</text>
+<rect x="16" y="181" width="708" height="34" fill="#FAFAFA" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="24" y="201" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="8" font-weight="700" fill="#6D28D9">实习与深造跃迁</text>
+<rect x="256.0" y="187" width="74.0" height="22" rx="3" fill="#6D28D9" fill-opacity="0.16" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="293.0" y="201" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">进AIM/EEE课题组</text>
+<rect x="396.4" y="187" width="89.6" height="22" rx="3" fill="#6D28D9" fill-opacity="0.16" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="441.2" y="201" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">深圳后摩/亿铸/华为实习</text>
+<rect x="490.0" y="187" width="89.6" height="22" rx="3" fill="#6D28D9" fill-opacity="0.16" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="534.8" y="201" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">US/KAIST暑研套磁</text>
+<rect x="583.6" y="187" width="136.4" height="22" rx="3" fill="#6D28D9" fill-opacity="0.16" stroke="#6D28D9" stroke-width="1.1"/>
+<text x="651.8" y="201" text-anchor="middle" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="6.9" font-weight="700" fill="#0B132B">PhD/MS Offer收割</text>
+<text x="16" y="228" font-family="'Noto Sans CJK SC', 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', 'SimHei', sans-serif" font-size="7.5" fill="#64748B">执行原则：每周五提交可运行Artifact（Verilog仿真波形 / CUDA算子Kernel / KV吞吐Benchmark），拒绝无产出的纯理论阅读。</text>
+</svg>
+        </div>
+
+        <table class="compact" style="margin-top:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:15%;">作战阶段</th>
+              <th style="width:28%;">核心课程与硬核自学任务</th>
+              <th style="width:29%;">科研 / 开源 / 实习动作</th>
+              <th style="width:28%;">阶段强制交付物 (Milestone)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>筑基期</strong><br>大二下–大二暑</td>
+              <td>CSAPP、计组、数字逻辑、C++20/Python；跨修EEE数字IC与CSE操作系统</td>
+              <td>进入AIM/EEE/SME实验室熟悉仿真环境；复现FlashAttention与Mem0基础Demo</td>
+              <td>1个Verilog小型脉动阵列仿真 + 1个GitHub C++/CUDA基础算子库</td>
+            </tr>
+            <tr>
+              <td><strong>攻坚期</strong><br>大三上–大三下</td>
+              <td>体系结构量化方法、CUDA/Triton、CXL/RDMA网络基础；精读ISCA/MLSys名篇</td>
+              <td>基于Ramulator2做HBM-PIM/CXL建模，或在vLLM/SGLang上实现KV分级卸载实验</td>
+              <td>完成1篇顶会二作/一作初稿（ISCA/MICRO/MLSys/DAC）+ 开源PR被合并</td>
+            </tr>
+            <tr>
+              <td><strong>加速期</strong><br>大三暑–大四上</td>
+              <td>Titans测试时记忆、Graphiti时序图谱与分布式存储3FS机制深度剖析</td>
+              <td>赴深圳头部存算/AI Infra企业实习，或赴美/韩(KAIST/SNU)顶尖实验室暑研</td>
+              <td>高含金量强推信(Recommendation Letter) + 顶会论文投稿/录用</td>
+            </tr>
+            <tr>
+              <td><strong>收割期</strong><br>大四上–大四下</td>
+              <td>系统整合毕业设计（如：FPGA存算原型或端云协同KV记忆引擎）</td>
+              <td>美/韩Top10 PhD/MS申请季面试，同步投递头部大厂核心Infra/芯片架构校招SP</td>
+              <td>斩获全奖PhD Offer或一线大厂SP/SSP高薪Offer，实现阶层跃迁</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="card card-accent-cn" style="margin-top:2.2mm;">
+          <h4>核心执行纪律：“周五微交付协议（Friday Micro-Deliverable Protocol）”</h4>
+          <p class="small">无论课业多忙，每周五晚必须产出一个物理可验证的微成果（哪怕只是跑通一个Ramulator2配置、修复一个vLLM内存泄漏Bug、或输出一份2000字论文精读数学推导笔记）。连续坚持30个月 = 120+个硬核工程切片，足以支撑任何顶级面试的深度拷问。</p>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.13 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 06 // 长期主义工程学：硬核底层的“去噪—反馈—流片”内驱系统</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">06.1</span>对抗短视焦虑：用控制论（Cybernetics）驾驭长周期硬核成长</div>
+        <p style="margin:0 0 2.5mm 0;">存算一体与AI基础设施研发具有显著的<strong>“长周期、高延迟反馈”</strong>特征——一次芯片仿真或系统调优往往需要数周才能看到曲线收敛，远不如刷短视频或写个玩具Demo来得即时爽快。南科大自动化人最强的武器，就是把<strong>闭环控制论</strong>直接应用于自身成长管理。</p>
+
+        <div class="grid-2" style="margin-bottom:2.5mm;">
+          <div class="card card-accent-us">
+            <h4>1. 参考输入 r(t) 与误差梯度 e(t) = r(t) − y(t)</h4>
+            <p class="small">不要把“别人发了顶会/拿了大厂Offer”当成情绪内耗源，而应将目标设定为清晰的工程参考信号 r(t)（如“独立完成CXL KV池化仿真”）。每次实验报错、编译失败或论文被拒产生的落差 e(t)，本质上是系统优化的<strong>负反馈梯度信号</strong>，驱动下一轮参数迭代。</p>
+          </div>
+          <div class="card card-accent-cn">
+            <h4>2. 卡尔曼滤波器（Kalman Filter）：过滤社交媒体FOMO噪声</h4>
+            <p class="small">知乎/小红书每天充斥着“某技术已死”、“某方向饱和”的高频观测噪声。建立<strong>双周复盘机制</strong>作为卡尔曼状态估计器：对情绪化噪音赋予极低观测权重，只采信真实顶会论文接收趋势、头部企业招聘JD与自身GitHub提交曲线。</p>
+          </div>
+        </div>
+
+        <div class="card" style="background:#0B132B;color:#FFFFFF;margin-bottom:2.5mm;">
+          <h4 style="color:#38BDF8;margin-bottom:1.5mm;">3. PID 战术控制器与生物能预算（防烧毁协议）</h4>
+          <div class="grid-3">
+            <div style="background:rgba(255,255,255,0.06);padding:2.2mm;border-radius:4px;">
+              <div class="bold" style="color:#FDBA74;font-size:8pt;">P 比例项 // 当日聚焦</div>
+              <div class="small" style="color:#E2E8F0;">每天仅锁定1–2个硬核Block（如2小时无干扰读源码/写Verilog），拒绝多任务碎片化切换。</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.06);padding:2.2mm;border-radius:4px;">
+              <div class="bold" style="color:#34D399;font-size:8pt;">I 积分项 // 复利沉淀</div>
+              <div class="small" style="color:#E2E8F0;">将所有踩坑记录沉淀为结构化技术博客与可复用脚本，消除时间积分漂移与重复造轮子。</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.06);padding:2.2mm;border-radius:4px;">
+              <div class="bold" style="color:#60A5FA;font-size:8pt;">D 微分项 // 阻尼防震荡</div>
+              <div class="small" style="color:#E2E8F0;">强制执行7.5小时睡眠与规律有氧运动，防止临近Deadline盲目熬夜引发系统过冲与精力崩溃。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec-title"><span class="sec-num">06.2</span>硬核工程人的心理防线建设</div>
+        <table class="compact">
+          <thead>
+            <tr>
+              <th style="width:24%;">典型崩溃时刻</th>
+              <th style="width:36%;">错误应激反应</th>
+              <th style="width:40%;">控制论优雅降级策略</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>仿真/流片指标不达预期</td>
+              <td>怀疑智商不够，彻底放弃硬件/系统路线转向纯水文</td>
+              <td>二分法定位瓶颈模块（是数据流映射、带宽还是ADC量化？），拆解最小可复现用例</td>
+            </tr>
+            <tr>
+              <td>顶会论文被拒 / 实习被刷</td>
+              <td>陷入自我否定，连续两周停止代码产出</td>
+              <td>提取审稿人/面试官Critic信号作为Reward修正，48小时内重构实验计划并推进下一版</td>
+            </tr>
+            <tr>
+              <td>同龄人应用层创业暴火</td>
+              <td>跟风抛弃底层积累，追逐短期热点</td>
+              <td>锚定10年视窗：应用层每6个月洗牌一次，而<strong>存储墙与认知记忆底层壁垒十年常青</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.14 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 06 // 2026–2035 存算一体与AI记忆架构五大颠覆性演进</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">06.3</span>面向 2035 的五大结构性范式转移</div>
+        <p style="margin:0 0 2.5mm 0;">站在2026年末回望与前瞻，未来十年AI基础设施将不再围绕“算力芯片+外挂存储”的旧范式修修补补，而是发生五场深刻的结构性重构。</p>
+
+        <div class="card card-accent-us" style="margin-bottom:2.2mm;">
+          <h4>演进一：逻辑与存储边界彻底消融（Logic-on-Memory / 定制Base Die常态化）</h4>
+          <p class="small">以HBM4定制4nm Base Die和3D晶圆级混合键合（Hybrid Bonding）为起点，未来计算核将直接“生长”在DRAM与非易失存储堆栈的上方或底部，传统意义上“独立CPU/GPU芯片 + 外挂内存条”的板级PCB互连形态将在高端AI集群中逐步萎缩。</p>
+        </div>
+
+        <div class="card card-accent-cn" style="margin-bottom:2.2mm;">
+          <h4>演进二：机架级解耦池化取代单机箱边界（Rack-Scale Disaggregated Memory）</h4>
+          <p class="small">随着CXL 3.1/4.0与光互连（CPO）成熟，数据中心不再按“一台台服务器”分配内存，而是演化为“算力池 + 全局共享内存池 + 3FS全闪存储池”的超节点架构。KV Cache成为跨集群流通的一等公民，极大压低千亿参数多智能体协同的边际Token成本。</p>
+        </div>
+
+        <div class="card card-accent-kr" style="margin-bottom:2.2mm;">
+          <h4>演进三：推理算力“去GPU化”与全数字存算一体（DIMC/3D-DRAM）普及</h4>
+          <p class="small">训练仍将由高算力通用GPU主导，但占未来AI总耗电量80%以上的<strong>推理（Inference）</strong>将大规模向全数字SRAM-CIM与3D-DRAM存算一体芯片迁移。到2032年，百万Token级推理单位功耗预计较2025年下降一个数量级以上。</p>
+        </div>
+
+        <div class="card" style="border-top:3px solid #6D28D9;margin-bottom:2.2mm;">
+          <h4>演进四：参数内化记忆取代静态权重（Test-Time Memorization 成为标配）</h4>
+          <p class="small">以Google Titans为先声，下一代基础模型将打破“训练完即参数冻结”的铁律。AI系统在服务用户的同时持续运行轻量级测试时梯度更新，将高频个人偏好与企业领域知识直接内化进神经长程记忆模块，彻底告别笨重的外部向量库拼接。</p>
+        </div>
+
+        <div class="card card-accent-navy">
+          <h4>演进五：具身智能与边缘端“零功耗休眠 + 瞬时唤醒”非易失存算普及</h4>
+          <p class="small">在人形机器人、工业防爆巡检与自动驾驶终端，电池与散热空间极其苛刻。具备抗辐射、高耐久的<strong>STT/SOT-MRAM与ReRAM存算一体芯片</strong>将赋予边缘设备“类脑脉冲式瞬时响应”，实现无需云端联网的离线全自主认知闭环。</p>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.15 / 16</div>
+    </div>
+    
+    </section>
+    
+    <section class="page">
+      
+    <div class="page-header">
+      <div class="ph-left">CHAPTER 06 // 高壁垒产业蓝海定量汇总与战略行动纲领</div>
+      <div class="ph-right">存算一体与AI记忆架构高附加值产业战略白皮书（2026–2035）</div>
+    </div>
+    
+      <div class="page-body">
+        <div class="sec-title"><span class="sec-num">06.4</span> 2026–2035：高附加值赛道入局矩阵与风险对冲</div>
+        <table class="compact" style="margin-bottom:2.5mm;">
+          <thead>
+            <tr>
+              <th style="width:22%;">高附加值蓝海赛道</th>
+              <th style="width:12%;">2035 TAM</th>
+              <th style="width:22%;">核心卡点与高毛利来源</th>
+              <th style="width:22%;">南科大AIM最佳切入角色</th>
+              <th style="width:22%;">核心产业风险与对冲</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>HBM4定制底片与3D封装</strong></td>
+              <td class="mono">$145B</td>
+              <td>4nm Base Die协同设计、混合键合良率</td>
+              <td>互连架构师 / 热-电-力协同仿真工程师</td>
+              <td>地缘设备限制 → 兼修国内超节点互联</td>
+            </tr>
+            <tr>
+              <td><strong>云侧全数字DIMC / 3D-DRAM</strong></td>
+              <td class="mono">$58B</td>
+              <td>无损精度数字宏 + CUDA兼容编译栈</td>
+              <td>CIM RTL工程师 / AI编译器后端开发</td>
+              <td>CUDA生态锁定 → 深耕Triton/MLIR通用栈</td>
+            </tr>
+            <tr>
+              <td><strong>CXL 3.1池化与分离KV系统</strong></td>
+              <td class="mono">$72B</td>
+              <td>170ns池化调度 + USRBIO极速I/O</td>
+              <td>AI Infra / 推理引擎与分布式存储架构师</td>
+              <td>硬件协议迭代 → 聚焦vLLM/SGLang开源层</td>
+            </tr>
+            <tr>
+              <td><strong>端侧SRAM/Flash低功耗CIM</strong></td>
+              <td class="mono">$42B</td>
+              <td>&lt;10W端侧大模型部署与芯片定点量产</td>
+              <td>端侧模型压缩 + 异构NPU部署工程师</td>
+              <td>端侧算力同质化 → 绑定具身/工业场景</td>
+            </tr>
+            <tr>
+              <td><strong>车规与具身非易失存算</strong></td>
+              <td class="mono">$38B</td>
+              <td>零待机功耗、抗辐射与极端温差可靠性</td>
+              <td>车规级嵌入式系统与传感器融合工程师</td>
+              <td>良率爬坡慢 → 优先切入数字/近存过渡方案</td>
+            </tr>
+            <tr>
+              <td><strong>Agent认知记忆引擎</strong></td>
+              <td class="mono">$65B</td>
+              <td>双时序图谱 + 测试时神经记忆巩固</td>
+              <td>记忆系统架构师 / 长上下文算法研究员</td>
+              <td>大模型吞并外挂 → 深入模型内化记忆(TTT)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="grid-2" style="margin-bottom:2.8mm;">
+          <div class="card card-accent-cn">
+            <h4>核心风险雷达：三大不可忽视的产业变数</h4>
+            <ul class="clean small">
+              <li><strong>模拟存算精度瓶颈：</strong>若器件漂移与ADC开销长期无法突破，模拟ReRAM可能退守纯感存算边缘市场，云端由全数字CIM一统天下。</li>
+              <li><strong>软件栈碎片化：</strong>缺乏统一编译器的存算芯片极易沦为一次性专用ASIC，因此“编译器+系统能力”永远比单纯电路技巧更抗周期。</li>
+              <li><strong>地缘与供应链摩擦：</strong>HBM4先进设备与EUV封锁短期难解，中国工程师应同步掌握“国际开源Infra（vLLM/CXL）”与“国产超节点/非HBM存算”双轨能力。</li>
+            </ul>
+          </div>
+          <div class="card card-accent-us">
+            <h4>给南科大自动化(AIM)学子的终极行动指令</h4>
+            <ul class="clean small">
+              <li><strong>本周动作：</strong>安装并跑通 <span class="mono">Ramulator 2.0</span> 或在本地部署 <span class="mono">vLLM + LMCache</span>，亲眼观测一次KV Cache爆炸与吞吐跌落曲线。</li>
+              <li><strong>本学期动作：</strong>完成一门硬核体系结构/数字IC跨修课，并联系AIM/EEE/SME导师认领一个可量化产出的仿真或系统子课题。</li>
+              <li><strong>三年愿景：</strong>成为极少数能站在“器件物理、高速互联与认知记忆算法”交汇点上的全栈系统建筑师。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="background:#0B132B;color:#FFFFFF;padding:4mm 5mm;border-left:5px solid #D95D24;">
+          <div style="font-size:10pt;font-weight:700;color:#FDBA74;margin-bottom:1.5mm;">战略结语 // THE MEMORY-CENTRIC ERA MANIFESTO</div>
+          <p style="margin:0;font-size:8.6pt;line-height:1.52;color:#E2E8F0;">
+            算力决定智能的瞬时爆发力，而<strong>记忆架构与存算融合</strong>决定智能的深度、能效与时间跨度。当AI产业告别野蛮堆卡时代，真正的高附加值属于那些敢于下潜到冯·诺依曼瓶颈最深处——用<strong>HBM4定制底片、数字与非易失存算芯片、CXL/3FS池化系统以及海马体式认知记忆</strong>重构计算基座的硬核工程师。祝你在2026–2035的黄金十年，以系统思维驭技术浪潮，完成属于自己的高杠杆跃迁！
+          </p>
+        </div>
+      </div>
+      
+    <div class="page-footer">
+      <div>CIM &amp; AI MEMORY ARCHITECTURE EDITION · 2026.11 · US / CHINA / SOUTH KOREA · SUSTECH AIM</div>
+      <div class="pf-num">P.16 / 16</div>
+    </div>
+    
+    </section>
+    
+
+    <script>
+      window.addEventListener('DOMContentLoaded', () => {
+        const pages = document.querySelectorAll('.page');
+        const report = [];
+        pages.forEach((p, idx) => {
+          report.push({
+            page: idx + 1,
+            scrollHeight: p.scrollHeight,
+            clientHeight: p.clientHeight,
+            overflowPx: p.scrollHeight - p.clientHeight
+          });
+        });
+        const pre = document.createElement('pre');
+        pre.id = 'page-audit-data';
+        pre.style.display = 'none';
+        pre.textContent = JSON.stringify(report);
+        document.body.appendChild(pre);
+      });
+    </script>
+    
+</body>
+</html>

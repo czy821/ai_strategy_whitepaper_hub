@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "report_title": "存算一体与AI记忆架构：高附加值产业格局、全栈技术演进与南科大自动化实战战略白皮书",
+    "version": "2026.11",
+    "horizon": "2026-2035",
+    "baseline_date": "2026-11-28",
+    "target_audience": "南方科技大学 自动化与智能制造学院 (AIM) 本科生及前沿存算/AI系统工程研究者",
+    "exchange_rate_assumption": {
+      "USD_to_CNY": 7.2,
+      "USD_to_KRW": 1400.0
+    },
+    "aesthetic_theme": {
+      "name": "Obsidian Titanium & Forge Amber",
+      "primary_navy": "#0B132B",
+      "us_cobalt_blue": "#1D4ED8",
+      "cn_forge_amber": "#D95D24",
+      "kr_emerald_teal": "#0F766E"
+    }
+  },
+  "key_metrics_2026": {
+    "von_neumann_data_movement_energy_pct": 90,
+    "llm_decode_memory_bound_pct": 70,
+    "hbm_kr_market_share_pct": 83,
+    "hbm4_asp_per_gb_usd": 31.5,
+    "emerging_memory_cim_tam_2035_usd_b": 44.6,
+    "pim_cim_hardware_tam_2035_usd_b": 8.5,
+    "pim_cim_cagr_pct": [29, 38],
+    "pim_energy_reduction_pct": [70, 80],
+    "pim_throughput_gain_x": [2, 16],
+    "cxl_pooling_latency_ns": [170, 300]
+  },
+  "hbm_market_share_2026_q2": {
+    "SK_Hynix_pct": 50,
+    "Samsung_Electronics_pct": 33,
+    "Micron_pct": 18,
+    "hbm3e_asp_usd_gb": 15.5,
+    "hbm4_asp_usd_gb": 31.5
+  },
+  "vertical_segments_matrix": [
+    {
+      "id": 1,
+      "name": "HBM4/4E定制Base Die与先进封装",
+      "maturity_year": 2026.8,
+      "moat": 96.5,
+      "tam_2035_b": 145,
+      "cagr_pct": "24%",
+      "anchor": "SK Hynix+TSMC / Samsung 4nm Base Die / NVIDIA Rubin"
+    },
+    {
+      "id": 2,
+      "name": "云侧全数字DIMC与3D-DRAM大算力推理",
+      "maturity_year": 2028.0,
+      "moat": 93.0,
+      "tam_2035_b": 58,
+      "cagr_pct": "34%",
+      "anchor": "d-Matrix ($2B估值) / 亿铸科技 (3D DRAM流片)"
+    },
+    {
+      "id": 3,
+      "name": "CXL 3.1内存池化与分离式KV缓存系统",
+      "maturity_year": 2027.5,
+      "moat": 89.5,
+      "tam_2035_b": 72,
+      "cagr_pct": "31%",
+      "anchor": "Mooncake / DeepSeek 3FS / Astera Labs / Samsung CMM-D"
+    },
+    {
+      "id": 4,
+      "name": "端侧SRAM/Flash超低功耗CIM芯片",
+      "maturity_year": 2027.0,
+      "moat": 85.0,
+      "tam_2035_b": 42,
+      "cagr_pct": "29%",
+      "anchor": "后摩智能 M50 (150+定点) / 知存科技 WTM / 苹芯科技"
+    },
+    {
+      "id": 5,
+      "name": "车规与具身非易失ReRAM/MRAM存算",
+      "maturity_year": 2029.8,
+      "moat": 91.5,
+      "tam_2035_b": 38,
+      "cagr_pct": "26%",
+      "anchor": "EnCharge AI / 台积电STT-MRAM / 工业边缘零功耗唤醒"
+    },
+    {
+      "id": 6,
+      "name": "Agent认知记忆引擎与时序知识图谱",
+      "maturity_year": 2027.2,
+      "moat": 87.5,
+      "tam_2035_b": 65,
+      "cagr_pct": "38%",
+      "anchor": "Google Titans / Mem0 / Letta (MemGPT) / Zep Graphiti"
+    }
+  ],
+  "cim_tech_comparison_scores": {
+    "axes": ["能效比(TOPS/W)", "存储密度", "计算精度", "生态兼容性", "量产成熟度"],
+    "Digital_SRAM_CIM": [8.8, 5.2, 9.6, 9.2, 9.4],
+    "3D_DRAM_GP_IMC": [8.5, 9.4, 9.5, 8.8, 7.6],
+    "Analog_ReRAM_CIM": [9.8, 9.2, 6.2, 6.4, 6.8],
+    "STT_SOT_MRAM": [9.0, 8.4, 8.0, 7.6, 7.4]
+  },
+  "compensation_cim_memory_usd_10k": {
+    "CIM_HBM_Hardware_Arch": {"US": [20.0, 33.0, 52.0], "CN": [6.8, 14.0, 28.0], "KR": [6.5, 11.5, 22.0]},
+    "CXL_KV_Systems_Infra": {"US": [19.0, 31.0, 50.0], "CN": [6.5, 13.5, 27.0], "KR": [6.0, 10.2, 18.5]},
+    "Agent_Memory_LongContext_Algo": {"US": [18.5, 30.0, 48.0], "CN": [6.2, 12.8, 25.5], "KR": [5.8, 9.5, 17.0]}
+  },
+  "global_top_labs_heatmap": {
+    "columns": ["数字/模拟CIM电路", "HBM/3D器件封装", "CXL/分布式KV系统", "认知记忆/长上下文", "流片/产业转化"],
+    "labs": [
+      {"region": "US", "name": "Stanford (Horowitz/Rain/SAIL)", "scores": [9.7, 9.2, 9.6, 9.8, 9.7]},
+      {"region": "US", "name": "MIT CSAIL (Sze/Han/Eyeriss)", "scores": [9.8, 9.0, 9.4, 9.5, 9.5]},
+      {"region": "US", "name": "UC Berkeley (SkyLab/vLLM/BAIR)", "scores": [8.8, 8.6, 10.0, 9.7, 9.8]},
+      {"region": "US", "name": "Princeton (Verma/EnCharge系)", "scores": [9.9, 8.8, 8.7, 8.6, 9.6]},
+      {"region": "US", "name": "Georgia Tech (Yu Shimeng CIM)", "scores": [9.7, 9.6, 8.5, 8.2, 9.2]},
+      {"region": "US", "name": "CMU (Mutlu PIM/Ramulator)", "scores": [9.4, 9.5, 9.8, 8.8, 9.3]},
+      {"region": "CH", "name": "ETH Zürich (Benini PULP/D-IMC)", "scores": [9.6, 8.9, 9.2, 8.5, 9.4]},
+      {"region": "KR", "name": "KAIST (Joungho Kim HBM-PIM)", "scores": [9.2, 10.0, 8.9, 8.3, 9.9]},
+      {"region": "KR", "name": "SNU 首尔大 (HBM/CXL架构)", "scores": [9.0, 9.7, 9.1, 8.4, 9.6]},
+      {"region": "CN", "name": "清华/南科大 (AIM+EEE+SME协同)", "scores": [9.3, 9.1, 9.2, 9.0, 9.5]}
+    ]
+  }
+}
