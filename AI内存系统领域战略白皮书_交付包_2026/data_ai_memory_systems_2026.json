@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "report_title": "AI内存系统领域全景战略白皮书：产业格局、薪酬透视、全球名校实验室与硬核自学指南",
+    "version": "2026.11",
+    "horizon": "2026-2035",
+    "baseline_date": "2026-11-28",
+    "target_audience": "南方科技大学 自动化与智能制造学院 (AIM) 本科生及AI基础设施/内存系统研究者",
+    "exchange_rate_assumption": {
+      "USD_to_CNY": 7.2,
+      "USD_to_KRW": 1400.0,
+      "USD_to_CHF": 0.88
+    },
+    "aesthetic_theme": {
+      "name": "Obsidian Titanium & Forge Amber",
+      "primary_navy": "#0B132B",
+      "us_cobalt_blue": "#1D4ED8",
+      "cn_forge_amber": "#D95D24",
+      "kr_emerald_teal": "#0F766E",
+      "eu_violet": "#6D28D9"
+    }
+  },
+  "key_metrics_2026": {
+    "llm_decode_memory_bound_pct": 70,
+    "von_neumann_data_movement_energy_pct": 90,
+    "hbm_kr_revenue_share_pct": 83,
+    "hbm3e_asp_usd_per_gb": 15.5,
+    "hbm4_asp_usd_per_gb": 31.5,
+    "cxl_pooling_latency_ns": [170, 300],
+    "cn_ai_infra_supply_demand_ratio": 0.15,
+    "cn_ppp_vs_sv_pct": 74,
+    "sk_hynix_op_bonus_pool_pct": 10
+  },
+  "industry_hbm_market_share_2026_q2": {
+    "SK_Hynix_pct": 50,
+    "Samsung_Electronics_pct": 33,
+    "Micron_pct": 18,
+    "notes": "Samsung ramping HBM4 toward ~38% by late 2026; SK Hynix maintains Rubin primary share with TSMC logic base die."
+  },
+  "industry_segments_tam_2035": [
+    {"segment": "HBM4/4E/5 堆叠内存与定制Base Die", "tam_2026_b": 38, "tam_2035_b": 145, "cagr_pct": 16, "leaders": "SK Hynix / Samsung / Micron / TSMC / 长鑫存储"},
+    {"segment": "CXL 3.1/3.2 互联控制器与内存池化交换机", "tam_2026_b": 4.2, "tam_2035_b": 72, "cagr_pct": 37, "leaders": "Astera Labs / 澜起科技 / Marvell / Samsung CMM-D"},
+    {"segment": "AI服务器 LPDDR5X / SOCAMM2 & GDDR7", "tam_2026_b": 16, "tam_2035_b": 64, "cagr_pct": 17, "leaders": "SK Hynix / Samsung / Micron / NVIDIA Rubin平台"},
+    {"segment": "分布式KV缓存与推理存储软件栈", "tam_2026_b": 3.5, "tam_2035_b": 54, "cagr_pct": 35, "leaders": "NVIDIA Dynamo-NIXL / Mooncake / LMCache / DeepSeek 3FS"},
+    {"segment": "HBM-PIM / CXL-PNM 近存与存内计算", "tam_2026_b": 1.8, "tam_2035_b": 42, "cagr_pct": 42, "leaders": "Samsung HBM-PIM / SK AiM / d-Matrix / 亿铸 / 后摩"}
+  ],
+  "compensation_usd_10k": {
+    "Memory_Chip_CXL_Hardware_Arch": {
+      "US": [18.5, 31.0, 52.0],
+      "CN": [6.0, 13.5, 27.5],
+      "KR": [8.5, 15.5, 26.5]
+    },
+    "AI_Inference_KV_Storage_Infra": {
+      "US": [20.5, 34.5, 56.0],
+      "CN": [6.8, 15.0, 30.0],
+      "KR": [6.2, 10.5, 19.0]
+    },
+    "PIM_Memory_Compiler_Kernel_R&D": {
+      "US": [19.5, 32.0, 50.0],
+      "CN": [6.2, 13.0, 25.0],
+      "KR": [7.5, 13.0, 22.0]
+    }
+  },
+  "company_comp_anchors_2026": [
+    {"company": "NVIDIA (US)", "role": "AI/Systems/Memory Architect (IC3-IC6)", "comp_range": "$265K–$600K+"},
+    {"company": "Micron (US)", "role": "MTS / Principal Memory Architect", "comp_range": "$240K–$718K"},
+    {"company": "Astera Labs (US)", "role": "CXL/PCIe Engineer to Principal Technologist", "comp_range": "$224K median · $360K–$800K"},
+    {"company": "SK Hynix (KR/US)", "role": "HBM4/DRAM研发 (含10% OP无上限分红)", "comp_range": "1.1–4.5亿 KRW (US $120K–$320K+)"},
+    {"company": "澜起科技 (CN)", "role": "CXL/内存接口芯片设计/验证/底层软件", "comp_range": "40–65万+ RMB (应届硕博)"},
+    {"company": "长鑫存储 (CN)", "role": "DRAM研发/封装/设计 (合肥/京/沪)", "comp_range": "30–45万+ RMB (应届硕博)"},
+    {"company": "DeepSeek/字节/华为 (CN)", "role": "KV Cache/3FS/分布式推理Infra骨干", "comp_range": "45–280万 RMB"}
+  ],
+  "global_memory_labs_heatmap": {
+    "columns": ["DRAM/HBM与PIM", "CXL/机架内存池化", "KV缓存与推理存储", "芯片/电路/流片支撑", "产业直通与奖学金ROI"],
+    "labs": [
+      {"region": "EU", "name": "ETH Zürich (SAFARI / SPCL)", "scores": [10.0, 9.5, 9.0, 9.2, 9.7]},
+      {"region": "US", "name": "UIUC (Ghose / Nam Sung Kim)", "scores": [9.8, 9.7, 9.1, 9.5, 9.4]},
+      {"region": "US", "name": "UC Berkeley (SkyLab / SLICE)", "scores": [8.6, 9.4, 10.0, 9.2, 9.8]},
+      {"region": "US", "name": "Stanford (Kozyrakis / Horowitz)", "scores": [9.2, 9.9, 9.5, 9.8, 9.7]},
+      {"region": "US", "name": "MIT CSAIL (Sze / Han / Sanchez)", "scores": [9.4, 9.1, 9.4, 9.6, 9.5]},
+      {"region": "US", "name": "CMU (PDL / Beckmann / ECE)", "scores": [9.5, 9.6, 9.7, 9.0, 9.4]},
+      {"region": "US", "name": "Georgia Tech (Qureshi / Yu)", "scores": [9.7, 9.3, 8.6, 9.5, 9.2]},
+      {"region": "KR", "name": "KAIST (CAMELab / TERA Lab)", "scores": [9.9, 9.8, 8.9, 9.8, 10.0]},
+      {"region": "KR", "name": "SNU 首尔大 (J.Kim / J.W.Lee)", "scores": [9.6, 9.5, 8.8, 9.6, 9.6]},
+      {"region": "CN", "name": "清华 MADSys (Mooncake发源地)", "scores": [8.7, 9.5, 10.0, 8.8, 9.6]},
+      {"region": "CN", "name": "上交 IPADS (陈海波系统团队)", "scores": [8.8, 9.3, 9.6, 8.6, 9.5]},
+      {"region": "CN", "name": "华中科大存储 / 南科大协同", "scores": [9.4, 9.0, 9.1, 9.2, 9.4]}
+    ]
+  }
+}
