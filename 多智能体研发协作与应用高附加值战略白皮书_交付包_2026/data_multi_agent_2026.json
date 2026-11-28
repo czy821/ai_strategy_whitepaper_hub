@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "report_title": "多智能体研发、协作与应用高附加值岗位及南科大自动化系统发展路径白皮书",
+    "version": "2026.11",
+    "horizon": "2026-2035",
+    "baseline_date": "2026-11-29",
+    "target_audience": "南方科技大学 自动化与智能制造学院 (AIM) 本科生及Multi-Agent系统研发研究者",
+    "exchange_rate_assumption": {
+      "USD_to_CNY": 7.2,
+      "USD_to_KRW": 1400.0
+    },
+    "aesthetic_theme": {
+      "name": "Obsidian Titanium & Forge Amber",
+      "primary_navy": "#0B132B",
+      "us_cobalt_blue": "#1D4ED8",
+      "cn_forge_amber": "#D95D24",
+      "kr_emerald_teal": "#0F766E"
+    }
+  },
+  "market_kpis_2026": {
+    "global_agent_market_usd_b_2026": 7.8,
+    "projected_market_usd_b_2030s": 50.0,
+    "enterprise_experimentation_pct": "65%-72%",
+    "scaled_multi_agent_production_pct": "18%-25%",
+    "protocol_standards": ["MCP (Linux Foundation / Anthropic)", "A2A (Agent-to-Agent)", "DDS / ROS2 (Embodied Swarm)"]
+  },
+  "chart_01_radar_capabilities": {
+    "axes": [
+      "Agentic RL与基座智能",
+      "MCP/A2A协议与Harness",
+      "企业级多智能体工作流",
+      "具身多机Fleet/Swarm",
+      "云原生沙箱与Infra底座",
+      "开源生态与推理降本"
+    ],
+    "scores": {
+      "US": [98, 97, 94, 86, 96, 85],
+      "CN": [90, 82, 92, 95, 89, 97],
+      "KR": [68, 65, 76, 85, 74, 70]
+    }
+  },
+  "chart_03_salary_benchmarks_usd_10k": {
+    "unit": "10,000 USD (万美元)",
+    "track_1_agentic_rl_research": {
+      "Entry_PhD_MS": {"US": 26.0, "CN": 8.0, "KR": 6.5},
+      "Senior_3_5y": {"US": 54.0, "CN": 16.5, "KR": 10.5},
+      "Staff_Principal": {"US": 92.0, "CN": 32.0, "KR": 19.0}
+    },
+    "track_2_agent_infra_harness": {
+      "Entry_PhD_MS": {"US": 22.0, "CN": 7.2, "KR": 6.2},
+      "Senior_3_5y": {"US": 42.0, "CN": 14.5, "KR": 9.8},
+      "Staff_Principal": {"US": 70.0, "CN": 26.0, "KR": 17.5}
+    },
+    "track_3_embodied_fleet_and_app_arch": {
+      "Entry_PhD_MS": {"US": 18.0, "CN": 6.2, "KR": 5.8},
+      "Senior_3_5y": {"US": 31.0, "CN": 12.0, "KR": 9.0},
+      "Staff_Principal": {"US": 52.0, "CN": 22.0, "KR": 16.0}
+    },
+    "company_anchors_2026": {
+      "OpenAI_Applied_AI_SWE_Median_USD": "605,000 - 760,000 (L5/Staff up to $1.1M-$2.3M+)",
+      "OpenAI_Research_Scientist_USD": "818,000 (L4) - 1,470,000+ (L5)",
+      "Anthropic_SWE_Research_USD": "402,000 overall median; Senior/Staff $875,000 - $1,410,000+",
+      "Google_DeepMind_AI_ML_USD": "240,000 MLE median; Researchers $440,000 median ($587K+ L6)",
+      "ByteDance_US_vs_CN": "US $340K-$554K+ (Principal $1.18M+); CN Agent Infra/Top Seed 60-200万+ RMB",
+      "Tencent_Alibaba_CN": "Mid-Senior Agent Dev/Infra 60-110万 RMB; Lead/Qingyun/T-star 100-200万+ RMB",
+      "US_MultiAgent_Robotics_Fleet_USD": "Mid $180K-$250K; Senior Lead $240K-$350K+; Principal $400K-$700K+"
+    }
+  },
+  "chart_04_comp_structure_and_ppp": {
+    "comp_structure_pct": [
+      {"group": "美国前沿Lab (OpenAI/Anthropic)", "base": 28, "bonus": 8, "equity": 64},
+      {"group": "美国大厂AI/具身 (GDM/Robotics)", "base": 46, "bonus": 12, "equity": 42},
+      {"group": "中国头部大厂Agent Infra (字节/腾讯/阿里)", "base": 56, "bonus": 20, "equity": 24},
+      {"group": "中国具身集群独角兽 (深圳/上海)", "base": 62, "bonus": 16, "equity": 22},
+      {"group": "韩国AI研究院 (Naver/LG AI/KAIST衍生)", "base": 72, "bonus": 18, "equity": 10}
+    ],
+    "ppp_purchasing_power_index_silicon_valley_100": [
+      {"city_role": "硅谷/西雅图 (Agent Infra/RL)", "nominal_usd_idx": 100, "after_tax_ppp_idx": 100},
+      {"city_role": "深圳/北京/杭州 (Agent Infra SSP)", "nominal_usd_idx": 40, "after_tax_ppp_idx": 71},
+      {"city_role": "深圳南山 (具身多机协同Lead)", "nominal_usd_idx": 38, "after_tax_ppp_idx": 67},
+      {"city_role": "首尔/板桥 (AI软研与多智能体)", "nominal_usd_idx": 29, "after_tax_ppp_idx": 43}
+    ]
+  },
+  "chart_07_labs_heatmap": {
+    "columns": ["Agentic RL", "Infra与沙箱", "多机/具身协同", "产业直通度", "资助/申博友好"],
+    "institutions": [
+      {"name": "CMU (LTI/RI/MLD)", "region": "US", "scores": [9.6, 9.2, 9.8, 9.4, 7.6]},
+      {"name": "Stanford (SISL/Virtual Lab)", "region": "US", "scores": [9.7, 9.1, 9.2, 9.9, 6.8]},
+      {"name": "UC Berkeley (BAIR/CHAI/Sky)", "region": "US", "scores": [9.6, 9.8, 9.0, 9.6, 7.0]},
+      {"name": "MIT (CSAIL MLA@CSAIL)", "region": "US", "scores": [9.5, 9.2, 9.5, 9.3, 7.4]},
+      {"name": "UW / UIUC / GT (联合梯队)", "region": "US", "scores": [8.9, 9.1, 9.3, 8.9, 8.2]},
+      {"name": "ETH Zürich (ASL/Control)", "region": "EU", "scores": [8.4, 8.3, 9.7, 8.8, 9.4]},
+      {"name": "清华大学 (CST / MARL)", "region": "CN", "scores": [9.4, 9.1, 8.9, 9.3, 8.6]},
+      {"name": "北京大学 (PKU-MASI)", "region": "CN", "scores": [9.5, 8.7, 8.6, 9.0, 8.5]},
+      {"name": "上海交大 / 浙大", "region": "CN", "scores": [8.9, 8.8, 9.2, 9.1, 8.7]},
+      {"name": "南方科技大学 (AIM × CSE)", "region": "CN", "scores": [8.4, 8.5, 9.3, 9.6, 9.5]},
+      {"name": "KAIST (GSAI / Robotics)", "region": "KR", "scores": [8.8, 8.4, 9.2, 8.8, 9.7]},
+      {"name": "SNU (IPAI) / POSTECH", "region": "KR", "scores": [8.6, 8.2, 8.6, 8.5, 9.4]}
+    ]
+  },
+  "chart_09_blue_oceans_2026_2035": [
+    {"track": "Agentic RL与自演化训练环境", "inflection_year": 2027.2, "moat_score": 9.3, "tam_2035_b": 68, "region_edge": "US/CN"},
+    {"track": "企业级Agent Runtime/沙箱与治理", "inflection_year": 2026.8, "moat_score": 8.9, "tam_2035_b": 95, "region_edge": "US/CN"},
+    {"track": "跨企业A2A协议与多智能体金融/供应链", "inflection_year": 2028.4, "moat_score": 8.6, "tam_2035_b": 78, "region_edge": "US/CN"},
+    {"track": "具身多机Fleet Orchestration与Swarm控制", "inflection_year": 2027.8, "moat_score": 9.5, "tam_2035_b": 115, "region_edge": "CN/US/KR"},
+    {"track": "多智能体自动化科研 (AI Scientist/Virtual Lab)", "inflection_year": 2029.2, "moat_score": 9.1, "tam_2035_b": 54, "region_edge": "US/EU/CN"}
+  ]
+}
