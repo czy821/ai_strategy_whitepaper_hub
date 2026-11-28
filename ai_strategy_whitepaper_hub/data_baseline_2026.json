@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "report_title": "AI时代大国竞合与个体跃迁：中美韩前沿产业、顶级深造与南科大自动化成长战略白皮书",
+    "version": "2026.11",
+    "horizon": "2026-2035",
+    "baseline_date": "2026-11-28",
+    "target_audience": "南方科技大学 自动化与智能制造学院 (AIM, 原SDIM) 本科生 (2025级/大二起点，2029届毕业)",
+    "exchange_rate_assumption": {
+      "USD_to_CNY": 7.2,
+      "USD_to_KRW": 1400.0
+    },
+    "aesthetic_theme": {
+      "name": "Obsidian Titanium & Forge Amber",
+      "primary_navy": "#0B132B",
+      "us_cobalt_blue": "#1D4ED8",
+      "cn_forge_amber": "#D95D24",
+      "kr_emerald_teal": "#0F766E"
+    }
+  },
+  "chart_01_radar_capabilities": {
+    "axes": [
+      "AI内存与芯片硬件",
+      "系统软件与开源生态",
+      "物理AI与世界模型",
+      "机器人量产供应链",
+      "前沿大模型与Agent",
+      "顶级资本与算力集群"
+    ],
+    "scores": {
+      "US": [85, 96, 95, 74, 98, 99],
+      "CN": [68, 92, 86, 97, 91, 84],
+      "KR": [96, 62, 76, 82, 70, 72]
+    }
+  },
+  "chart_02_ai_memory": {
+    "hbm_revenue_share_2026Q2_pct": {
+      "SK_Hynix_KR": 50,
+      "Samsung_KR": 33,
+      "Micron_US": 17,
+      "Korea_Combined": 83
+    },
+    "china_breakthrough_notes": [
+      "长鑫存储(CXMT)联手华为攻关HBM3/HBM3E",
+      "华为昇腾910C/950 + UnifiedBus超节点 + 专用KV Cache集群",
+      "DeepSeek MLA + 3FS + Mooncake(FAST'25) 以软件系统对冲硬件内存墙",
+      "2026 Q2 中国AI基础设施单季支出达 $13.0B"
+    ],
+    "memory_hierarchy_tiers": [
+      {"tier": "L0 片上 SRAM", "bandwidth": "20~80 TB/s", "capacity": "~100 MB", "role": "算子融合 / FlashAttention"},
+      {"tier": "L1 HBM3E / HBM4", "bandwidth": "8~16 TB/s/卡", "capacity": "192~288 GB", "role": "模型权重 + 热KV Cache"},
+      {"tier": "L2 DDR5 / CXL池", "bandwidth": "0.4~1.2 TB/s", "capacity": "2~16 TB/节点", "role": "温KV Cache共享与池化"},
+      {"tier": "L3 分布式NVMe/3FS", "bandwidth": "0.1~0.4 TB/s", "capacity": "PB级集群", "role": "冷KV Cache / Agent长记忆"}
+    ]
+  },
+  "chart_03_salary_benchmarks_usd_10k": {
+    "unit": "10,000 USD (万美元)",
+    "track_A_ai_systems_memory": {
+      "Entry_PhD": {"US": 20.0, "CN": 6.5, "KR": 9.5},
+      "Senior_3_5y": {"US": 33.0, "CN": 12.5, "KR": 15.5},
+      "Staff_Lead": {"US": 58.0, "CN": 26.0, "KR": 26.0}
+    },
+    "track_B_physical_ai_robotics": {
+      "Entry_PhD": {"US": 17.0, "CN": 6.0, "KR": 5.8},
+      "Senior_3_5y": {"US": 28.0, "CN": 11.5, "KR": 9.2},
+      "Staff_Lead": {"US": 48.0, "CN": 24.0, "KR": 16.5}
+    },
+    "track_C_frontier_llm_agents": {
+      "Entry_PhD": {"US": 26.0, "CN": 7.8, "KR": 6.0},
+      "Senior_3_5y": {"US": 52.0, "CN": 16.0, "KR": 9.8},
+      "Staff_Lead": {"US": 88.0, "CN": 35.0, "KR": 18.0}
+    },
+    "key_reference_anchors_2026": {
+      "Anthropic_OpenAI_SWE_Median_USD": "870,000 - 883,000",
+      "NVIDIA_SWE_HW_Median_USD": "302,000 - 326,500",
+      "Figure_AI_Median_USD": "255,413",
+      "Tesla_MLE_Median_USD": "415,000",
+      "SK_Hynix_2025_Avg_KRW": "185,000,000 (10% operating profit bonus pool uncapped)",
+      "Samsung_2025_Avg_KRW": "158,000,000",
+      "LG_AI_Research_Naver_RS_Median_USD": "85,470 - 89,191",
+      "China_AI_Infra_Supply_Demand_Ratio": 0.15
+    }
+  },
+  "chart_04_comp_structure_and_ppp": {
+    "comp_structure_pct": [
+      {"group": "美国前沿Lab (OpenAI/Anthropic)", "base": 30, "bonus": 8, "equity": 62},
+      {"group": "美国AI系统巨头 (NVIDIA)", "base": 44, "bonus": 10, "equity": 46},
+      {"group": "中国头部大厂/具身 (字节/智元)", "base": 58, "bonus": 17, "equity": 25},
+      {"group": "韩国存储双雄 (SK海力士周期)", "base": 42, "bonus": 48, "equity": 10},
+      {"group": "韩国AI软研 (LG AI / Naver)", "base": 72, "bonus": 18, "equity": 10}
+    ],
+    "ppp_purchasing_power_index_silicon_valley_100": [
+      {"city_role": "硅谷/西雅图 (AI Infra)", "nominal_usd_idx": 100, "after_tax_ppp_idx": 100},
+      {"city_role": "深圳/北京 (头部AI/具身)", "nominal_usd_idx": 42, "after_tax_ppp_idx": 74},
+      {"city_role": "首尔/板桥 (SK海力士HBM)", "nominal_usd_idx": 47, "after_tax_ppp_idx": 68},
+      {"city_role": "首尔/板桥 (纯软件AI岗)", "nominal_usd_idx": 28, "after_tax_ppp_idx": 41}
+    ]
+  },
+  "chart_06_universities_heatmap": {
+    "columns": ["AI系统/内存", "物理AI/机器人", "大模型/Agent", "产业直通度", "硕博资助友好"],
+    "institutions": [
+      {"country": "US", "name": "Stanford 斯坦福大学", "scores": [9.8, 9.8, 10.0, 10.0, 6.8]},
+      {"country": "US", "name": "MIT 麻省理工学院", "scores": [9.7, 9.9, 9.5, 9.6, 8.5]},
+      {"country": "US", "name": "CMU 卡内基梅隆大学", "scores": [9.4, 10.0, 9.7, 9.5, 7.0]},
+      {"country": "US", "name": "UC Berkeley 加州伯克利", "scores": [9.9, 9.7, 9.8, 9.8, 7.5]},
+      {"country": "US", "name": "UIUC 伊利诺伊香槟", "scores": [9.5, 8.8, 8.6, 8.8, 8.2]},
+      {"country": "US", "name": "Georgia Tech 佐治亚理工", "scores": [8.7, 9.4, 8.5, 8.9, 8.4]},
+      {"country": "US", "name": "UCSD 加州圣地亚哥", "scores": [8.9, 9.1, 8.4, 8.7, 7.8]},
+      {"country": "KR", "name": "KAIST 韩国科学技术院", "scores": [9.8, 9.3, 8.6, 9.6, 9.8]},
+      {"country": "KR", "name": "SNU 首尔国立大学", "scores": [9.3, 8.9, 8.8, 9.3, 9.2]},
+      {"country": "KR", "name": "POSTECH 浦项工科大学", "scores": [9.0, 8.5, 8.2, 8.9, 9.6]},
+      {"country": "KR", "name": "SKKU 成均馆大学(三星系)", "scores": [9.4, 8.1, 7.9, 9.7, 9.4]},
+      {"country": "KR", "name": "Yonsei / KU 延世·高丽", "scores": [8.4, 8.0, 8.3, 8.7, 8.8]}
+    ]
+  },
+  "chart_09_blue_oceans_2026_2035": [
+    {"id": 1, "name": "存算一体与AI记忆架构", "inflection_year": 2028.4, "moat_score": 94.2, "tam_2035_usd_b": 350},
+    {"id": 2, "name": "工业与特种物理AI闭环", "inflection_year": 2031.4, "moat_score": 90.8, "tam_2035_usd_b": 600},
+    {"id": 3, "name": "企业级Agentic OS与可验证推理", "inflection_year": 2027.2, "moat_score": 82.0, "tam_2035_usd_b": 480},
+    {"id": 4, "name": "AI能源基础设施与极限热管理", "inflection_year": 2029.6, "moat_score": 84.5, "tam_2035_usd_b": 420},
+    {"id": 5, "name": "AI4S自主湿实验室与生物/材料制造", "inflection_year": 2033.3, "moat_score": 95.6, "tam_2035_usd_b": 320}
+  ]
+}
