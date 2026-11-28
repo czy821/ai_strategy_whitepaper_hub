@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "title": "AI时代大国竞合与个体跃迁：中美韩前沿产业、顶级深造与南科大自动化成长战略白皮书 (2026–2035)",
+    "subtitle": "KAIST 顶级研究生项目深度解析与中美韩 AI 半导体/具身智能/多智能体全栈战略",
+    "version": "2026.11 (KAIST Graduate Programs Enhanced Edition)",
+    "updated_at": "2026-11-28",
+    "target_audience": "南方科技大学 (SUSTech) 自动化与智能制造学院本科生 / 拟冲击中美韩顶级 AI 与机器人深造及核心产业研发岗位者"
+  },
+  "macro_industry_2026": {
+    "hbm_market_share_2026": [
+      {"vendor": "SK Hynix", "country": "KR", "share_pct": 54.0, "flagship_node": "HBM4 16-Hi / Custom Base Die (TSMC N3P)", "key_advantage": "MR-MUF 封装良率领先、NVIDIA Rubin 核心绑定"},
+      {"vendor": "Samsung Electronics", "country": "KR", "share_pct": 27.0, "flagship_node": "HBM4E 16-Hi Sample / Turnkey Foundry+Memory", "key_advantage": "全球首发 HBM4E 采样、CXL 3.2 CMM-D 内存池化"},
+      {"vendor": "Micron Technology", "country": "US", "share_pct": 14.0, "flagship_node": "HBM4 12-Hi / 1-gamma DRAM", "key_advantage": "低功耗能效比突出、北美本土供应链核心"},
+      {"vendor": "CXMT & Domestic Stack", "country": "CN", "share_pct": 5.0, "flagship_node": "HBM3 / HBM3E 自主封装与昇腾/国产算力配套", "key_advantage": "国产主权 AI 算力底座刚需替代"}
+    ],
+    "hbm_bandwidth_roadmap_tbps": [
+      {"year": "2022 (HBM2E)", "bandwidth_tbps": 0.46, "capacity_gb": 16},
+      {"year": "2023 (HBM3)", "bandwidth_tbps": 0.82, "capacity_gb": 24},
+      {"year": "2024 (HBM3E)", "bandwidth_tbps": 1.18, "capacity_gb": 36},
+      {"year": "2025 (HBM4 12H)", "bandwidth_tbps": 1.65, "capacity_gb": 48},
+      {"year": "2026 (HBM4E 16H)", "bandwidth_tbps": 2.45, "capacity_gb": 64},
+      {"year": "2028E (HBM5 + CXL 4.0)", "bandwidth_tbps": 3.60, "capacity_gb": 96},
+      {"year": "2030E (3D HBF + Optical)", "bandwidth_tbps": 5.20, "capacity_gb": 128}
+    ],
+    "physical_ai_leaders": {
+      "US": ["Physical Intelligence (π0 / π0.5 VLA)", "NVIDIA (Isaac GR00T N2 / Cosmos World Model)", "Tesla (Optimus Gen-3)", "Figure AI (Helix VLA)", "Boston Dynamics (Electric Atlas)"],
+      "CN": ["Unitree 宇树科技 (G1 / H1-2 高动态量产)", "Agibot 智元机器人 (远征/灵犀 AgiBot World)", "Galbot 银河通用 (GraspVLA)", "UBTECH 优必选 (Walker S2 工业产线)", "EngineAI 众擎 / 傅利叶"],
+      "KR": ["Rainbow Robotics (RB-Y1 双臂平台, Samsung 控股并表)", "Hyundai + Boston Dynamics (汽车总装线闭环)", "KAIST RaiLab (RAIBO2 全球首创全马完赛, Nature 2026)", "KAIST DRCD / Hubo Lab (3.25m/s 电驱拟人下肢)", "Holliday Robotics / Neuromeka"]
+    },
+    "compensation_benchmarks_2026_usd_k": [
+      {"region_tier": "美国硅谷 Tier-1 (OpenAI/NVIDIA/Anthropic)", "entry_ms": 295, "phd_new_grad": 440, "senior_5yr": 680, "ppp_adjusted_index": 100},
+      {"region_tier": "中国深圳/杭州/北京 Tier-1 (华为天才少年/字节/宇树)", "entry_ms": 98, "phd_new_grad": 185, "senior_5yr": 310, "ppp_adjusted_index": 88},
+      {"region_tier": "韩国板桥/利川 Tier-1 (SK Hynix 含 PS超额奖/Samsung/NAVER)", "entry_ms": 115, "phd_new_grad": 175, "senior_5yr": 275, "ppp_adjusted_index": 86}
+    ]
+  },
+  "kaist_graduate_programs_2026": {
+    "overview": {
+      "ranking_qs_eng_tech": 24,
+      "korea_rank": 1,
+      "campuses": "大田主校区 (Daejeon Main Campus: 机器人/半导体/EE/CS/ME) + 首尔洪陵校区 (Seoul Campus: Kim Jaechul AI 大学院部分中心)",
+      "english_instruction_pct": "95%+ 研究生专业课全英文授课 (国际生无需韩语成绩即可申请录取)",
+      "funding_coverage_pct": 94.0
+    },
+    "industry_aligned_programs": [
+      {
+        "id": "KAIST-AI-SEMI",
+        "school_name": "Graduate School of AI Semiconductor & School of Electrical Engineering (AI半导体大学院 / 电气与电子工程学部)",
+        "korean_name": "KAIST 인공지능반도체대학원 & 전기및전자공학부 (EE)",
+        "target_industry": "赛道 I：HBM4E/HBF 三维高带宽存储、CXL 3.2/4.0 内存池化架构、PIM 存算一体与低功耗 NPU 芯片",
+        "industrial_sponsors": ["SK Hynix", "Samsung Electronics", "Panmnesia (KAIST CXL 独角兽)", "Rebellions", "FuriosaAI", "Meta (CXL Scale-up 联合研究)"],
+        "degrees": ["M.S. (2年)", "M.S.-Ph.D. Integrated (5年)", "Ph.D. (4年)"],
+        "flagship_labs": [
+          {
+            "lab_name": "TERA Lab (Terahertz Interconnection & Package Lab)",
+            "pi": "Prof. Joungho Kim (金正浩 教授 — 被誉为“HBM 之父”)",
+            "focus": "HBM4/HBM4E/HBM5 硅通孔 (TSV) 信号完整性、电源完整性 (PI/SI)、3D 高带宽闪存 (HBF, 2026 首发路线图)、玻璃基板与光电共封装 (CPO)。",
+            "sustech_fit": "适合南科大自动化/微电子交叉、具备信号处理、电磁场或硬件电路基础的同学。"
+          },
+          {
+            "lab_name": "CAMEL Lab (Computer Architecture and Memory Systems Lab)",
+            "pi": "Prof. Myoungsoo Jung (郑明秀 讲座教授 — 2026 韩国科学技术人奖首位得主 / ISCA 名人堂 / Panmnesia 创始人)",
+            "focus": "CXL 3.2/4.0 与 PCIe 6.4/7.0 双位数纳秒延迟控制器 IP、面向大模型推理的 CXL 内存池化与解耦数据中心 (2026 Nature Reviews EE & ISCA Industry Session 与 Meta 同台)。",
+            "sustech_fit": "适合擅长嵌入式系统、FPGA/Verilog、操作系统底层与计算机体系结构的自动化学生。"
+          },
+          {
+            "lab_name": "PIM Semiconductor Center & System Design Labs",
+            "pi": "Prof. Hoi-Jun Yoo (柳会俊 教授 — AI 半导体大学院院长 / ISSCC 常客)",
+            "focus": "存内计算 (PIM)、片上大语言模型/VLA 低功耗推理芯片、神经拟态视觉传感器与脑机融合 SoC。",
+            "sustech_fit": "适合对端侧机器人专用 AI 芯片、FPGA 硬件加速感兴趣的学生。"
+          },
+          {
+            "lab_name": "CASYS Lab (Computer Architecture and Systems Lab, SoC/AI Semi双聘)",
+            "pi": "Prof. Jongse Park (朴钟世 副教授 — IISWC 2026 & ISPASS 2026 最佳论文得主)",
+            "focus": "LLMServingSim 2.0 大模型推理系统仿真、与 SK Hynix 联合研发异构 NPU+PIM 编译与运行时系统软件 (K-Cloud 国家重大专项)。",
+            "sustech_fit": "适合数学与编程功底强、希望从事 AI Infra 与大模型推理加速的同学。"
+          }
+        ]
+      },
+      {
+        "id": "KAIST-ROBOTICS-ME",
+        "school_name": "Department of Mechanical Engineering & Interdisciplinary Robotics Program (机械工程系 & 机器人学跨学科研究生项目)",
+        "korean_name": "KAIST 기계공학과 & 로봇공학학제전공 (RP)",
+        "target_industry": "赛道 II：Physical AI、人形双足/四足高动态运动控制、模型预测控制 (MPC) 与强化学习 (Sim-to-Real)、特种与具身作业机器人",
+        "industrial_sponsors": ["Rainbow Robotics (KAIST Hubo 孵化/三星控股)", "Hyundai Motor Group & Boston Dynamics", "Samsung Research Robotics", "LG Electronics", "韩国国防科学研究所 (ADD)"],
+        "degrees": ["M.S. in Robotics / ME (2年, 至少33学分)", "Ph.D. in Robotics / ME (4年)", "KAIST-Tsinghua 双硕士项目 (2026.11 新签，2027秋起每年互派)"],
+        "flagship_labs": [
+          {
+            "lab_name": "RaiLab (Robotics & Artificial Intelligence Lab)",
+            "pi": "Prof. Jemin Hwangbo (黄宝济民 副教授 — ETH Zurich 博士, RaiSim 作者)",
+            "focus": "基于自研高速物理引擎 RaiSim 的深度强化学习足式控制；其四足机器人 RAIBO2 完成全球首次 42.195km 全程马拉松挑战，于 2026 年 9 月登上《Nature》正刊。",
+            "sustech_fit": "南科大自动化系最优对口实验室之一！高度契合现代控制理论、强化学习、动力学建模与电机底层驱动背景。"
+          },
+          {
+            "lab_name": "DRCD Lab (Dynamic Robot Control and Design Lab)",
+            "pi": "Prof. Hae-Won Park (朴海元 副教授 — 前 MIT Cheetah 核心算法架构师, qpSWIFT 作者)",
+            "focus": "接触隐式模型预测控制 (Contact-Implicit MPC)、实时稀疏二次规划求解器 qpSWIFT、新一代高动态电驱人形机器人下肢 (平地 3.25m/s 奔跑、太空步与 CoRL/Humanoids 2025-2026 突破) 及四足 Hound (吉尼斯百米纪录)。",
+            "sustech_fit": "极度契合南科大自动化最优控制、凸优化、MPC 与状态估计课程体系！"
+          },
+          {
+            "lab_name": "USR Group (Unmanned Systems Research Group, EE/Robotics)",
+            "pi": "Prof. David Hyunchul Shim (沈炫彻 教授 — UC Berkeley 博士)",
+            "focus": "全球首款能读懂自然语言飞行手册并自我检查的人形飞行员机器人 PIBOT (2026 国际大奖)、高速无人赛车自主驾驶与无人机集群控制。",
+            "sustech_fit": "适合无人机飞行控制、自主导航 (SLAM) 与多智能体协同控制方向学生。"
+          },
+          {
+            "lab_name": "5D AI Robotics Initiative & Humanoid Research Center (Hubo Lab 体系)",
+            "pi": "Prof. Oh Jun-ho (吴俊镐 荣誉教授/Rainbow Robotics 创始人) & 跨系联聘团队",
+            "focus": "RB-Y1 双臂轮式具身操作平台（已被 MIT、UC Berkeley、Physical Intelligence 等全球顶级 VLA 实验室采购为标准本体）、高功率密度电驱/液压一体化关节。",
+            "sustech_fit": "适合机电一体化设计、精密伺服驱动与双臂灵巧操作控制方向学生。"
+          }
+        ]
+      },
+      {
+        "id": "KAIST-KIM-JAECHUL-AI",
+        "school_name": "Kim Jaechul Graduate School of AI & School of Computing (金在哲 AI 大学院 & 计算机学院 SoC)",
+        "korean_name": "KAIST 김재철AI대학원 & 전산학부",
+        "target_industry": "赛道 III：多模态世界模型 (World Models)、VLA 具身大模型、Agentic AI 多智能体系统、主权大模型对齐与推理优化",
+        "industrial_sponsors": ["NVIDIA ($300M 亚洲首个联合 Agentic AI 实验室, 2026.07 建立)", "NAVER Cloud (超创意 AI 联合研究中心)", "Samsung Electronics", "SK Telecom", "LG AI Research (EXAONE)"],
+        "degrees": ["M.S. in AI / CS (2年)", "M.S.-Ph.D. Integrated (5年)", "Ph.D. in AI / CS (4年)"],
+        "flagship_labs": [
+          {
+            "lab_name": "NVIDIA-KAIST Joint Agentic AI Research Lab (2026年8月新建旗舰)",
+            "pi": "Prof. Hyunwoo Kim (金贤宇 教授 — 前 NVIDIA 核心研究员, 2026.08 加入 KAIST) 等联聘导师",
+            "focus": "总规模 3 亿美元（前五年每年最高 5000 万美元算力与经费支持），聚焦基于 NVIDIA Nemotron 的企业级与国家级 Agentic AI 多智能体协同、长程规划与工具调用，每年选拔优秀研究生直通 NVIDIA 实习与全职录用。",
+            "sustech_fit": "向往多智能体系统 (MAS)、大模型 Agent 编排与 NVIDIA 全球研发体系的顶级跳板。"
+          },
+          {
+            "lab_name": "CVLAB (Computer Vision and Learning Lab)",
+            "pi": "Prof. Seungryong Kim (金承龙 副教授 — 3D/4D 视觉与世界模型领军青年学者)",
+            "focus": "3D/4D 动态物理场景重建、开放词汇语义分割 (CAT-Seg)、自纠错扩散采样与物理感知世界基础模型 (World Foundation Models)。",
+            "sustech_fit": "适合计算机视觉、三维空间感知、机器人视觉 SLAM 与 VLA 感知前端方向学生。"
+          },
+          {
+            "lab_name": "MLILab (Machine Learning & Intelligence Lab)",
+            "pi": "Prof. Jinwoo Shin (申珍雨 ICT 讲席教授 — MIT 博士, 顶会高产学者)",
+            "focus": "扩散变换器 (DiT) 表征对齐加速训练 (REPA)、分布外检测 (OOD)、强化学习与具身序列决策理论基础。",
+            "sustech_fit": "适合数学功底极强、冲击 ICML/NeurIPS/ICLR 顶会一作的理论与算法型学生。"
+          },
+          {
+            "lab_name": "OSI Lab & BDI Lab (Open-Source Intelligence / Big Data Intelligence)",
+            "pi": "Prof. Joyce Jiyoung Whang (黄智英 副教授, KDD 2026 Workshop Chair) 等",
+            "focus": "ICML 多智能体基础模型研讨会主办团队、知识图谱增强 LLM 推理、图神经网络与大规模分布式多智能体博弈。",
+            "sustech_fit": "适合网络化控制系统、图论与多智能体协同决策背景的自动化学生。"
+          }
+        ]
+      }
+    ],
+    "admissions_and_scholarships": {
+      "application_timelines": [
+        {"intake": "Spring Intake (3月入学，仅开放 Early/Regular 合并轮)", "online_application": "前一年 8月中旬 – 9月初 (如 2027春为 2026.08.18–09.01)", "interview_and_decision": "10月–11月面试，12月上旬发 Offer"},
+        {"intake": "Fall Intake (9月入学，国际生主申季，分 Early & Regular 两轮)", "online_application": "Early Track: 前一年 12月–1月；Regular Track: 当年 3月–4月中旬", "interview_and_decision": "Early 3月放榜；Regular 6月下旬放榜"}
+      ],
+      "scholarship_matrix": [
+        {"name": "KAIST International Graduate Scholarship (94% 国际生覆盖)", "tuition": "100% 全免 (约 9,559,000 KRW/学期)", "stipend": "硕士保底 + 导师 RA 津贴合计约 1,000,000–1,800,000 KRW/月；博士合计约 1,800,000–3,000,000+ KRW/月", "requirement": "需在申请前或审核期获得 KAIST Advising Professor 接收 (Pre-contact 陶瓷至关重要)，维持 GPA ≥ 3.0/4.3"},
+        {"name": "KAIST Global Presidential Scholarship (GPS, 院系推荐顶尖硕士)", "tuition": "100% 全免 (4个学期)", "stipend": "校方直接发放 1,000,000 KRW/月 ($745) + 实验室额外 RA 绩效", "requirement": "无需先绑定特定外部项目，由系里提名综合背景排名前 5%–10% 的国际硕士新生"},
+        {"name": "KAIST CoE PhD Fellowship / Prestige Scholarship", "tuition": "100% 全免 (8个学期)", "stipend": "工学院博士旗舰奖学金高达 2,500,000 KRW/月 (~$1,850/月，约合人民币 1.35万/月免税级别)", "requirement": "针对直博或普博顶尖申请人，通常需有顶会/SCI 一作潜力"},
+        {"name": "Global Korea Scholarship (GKS-G 韩国政府奖学金 - University/Embassy Track)", "tuition": "100% 全免 (NIIED + KAIST 联合承担)", "stipend": "学位期约 1,380,000 KRW/月 + 往返国际机票 + 安家费 + 医疗保险 (无 TOPIK 5级需先读1年韩语预科)", "requirement": "每年 2–3 月开放，适合希望拿国家级荣誉且不介意1年语言期（或已考出 TOPIK 5/6级免语言年）的同学"}
+      ]
+    }
+  }
+}
