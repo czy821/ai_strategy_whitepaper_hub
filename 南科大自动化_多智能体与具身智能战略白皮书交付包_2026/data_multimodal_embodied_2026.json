@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "title": "数字世界多智能体 × 物理世界具身机器人：高附加值产业全景与南科大自动化本科成长战略白皮书 (2026–2035)",
+    "version": "2026.11-V1.1-SophomoreStart",
+    "date": "2026-11-28",
+    "target_persona": "南方科技大学自动化与智能制造学院大二零基础/入门起步本科生",
+    "sources": [
+      "Precedence Research AI Agents Market 2026-2035",
+      "Gartner Enterprise Agentic AI & Multiagent Systems 2025-2026",
+      "MarketsandMarkets Embodied AI Market 2025-2030",
+      "IDC / Forbes / Smart Analytics Global Humanoid Shipments H1 2026",
+      "GGII 高工机器人产业研究所 2025-2026",
+      "深圳市发改委《深圳市具身智能机器人技术创新与产业发展行动计划（2025-2027年）》",
+      "Levels.fyi AI & Applied AI Engineer Compensation Nov 2026"
+    ]
+  },
+  "market_trajectories_usd_billion": {
+    "years": [2025, 2026, 2027, 2028, 2029, 2030, 2032, 2035],
+    "digital_multi_agent": [7.8, 11.55, 16.8, 24.5, 35.8, 52.6, 112.0, 294.66],
+    "embodied_ai_total": [4.44, 6.2, 8.7, 12.1, 16.8, 23.06, 42.5, 96.0],
+    "cagr_digital_agent_pct": 43.57,
+    "cagr_embodied_ai_pct": 39.0
+  },
+  "humanoid_shipments_h1_2026": [
+    {"company": "智元机器人 (AgiBot)", "country": "CN", "h1_2026_units": 8600, "share_pct": 39.5, "highlight": "ViLLA(GO-1)架构, 全球出货领先"},
+    {"company": "宇树科技 (Unitree)", "country": "CN", "h1_2026_units": 5600, "share_pct": 25.7, "highlight": "R1 $4.9K起, 核心毛利率~60%"},
+    {"company": "优必选 (UBTECH)", "country": "CN", "h1_2026_units": 1800, "share_pct": 8.3, "highlight": "深圳南山, Walker S2车厂量产实训"},
+    {"company": "Tesla Optimus", "country": "US", "h1_2026_units": 1400, "share_pct": 6.4, "highlight": "Gen 3内部工厂规模部署"},
+    {"company": "Figure AI", "country": "US", "h1_2026_units": 950, "share_pct": 4.4, "highlight": "估值$39B, Helix VLA + BotQ"},
+    {"company": "其他 (逐际/众擎/Agility等)", "country": "Global", "h1_2026_units": 3450, "share_pct": 15.7, "highlight": "细分工业与科研场景爆发"}
+  ],
+  "humanoid_asp_and_china_volume": {
+    "global_asp_h1_2025_usd": 37000,
+    "global_asp_h1_2026_usd": 29600,
+    "china_shipments_2025": 18000,
+    "china_shipments_2026_est": 62500
+  },
+  "supply_chain_profit_pool": [
+    {"component": "端侧AI芯片/算力模组 (Jetson Thor/昇腾)", "bom_share_pct": 12, "gross_margin_pct": 62, "barrier": "极高"},
+    {"component": "行星滚柱丝杠与精密减速器", "bom_share_pct": 28, "gross_margin_pct": 46, "barrier": "极高"},
+    {"component": "多维力/六维力传感器与电子皮肤", "bom_share_pct": 11, "gross_margin_pct": 54, "barrier": "高"},
+    {"component": "高自由度灵巧手 (含空心杯电机)", "bom_share_pct": 16, "gross_margin_pct": 48, "barrier": "高"},
+    {"component": "无框力矩电机与伺服驱动", "bom_share_pct": 15, "gross_margin_pct": 36, "barrier": "中高"},
+    {"component": "多模态视觉/激光雷达感知模组", "bom_share_pct": 8, "gross_margin_pct": 41, "barrier": "中"},
+    {"component": "结构件、电池与线束集成", "bom_share_pct": 10, "gross_margin_pct": 22, "barrier": "中低"}
+  ],
+  "compensation_benchmarks_2026": {
+    "china_cny_wan": {
+      "undergrad_entry": [25, 42],
+      "master_entry_embodied_agent": [45, 75],
+      "phd_entry_top_lab": [80, 150],
+      "senior_3_5yr_sz_sh": [65, 115],
+      "staff_principal_architect": [120, 220]
+    },
+    "us_usd_k": {
+      "entry_robotics_ai": [155, 210],
+      "mid_applied_ai_agent": [230, 310],
+      "senior_vla_staff": [320, 480],
+      "frontier_lab_researcher": [450, 750]
+    }
+  }
+}
