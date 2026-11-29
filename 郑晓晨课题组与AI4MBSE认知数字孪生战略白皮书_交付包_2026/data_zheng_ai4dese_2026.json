@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "AI4DESE与认知数字孪生跃迁：南科大郑晓晨课题组调研、高附加值产业与大二自动化成长战略白皮书（2026–2035）",
+    "short_title": "南科大郑晓晨课题组调研与大二自动化成长战略白皮书（2026–2035）",
+    "edition": "2026.11",
+    "advisor": "郑晓晨 (Xiaochen Zheng) — 南方科技大学自动化与智能制造学院 助理教授/副研究员/博导 · AI4DESE实验室负责人",
+    "target_audience": "南方科技大学自动化与智能制造学院 大二本科生（已选定郑晓晨教授为学术导师）"
+  },
+  "advisor_profile": {
+    "name_cn": "郑晓晨",
+    "name_en": "Xiaochen Zheng",
+    "affiliation": "南方科技大学 自动化与智能制造学院 (SUSTech AIM)",
+    "lab": "数字工程与系统工程实验室 (AI4DESE)",
+    "education_career": [
+      "2019: 西班牙马德里理工大学 (UPM) 博士学位",
+      "2019–2022: 瑞士洛桑联邦理工学院 (EPFL) 可持续制造实验室 (ICT4SM) 博士后 (合作导师: Dimitris Kiritsis)",
+      "2023–至今: 南方科技大学 自动化与智能制造学院 助理教授 / 副研究员 / 博士生导师",
+      "荣誉与兼职: 广东省/深圳市特聘人才、国际工业本体组织 (IOF) 工作组组长、中国复杂装备MBSE联盟委员、中国图学学会数字化专委会委员"
+    ],
+    "core_directions": [
+      "认知数字孪生 (Cognitive Digital Twins, CDT)",
+      "基于模型的系统工程 (MBSE / SysML v2 / AI4MBSE)",
+      "语义建模与工业本体工程 (BFO / IOF-Core / OWL / 知识图谱)",
+      "大模型与GraphRAG赋能制造系统设计与运维 (Design-on-Graph)"
+    ],
+    "key_papers": [
+      {
+        "year": 2022,
+        "venue": "IJPR (JCR Q1)",
+        "title": "The emergence of cognitive digital twin: vision, challenges and opportunities",
+        "authors": "X. Zheng, J. Lu, D. Kiritsis",
+        "role": "奠基性高被引论文，提出CDT演化范式与全生命周期语义推理架构"
+      },
+      {
+        "year": 2022,
+        "venue": "Frontiers in Manufacturing Tech.",
+        "title": "RMPFQ: A quality-oriented knowledge modelling method for manufacturing systems towards CDT",
+        "authors": "X. Zheng, P. Petrali, J. Lu, D. Kiritsis",
+        "role": "提出面向质量的RMPFQ语义建模方法，对接BFO与IOF-Core本体"
+      },
+      {
+        "year": 2023,
+        "venue": "Journal of Manufacturing Systems (JCR Q1)",
+        "title": "An ontology-based engineering system to support aircraft manufacturing system design",
+        "authors": "R. Arista, X. Zheng, J. Lu, F. Mas",
+        "role": "将本体工程与MBSE落地于航空制造系统设计，打通跨学科数字主线"
+      },
+      {
+        "year": 2025,
+        "venue": "Int. J. of Pharmaceutics",
+        "title": "A semantic-driven approach for maintenance digitalization in the pharmaceutical industry",
+        "authors": "J. Wu, X. Zheng, M. Madlena, D. Kiritsis",
+        "role": "与EPFL及Merck Serono合作，将语义驱动与Quality 4.0落地于制药装备运维"
+      },
+      {
+        "year": 2026,
+        "venue": "Computers & Industrial Engineering (JCR Q1)",
+        "title": "Artificial intelligence for model-based systems engineering: A scoping review",
+        "authors": "Z. Song, Y. Tan, J. Chen, Q. Xu, X. Zheng",
+        "role": "系统梳理LLM/AI赋能MBSE全景图谱，定义AI4MBSE核心研究议程"
+      },
+      {
+        "year": 2026,
+        "venue": "Springer Book Chapter",
+        "title": "Design-on-Graph: A GraphRAG-Based Method to Support Manufacturing System Design",
+        "authors": "Z. Song, Y. Tan, J. Chen, R. Arista, X. Zheng",
+        "role": "将GraphRAG引入制造系统设计，实现自然语言需求到工程图谱的自动转化"
+      }
+    ]
+  },
+  "industries": [
+    {
+      "name": "低空经济与eVTOL/航空航天",
+      "fit": 96,
+      "barrier": 92,
+      "cagr": 38,
+      "cn_salary_mid": "40-75万",
+      "us_salary_senior": "$220k-$360k"
+    },
+    {
+      "name": "国产工业软件 (CAx/PLM/SysML v2)",
+      "fit": 94,
+      "barrier": 89,
+      "cagr": 26,
+      "cn_salary_mid": "40-70万",
+      "us_salary_senior": "$210k-$340k"
+    },
+    {
+      "name": "半导体与高端制造数字孪生",
+      "fit": 90,
+      "barrier": 86,
+      "cagr": 29,
+      "cn_salary_mid": "38-68万",
+      "us_salary_senior": "$230k-$380k"
+    },
+    {
+      "name": "具身智能与复杂机器人系统工程",
+      "fit": 84,
+      "barrier": 85,
+      "cagr": 42,
+      "cn_salary_mid": "45-85万",
+      "us_salary_senior": "$260k-$450k"
+    },
+    {
+      "name": "智能汽车E/E架构与功能安全MBSE",
+      "fit": 88,
+      "barrier": 80,
+      "cagr": 22,
+      "cn_salary_mid": "35-65万",
+      "us_salary_senior": "$200k-$320k"
+    }
+  ]
+}
